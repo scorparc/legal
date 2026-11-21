@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-11.1",
+  "version": "2026-11-21.1",
   "language": "es",
   "title": "Política de privacidad",
   "app": "ScootKeeper",
-  "stand": "11 de noviembre de 2026",
+  "stand": "21 de noviembre de 2026",
   "sections": [
     {
       "number": 1,
@@ -39,7 +39,7 @@
     {
       "number": 7,
       "heading": "Google Play: compra y valoración",
-      "body": "Pro es una compra única dentro de la aplicación mediante Google Play Billing. Google trata los datos de pago y de la cuenta; solo recibimos el estado de compra. Si has usado la aplicación en dos días distintos o has registrado dos mantenimientos o recordatorios completados, la aplicación puede abrir justo después de esa acción, como máximo una vez cada 120 días, la función de valoración proporcionada por Google Play. Google Play decide si el diálogo aparece realmente. Para ello, la aplicación guarda localmente solo hasta dos días de uso (fecha), un contador y el momento de la última solicitud. Si tocas «Valorar la app» en los ajustes, la aplicación abre la página de ScootKeeper en Google Play, donde se aplican los avisos de privacidad de Google. La aplicación no transmite datos de vehículo, mantenimiento ni copia de seguridad a través de ella."
+      "body": "Pro es una compra única dentro de la aplicación mediante Google Play Billing. Google trata los datos de pago y de la cuenta; solo recibimos el estado de compra. Después de que registres un mantenimiento o completes un recordatorio, la aplicación puede abrir justo después, como máximo una vez cada 120 días, la función de valoración proporcionada por Google Play. Google Play decide si el diálogo aparece realmente. Para ello, la aplicación guarda localmente solo un contador y el momento de la última solicitud. Si tocas «Valorar la app» en los ajustes, la aplicación abre la página de ScootKeeper en Google Play, donde se aplican los avisos de privacidad de Google. La aplicación no transmite datos de vehículo, mantenimiento ni copia de seguridad a través de ella."
     },
     {
       "number": 8,

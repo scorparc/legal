@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-11.1",
+  "version": "2026-11-21.1",
   "language": "fr",
   "title": "Politique de confidentialité",
   "app": "ScootKeeper",
-  "stand": "11 novembre 2026",
+  "stand": "21 novembre 2026",
   "sections": [
     {
       "number": 1,
@@ -39,7 +39,7 @@
     {
       "number": 7,
       "heading": "Google Play : achat et évaluation",
-      "body": "Pro est un achat intégré unique via Google Play Billing. Google traite les données de paiement et du compte ; nous recevons uniquement le statut d'achat. Si tu as utilisé l'application sur deux jours différents ou enregistré deux entretiens ou rappels effectués, l'application peut ouvrir juste après cette action, au maximum une fois tous les 120 jours, la fonction d'évaluation fournie par Google Play. C'est Google Play qui décide si la boîte de dialogue s'affiche réellement. Pour cela, l'application enregistre localement uniquement deux jours d'utilisation au maximum (date), un compteur et l'heure de la dernière demande. Si tu touches « Noter l'app » dans les paramètres, l'application ouvre la page ScootKeeper sur Google Play, où s'appliquent les règles de confidentialité de Google. L'application ne transmet aucune donnée de véhicule, d'entretien ou de sauvegarde par ce biais."
+      "body": "Pro est un achat intégré unique via Google Play Billing. Google traite les données de paiement et du compte ; nous recevons uniquement le statut d'achat. Après que tu as enregistré un entretien ou effectué un rappel, l'application peut ouvrir juste après, au maximum une fois tous les 120 jours, la fonction d'évaluation fournie par Google Play. C'est Google Play qui décide si la boîte de dialogue s'affiche réellement. Pour cela, l'application enregistre localement uniquement un compteur et l'heure de la dernière demande. Si tu touches « Noter l'app » dans les paramètres, l'application ouvre la page ScootKeeper sur Google Play, où s'appliquent les règles de confidentialité de Google. L'application ne transmet aucune donnée de véhicule, d'entretien ou de sauvegarde par ce biais."
     },
     {
       "number": 8,

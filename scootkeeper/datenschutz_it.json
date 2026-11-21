@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-11.1",
+  "version": "2026-11-21.1",
   "language": "it",
   "title": "Informativa sulla privacy",
   "app": "ScootKeeper",
-  "stand": "11 novembre 2026",
+  "stand": "21 novembre 2026",
   "sections": [
     {
       "number": 1,
@@ -39,7 +39,7 @@
     {
       "number": 7,
       "heading": "Google Play: acquisto e valutazione",
-      "body": "Pro è un acquisto in-app una tantum tramite Google Play Billing. Google tratta i dati di pagamento e dell'account; riceviamo solo lo stato dell'acquisto. Se hai usato l'app in due giorni diversi o registrato due manutenzioni o promemoria completati, subito dopo tale azione l'app può aprire, al massimo una volta ogni 120 giorni, la funzione di valutazione fornita da Google Play. È Google Play a decidere se la finestra compare davvero. A tal fine l'app salva localmente solo al massimo due giorni di utilizzo (data), un contatore e il momento dell'ultima richiesta. Se tocchi «Valuta l'app» nelle impostazioni, l'app apre la pagina di ScootKeeper su Google Play, dove valgono le informative sulla privacy di Google. L'app non trasmette dati di veicolo, manutenzione o backup tramite tale funzione."
+      "body": "Pro è un acquisto in-app una tantum tramite Google Play Billing. Google tratta i dati di pagamento e dell'account; riceviamo solo lo stato dell'acquisto. Dopo che hai registrato una manutenzione o completato un promemoria, subito dopo l'app può aprire, al massimo una volta ogni 120 giorni, la funzione di valutazione fornita da Google Play. È Google Play a decidere se la finestra compare davvero. A tal fine l'app salva localmente solo un contatore e il momento dell'ultima richiesta. Se tocchi «Valuta l'app» nelle impostazioni, l'app apre la pagina di ScootKeeper su Google Play, dove valgono le informative sulla privacy di Google. L'app non trasmette dati di veicolo, manutenzione o backup tramite tale funzione."
     },
     {
       "number": 8,

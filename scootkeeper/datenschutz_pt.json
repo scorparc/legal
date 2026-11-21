@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-11.1",
+  "version": "2026-11-21.1",
   "language": "pt",
   "title": "Política de privacidade",
   "app": "ScootKeeper",
-  "stand": "11 de novembro de 2026",
+  "stand": "21 de novembro de 2026",
   "sections": [
     {
       "number": 1,
@@ -39,7 +39,7 @@
     {
       "number": 7,
       "heading": "Google Play: compra e avaliação",
-      "body": "O Pro é uma compra única na aplicação através do Google Play Billing. A Google trata os dados de pagamento e da conta; recebemos apenas o estado da compra. Se utilizaste a aplicação em dois dias diferentes ou registaste duas manutenções ou lembretes concluídos, a aplicação pode abrir logo após essa ação, no máximo uma vez a cada 120 dias, a função de avaliação fornecida pelo Google Play. É o Google Play que decide se o diálogo aparece efetivamente. Para isso, a aplicação guarda localmente apenas até dois dias de utilização (data), um contador e o momento do último pedido. Se tocares em «Avaliar a app» nas definições, a aplicação abre a página do ScootKeeper no Google Play, onde se aplicam os avisos de privacidade da Google. A aplicação não transmite dados de veículo, manutenção ou cópia de segurança através dela."
+      "body": "O Pro é uma compra única na aplicação através do Google Play Billing. A Google trata os dados de pagamento e da conta; recebemos apenas o estado da compra. Depois de registares uma manutenção ou concluíres um lembrete, a aplicação pode abrir logo a seguir, no máximo uma vez a cada 120 dias, a função de avaliação fornecida pelo Google Play. É o Google Play que decide se o diálogo aparece efetivamente. Para isso, a aplicação guarda localmente apenas um contador e o momento do último pedido. Se tocares em «Avaliar a app» nas definições, a aplicação abre a página do ScootKeeper no Google Play, onde se aplicam os avisos de privacidade da Google. A aplicação não transmite dados de veículo, manutenção ou cópia de segurança através dela."
     },
     {
       "number": 8,

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-11.1",
+  "version": "2026-11-21.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "ScootKeeper",
-  "stand": "11 November 2026",
+  "stand": "21 November 2026",
   "sections": [
     {
       "number": 1,
@@ -39,7 +39,7 @@
     {
       "number": 7,
       "heading": "Google Play: purchase and review",
-      "body": "Pro is a one-time in-app purchase through Google Play Billing. Google processes payment and account data; we receive only the purchase status. Once you have used the app on two different days or logged two maintenance entries or completed reminders, the app may open the review feature provided by Google Play right after such an action, at most once every 120 days. Google Play decides whether the dialog actually appears. For this, the app stores locally only up to two usage days (date), a counter and the time of the last request. If you tap “Rate the app” in Settings, the app opens the ScootKeeper page on Google Play, where Google's privacy notices apply. The app does not transmit vehicle, maintenance or backup data through it."
+      "body": "Pro is a one-time in-app purchase through Google Play Billing. Google processes payment and account data; we receive only the purchase status. After you log a maintenance entry or complete a reminder, the app may open the review feature provided by Google Play right afterwards, at most once every 120 days. Google Play decides whether the dialog actually appears. For this, the app stores locally only a counter and the time of the last request. If you tap “Rate the app” in Settings, the app opens the ScootKeeper page on Google Play, where Google's privacy notices apply. The app does not transmit vehicle, maintenance or backup data through it."
     },
     {
       "number": 8,
