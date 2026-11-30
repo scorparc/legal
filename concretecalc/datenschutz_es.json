@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-04.1",
+  "version": "2026-11-30.1",
   "language": "es",
   "title": "Política de privacidad",
   "app": "ConcreteCalc",
-  "stand": "4 de noviembre de 2026",
+  "stand": "30 de noviembre de 2026",
   "sections": [
     {
       "number": 1,
@@ -14,7 +14,7 @@
     {
       "number": 2,
       "heading": "Principio básico: tus datos permanecen en tu dispositivo",
-      "body": "ConcreteCalc calcula volúmenes de hormigón, sacos, mezclas, soleras, áridos, cantidades de bloques y costes de material íntegramente en el dispositivo. Las medidas, los precios y los resultados solo se procesan como estado actual de la pantalla, salvo que los guardes tú mismo en un proyecto. De forma permanente se guardan la apariencia elegida, la reserva predeterminada, el último estado Pro confirmado y, solo con Pro, los proyectos que crees (nombre del proyecto, datos introducidos, resultados y fecha de guardado). La aplicación también guarda el sistema de unidades elegido, las últimas unidades seleccionadas y un contador para la solicitud de valoración. Para elegir automáticamente unidades métricas o imperiales lee el país de la tarjeta SIM o, en su defecto, el país de la red móvil o la región de los ajustes del dispositivo; este dato no sale del dispositivo. No hay cuenta de usuario, ni servidor propio, ni publicidad, ni SDK de análisis o informes de fallos. Las copias de seguridad de Android están desactivadas."
+      "body": "ConcreteCalc calcula volúmenes de hormigón, sacos, mezclas, soleras, áridos, cantidades de bloques y costes de material íntegramente en el dispositivo. A partir de la versión 1.6.0, la aplicación también guarda en el dispositivo los cinco últimos cálculos (datos introducidos, resultados y fecha de guardado) para «Calculado recientemente», así como los últimos precios y la moneda usados en la calculadora de costes. De forma permanente se guardan la apariencia elegida, la reserva predeterminada, el último estado Pro confirmado y, solo con Pro, los proyectos que crees (nombre del proyecto, datos introducidos, resultados y fecha de guardado). La aplicación también guarda el sistema de unidades elegido, las últimas unidades seleccionadas y un contador para la solicitud de valoración. Para elegir automáticamente unidades métricas o imperiales lee el país de la tarjeta SIM o, en su defecto, el país de la red móvil o la región de los ajustes del dispositivo; este dato no sale del dispositivo. No hay cuenta de usuario, ni servidor propio, ni publicidad, ni SDK de análisis o informes de fallos. Las copias de seguridad de Android están desactivadas."
     },
     {
       "number": 3,
@@ -29,7 +29,7 @@
     {
       "number": 5,
       "heading": "Eliminación de datos",
-      "body": "Los datos no guardados desaparecen en cuanto los modificas o cierras la aplicación. Los cálculos y proyectos guardados se eliminan en la aplicación, en Proyectos. Elimina los ajustes guardados, los proyectos y el estado Pro local en Android → Aplicaciones → ConcreteCalc → Borrar almacenamiento, o desinstalando la aplicación. El derecho Pro adquirido permanece en tu cuenta de Google Play y puede restaurarse en la aplicación."
+      "body": "El historial «Calculado recientemente» se borra con «Borrar» en la pantalla de inicio; los cálculos y proyectos guardados se eliminan en la aplicación, en Proyectos. Elimina los ajustes guardados, los precios, el historial, los proyectos y el estado Pro local en Android → Aplicaciones → ConcreteCalc → Borrar almacenamiento, o desinstalando la aplicación. El derecho Pro adquirido permanece en tu cuenta de Google Play y puede restaurarse en la aplicación."
     },
     {
       "number": 6,

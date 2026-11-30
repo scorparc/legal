@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-04.1",
+  "version": "2026-11-30.1",
   "language": "de",
   "title": "Datenschutzerklärung",
   "app": "ConcreteCalc",
-  "stand": "4. November 2026",
+  "stand": "30. November 2026",
   "sections": [
     {
       "number": 1,
@@ -14,7 +14,7 @@
     {
       "number": 2,
       "heading": "Grundprinzip: Deine Eingaben bleiben auf deinem Gerät",
-      "body": "ConcreteCalc berechnet Betonvolumen, Betonsäcke, Mischungen, Estrich, Schüttgut, Steinbedarf und Materialkosten vollständig auf dem Gerät. Maße, Preise und Ergebnisse werden nur im laufenden Bildschirmzustand verarbeitet, solange du sie nicht selbst in einem Projekt speicherst. Dauerhaft gespeichert werden die gewählte Darstellung, die Standardreserve, der zuletzt bestätigte Pro-Status und – nur mit Pro – die Projekte, die du anlegst (Projektname, Eingaben, Ergebnisse und Speicherzeitpunkt). Außerdem speichert die App das gewählte Maßsystem, die zuletzt gewählten Einheiten und einen Zähler für die Bewertungsanfrage. Für die automatische Wahl zwischen metrischen und imperialen Einheiten liest sie das Land der SIM-Karte, ersatzweise das Land des Mobilfunknetzes oder die Region aus den Geräteeinstellungen; diese Angabe verlässt das Gerät nicht. Es gibt kein Nutzerkonto, keinen eigenen Server, keine Werbung und keine Analyse- oder Crash-Reporting-SDKs. Android-Backups sind deaktiviert."
+      "body": "ConcreteCalc berechnet Betonvolumen, Betonsäcke, Mischungen, Estrich, Schüttgut, Steinbedarf und Materialkosten vollständig auf dem Gerät. Ab Version 1.6.0 speichert die App auf dem Gerät außerdem die letzten fünf Berechnungen (Eingaben, Ergebnisse und Speicherzeitpunkt) für „Zuletzt berechnet“ sowie die zuletzt im Kostenrechner verwendeten Preise und die Währung. Dauerhaft gespeichert werden die gewählte Darstellung, die Standardreserve, der zuletzt bestätigte Pro-Status und – nur mit Pro – die Projekte, die du anlegst (Projektname, Eingaben, Ergebnisse und Speicherzeitpunkt). Außerdem speichert die App das gewählte Maßsystem, die zuletzt gewählten Einheiten und einen Zähler für die Bewertungsanfrage. Für die automatische Wahl zwischen metrischen und imperialen Einheiten liest sie das Land der SIM-Karte, ersatzweise das Land des Mobilfunknetzes oder die Region aus den Geräteeinstellungen; diese Angabe verlässt das Gerät nicht. Es gibt kein Nutzerkonto, keinen eigenen Server, keine Werbung und keine Analyse- oder Crash-Reporting-SDKs. Android-Backups sind deaktiviert."
     },
     {
       "number": 3,
@@ -29,7 +29,7 @@
     {
       "number": 5,
       "heading": "Datenlöschung",
-      "body": "Nicht gespeicherte Eingaben verschwinden, sobald du sie änderst oder die App beendest. Einzelne Berechnungen und ganze Projekte löschst du in der App unter Projekte. Gespeicherte Einstellungen, Projekte und den lokalen Pro-Status entfernst du über Android → Apps → ConcreteCalc → Speicher löschen oder durch Deinstallation. Ein gekaufter Pro-Anspruch bleibt in deinem Google-Play-Konto erhalten und lässt sich in der App wiederherstellen."
+      "body": "Den Verlauf „Zuletzt berechnet“ löschst du auf der Startseite mit „Leeren“, einzelne Berechnungen und ganze Projekte in der App unter Projekte. Gespeicherte Einstellungen, Preise, den Verlauf, Projekte und den lokalen Pro-Status entfernst du über Android → Apps → ConcreteCalc → Speicher löschen oder durch Deinstallation. Ein gekaufter Pro-Anspruch bleibt in deinem Google-Play-Konto erhalten und lässt sich in der App wiederherstellen."
     },
     {
       "number": 6,

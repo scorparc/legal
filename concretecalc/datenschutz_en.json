@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-04.1",
+  "version": "2026-11-30.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "ConcreteCalc",
-  "stand": "4 November 2026",
+  "stand": "30 November 2026",
   "sections": [
     {
       "number": 1,
@@ -14,7 +14,7 @@
     {
       "number": 2,
       "heading": "Core principle: your entries stay on your device",
-      "body": "ConcreteCalc calculates concrete volumes, bags, mixes, screed, bulk materials, block quantities and material costs entirely on your device. Dimensions, prices and results are processed only as current screen state unless you save them in a project yourself. Stored permanently are the selected appearance, the default reserve, the last confirmed Pro status and – with Pro only – the projects you create (project name, entries, results and time saved). The app also stores the selected unit system, the last chosen units and a counter for the rating request. To choose metric or imperial units automatically, it reads the country of the SIM card, otherwise the country of the mobile network or the region from the device settings; this information never leaves the device. There is no user account, no own server, no advertising and no analytics or crash-reporting SDK. Android backups are disabled."
+      "body": "ConcreteCalc calculates concrete volumes, bags, mixes, screed, bulk materials, block quantities and material costs entirely on your device. From version 1.6.0 the app also stores on your device the last five calculations (entries, results and time saved) for “Recently calculated”, and the prices and currency last used in the cost calculator. Stored permanently are the selected appearance, the default reserve, the last confirmed Pro status and – with Pro only – the projects you create (project name, entries, results and time saved). The app also stores the selected unit system, the last chosen units and a counter for the rating request. To choose metric or imperial units automatically, it reads the country of the SIM card, otherwise the country of the mobile network or the region from the device settings; this information never leaves the device. There is no user account, no own server, no advertising and no analytics or crash-reporting SDK. Android backups are disabled."
     },
     {
       "number": 3,
@@ -29,7 +29,7 @@
     {
       "number": 5,
       "heading": "Deleting data",
-      "body": "Unsaved entries disappear as soon as you change them or close the app. Delete individual calculations and whole projects in the app under Projects. Remove stored settings, projects and the local Pro status via Android → Apps → ConcreteCalc → Clear storage, or by uninstalling. A purchased Pro entitlement stays with your Google Play account and can be restored in the app."
+      "body": "Delete the “Recently calculated” history with “Clear” on the home screen, and individual calculations and whole projects in the app under Projects. Remove stored settings, prices, the history, projects and the local Pro status via Android → Apps → ConcreteCalc → Clear storage, or by uninstalling. A purchased Pro entitlement stays with your Google Play account and can be restored in the app."
     },
     {
       "number": 6,
