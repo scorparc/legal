@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-10-07",
+  "updated": "2026-11-30",
   "note": "Zentrale Cross-Promotion-Liste aller Vardholt-Apps. Eine App zeigt einen Eintrag nur, wenn active:true UND ihr eigener packageName in showIn steht; sich selbst nie. Reihenfolge = Reihenfolge in dieser Liste. Aenderungen wirken ohne App-Update nach dem naechsten Sync (24h). App-Versionen vor Schema 2 ignorieren showIn und zeigen alle aktiven Eintraege: erst neue Versionen ausrollen, dann active setzen. Entwicklerlink: siehe developer (in den Apps als Konstante hinterlegt). Standard und Ablauf: CROSS_PROMO.md in diesem Repo.",
   "developer": {
     "name": "Vardholt",
@@ -106,15 +106,15 @@
       "id": "zahntagebuch",
       "packageName": "de.zahntagebuch.app",
       "name": "ZahnTagebuch",
-      "tagline": "Milchzähne & Zahnwechsel liebevoll dokumentieren – offline",
+      "tagline": "Milchzähne & Zahnwechsel festhalten – ohne Werbung",
       "storeUrl": "https://play.google.com/store/apps/details?id=de.zahntagebuch.app",
       "active": true,
       "taglines": {
-        "en": "Lovingly document baby teeth and the change of teeth · offline",
-        "es": "Documenta con cariño los dientes de leche y su cambio · sin conexión",
-        "fr": "Documente avec soin les dents de lait et leur remplacement · hors ligne",
-        "it": "Documenta con cura i denti da latte e la permuta · offline",
-        "pt": "Documenta com carinho os dentes de leite e a troca · offline"
+        "en": "Record baby teeth and the change of teeth · no ads",
+        "es": "Registra los dientes de leche y su cambio · sin anuncios",
+        "fr": "Notez les dents de lait et leur remplacement · sans pub",
+        "it": "Registra i denti da latte e la permuta · senza pubblicità",
+        "pt": "Registe os dentes de leite e a troca · sem anúncios"
       },
       "showIn": [
         "de.babylog.app",
@@ -122,10 +122,10 @@
       ],
       "names": {
         "en": "Tooth Diary",
-        "es": "Tooth Diary",
-        "fr": "Tooth Diary",
-        "it": "Tooth Diary",
-        "pt": "Tooth Diary"
+        "es": "Diario dental infantil",
+        "fr": "Journal des dents",
+        "it": "Diario dei denti",
+        "pt": "Diário dos dentes"
       }
     },
     {
