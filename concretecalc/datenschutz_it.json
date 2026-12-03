@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-30.1",
+  "version": "2026-12-03.1",
   "language": "it",
   "title": "Informativa sulla privacy",
   "app": "ConcreteCalc",
-  "stand": "30 novembre 2026",
+  "stand": "3 dicembre 2026",
   "sections": [
     {
       "number": 1,
@@ -14,7 +14,7 @@
     {
       "number": 2,
       "heading": "Principio di base: i tuoi dati restano sul dispositivo",
-      "body": "ConcreteCalc calcola volumi di calcestruzzo, sacchi, impasti, massetti, materiali sfusi, quantità di blocchi e costi dei materiali interamente sul dispositivo. Dalla versione 1.6.0 l'app salva sul dispositivo anche gli ultimi cinque calcoli (dati inseriti, risultati e data di salvataggio) per «Calcoli recenti», oltre agli ultimi prezzi e alla valuta usati nel calcolo dei costi. In modo permanente vengono salvati l'aspetto scelto, la riserva predefinita, l'ultimo stato Pro confermato e, solo con Pro, i progetti che crei (nome del progetto, dati inseriti, risultati e data di salvataggio). L'app salva inoltre il sistema di unità scelto, le ultime unità selezionate e un contatore per la richiesta di valutazione. Per scegliere automaticamente unità metriche o imperiali legge il Paese della scheda SIM o, in sua assenza, il Paese della rete mobile o la regione dalle impostazioni del dispositivo; questo dato non lascia il dispositivo. Non esistono account utente, server propri, pubblicità né SDK di analisi o di segnalazione degli arresti anomali. I backup di Android sono disattivati."
+      "body": "ConcreteCalc calcola volumi di calcestruzzo, sacchi, impasti, massetti, materiali sfusi, quantità di blocchi e costi dei materiali interamente sul dispositivo. Dalla versione 1.6.0 l'app salva sul dispositivo anche gli ultimi cinque calcoli (dati inseriti, risultati e data di salvataggio) per «Calcoli recenti», oltre agli ultimi prezzi e alla valuta usati nel calcolo dei costi. Dalla versione 1.7.0 vi annota anche se è stata usata l'esportazione PDF gratuita e salva l'intestazione PDF che puoi inserire facoltativamente con ConcreteCalc Pro. Compare sui PDF che crei; per eliminarla, svuota il campo. In modo permanente vengono salvati l'aspetto scelto, la riserva predefinita, l'ultimo stato Pro confermato e, solo con Pro, i progetti che crei (nome del progetto, dati inseriti, risultati e data di salvataggio). L'app salva inoltre il sistema di unità scelto, le ultime unità selezionate e un contatore per la richiesta di valutazione. Per scegliere automaticamente unità metriche o imperiali legge il Paese della scheda SIM o, in sua assenza, il Paese della rete mobile o la regione dalle impostazioni del dispositivo; questo dato non lascia il dispositivo. Non esistono account utente, server propri, pubblicità né SDK di analisi o di segnalazione degli arresti anomali. I backup di Android sono disattivati."
     },
     {
       "number": 3,
