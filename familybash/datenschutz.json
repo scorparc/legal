@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-03.1",
   "language": "de",
   "title": "Datenschutzerklärung",
   "app": "FamilyBash",
-  "stand": "8. Oktober 2026",
+  "stand": "3. Dezember 2026",
   "sections": [
     {
       "number": 1,
@@ -14,25 +14,40 @@
     {
       "number": 2,
       "heading": "Lokales Partyspiel",
-      "body": "FamilyBash verarbeitet Spielernamen, Altersgruppen, Spielstände und Einstellungen ausschließlich lokal auf einem Gerät. Die App ist für Familien und Kinder geeignet; es gibt kein Nutzerkonto und keine Analyse- oder Werbeprofile."
+      "body": "FamilyBash verarbeitet Spielernamen, Altersgruppen, Spielergebnisse und Einstellungen lokal auf deinem Gerät. Diese Daten verlassen das Gerät nur, wenn du die optionale Google-Drive-Sicherung nutzt oder selbst eine Sicherungsdatei exportierst und weitergibst. Die App ist für Familien und Kinder geeignet; es gibt kein FamilyBash-Nutzerkonto, keinen eigenen Server und keine Analyse- oder Werbeprofile."
     },
     {
       "number": 3,
-      "heading": "Spielinhalte, Drive und Löschung",
-      "body": "Spielinhalte können auf deinen Wunsch in den Einstellungen von GitHub aktualisiert werden; dabei wird die IP-Adresse an GitHub übertragen. Die optionale Pro-Sicherung nutzt den appDataFolder deines Google-Drive-Kontos; Google verarbeitet Konto- und Zahlungsdaten. Lokale Datei-Backups kannst du im Speicherort der Datei, Cloud-Backups in der App oder im Google-Konto löschen. Die automatische Android-Cloud-Sicherung der App ist deaktiviert."
+      "heading": "Optionale Google-Drive-Sicherung (Pro-Funktion)",
+      "body": "Die Sicherung in Google Drive ist freiwillig. Dafür meldest du dich mit deinem Google-Konto an; die App zeigt dessen E-Mail-Adresse an. Wenn du eine Sicherung startest, wird eine Datei mit Spielernamen, Altersgruppen, gespeicherten Spielergruppen, Spielergebnissen und Einstellungen verschlüsselt übertragen und im appDataFolder gespeichert, einem verborgenen, app-eigenen Bereich in deinem eigenen Google Drive. Wir haben darauf keinen Zugriff. Solange du angemeldet bist, kann die App beim Öffnen des Sicherungsbildschirms die Anmeldung ohne erneute Auswahl des Kontos wiederherstellen und den Zeitpunkt der letzten Sicherung abrufen. Google verarbeitet dabei Konto- und Verbindungsdaten."
     },
     {
       "number": 4,
+      "heading": "Altersabfrage vor der Google-Anmeldung",
+      "body": "Ab App-Version 1.1.1 stellt die App vor der Google-Anmeldung eine neutrale Frage nach deinem Geburtsjahr. Das Geburtsjahr wird weder gespeichert noch übertragen. Reicht die Antwort nicht aus, wird auf dem Gerät ein Sperrvermerk gespeichert und die Google-Anmeldung ist nicht verfügbar. Ohne bestandene Abfrage erfolgt auch keine automatische Anmeldung. Ab App-Version 1.1.2 wird bei ausreichender Antwort nichts gespeichert; die Freigabe zur Anmeldung gilt nur, bis die App geschlossen wird. Version 1.1.1 speichert dagegen auf dem Gerät, dass die Abfrage bestanden wurde."
+    },
+    {
+      "number": 5,
+      "heading": "Käufe über Google Play",
+      "body": "FamilyBash Pro ist ein einmaliger In-App-Kauf. Google Play verarbeitet die Kauf-, Zahlungs- und Kontodaten. Die App nutzt davon nur den Kaufstatus und speichert ihn auf dem Gerät; Zahlungsdaten erhalten wir nicht."
+    },
+    {
+      "number": 6,
+      "heading": "Spielinhalte, Dateisicherung und Löschung",
+      "body": "Spielinhalte können auf deinen Wunsch in den Einstellungen von GitHub aktualisiert werden; dabei wird die IP-Adresse an GitHub übertragen. Eine lokale Sicherungsdatei wird nur erstellt, wenn du den Export wählst, und über den Teilen-Dialog an das von dir gewählte Ziel übergeben. Lokale Datei-Backups kannst du an ihrem Speicherort löschen, die Drive-Sicherung in der App; dort kannst du dich auch abmelden. Die App-Daten auf dem Gerät, einschließlich eines Sperrvermerks, entfernst du durch Löschen des App-Speichers in Android oder durch Deinstallation. Die automatische Android-Cloud-Sicherung der App ist deaktiviert."
+    },
+    {
+      "number": 7,
       "heading": "Abruf und Aktualisierung der Rechtstexte",
       "body": "Damit Impressum und Datenschutzerklärung aktuell bleiben, ruft die App die öffentlichen Rechtstexte von GitHub Pages beziehungsweise raw.githubusercontent.com höchstens einmal alle 24 Stunden ab. Dabei wird technisch bedingt deine IP-Adresse an GitHub übertragen. Es werden keine App-Inhalte oder Nutzungsprofile an uns übermittelt. Ohne Internetverbindung werden die mit der App ausgelieferten Fassungen angezeigt. Der Abruf erfolgt in unserem berechtigten Interesse an aktuellen Pflichtinformationen (Art. 6 Abs. 1 lit. f DSGVO)."
     },
     {
-      "number": 5,
+      "number": 8,
       "heading": "Deine Rechte",
       "body": "Du hast nach der DSGVO insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde. Da die App-Daten grundsätzlich lokal bei dir liegen, kannst du sie dort selbst einsehen, ändern oder löschen. Für Daten in einem freiwillig genutzten Google-Konto ist Google der zuständige Ansprechpartner."
     },
     {
-      "number": 6,
+      "number": 9,
       "heading": "Änderungen dieser Erklärung",
       "body": "Diese Datenschutzerklärung wird bei Änderungen der App, der eingesetzten Dienste oder der Datenverarbeitung angepasst. Die jeweils aktuelle Fassung ist in der App und unter der verlinkten Adresse abrufbar."
     }

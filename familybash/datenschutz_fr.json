@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-03.1",
   "language": "fr",
   "title": "Politique de confidentialité",
   "app": "FamilyBash",
-  "stand": "8 octobre 2026",
+  "stand": "3 décembre 2026",
   "sections": [
     {
       "number": 1,
@@ -14,25 +14,40 @@
     {
       "number": 2,
       "heading": "Jeu de fête local",
-      "body": "FamilyBash traite uniquement en local sur un appareil les noms des joueurs, groupes d'âge, état du jeu et réglages. L'application est destinée aux familles et aux enfants ; aucun compte ni profil d'analyse ou de publicité n'est utilisé."
+      "body": "FamilyBash traite les noms des joueurs, les groupes d'âge, les résultats de jeu et les réglages localement sur ton appareil. Ces données ne quittent l'appareil que si tu utilises la sauvegarde Google Drive facultative ou si tu exportes et partages toi-même un fichier de sauvegarde. L'application est destinée aux familles et aux enfants ; il n'y a pas de compte utilisateur FamilyBash, pas de serveur propre et aucun profil d'analyse ou de publicité."
     },
     {
       "number": 3,
-      "heading": "Contenu, Drive et suppression",
-      "body": "Tu peux demander une mise à jour du contenu depuis GitHub dans les paramètres ; GitHub reçoit ton adresse IP. La sauvegarde Pro facultative utilise l'appDataFolder de Google Drive ; Google traite les données de compte et de paiement. Tu peux supprimer les sauvegardes locales là où tu les as enregistrées et les sauvegardes en ligne dans l'application ou ton compte Google. La sauvegarde automatique Android dans le cloud est désactivée pour cette application."
+      "heading": "Sauvegarde Google Drive facultative (fonction Pro)",
+      "body": "La sauvegarde dans Google Drive est facultative. Pour l'utiliser, tu te connectes avec ton compte Google ; l'application affiche son adresse e-mail. Lorsque tu lances une sauvegarde, un fichier contenant les noms des joueurs, les groupes d'âge, les groupes de joueurs enregistrés, les résultats de jeu et les réglages est transmis de manière chiffrée et enregistré dans l'appDataFolder, un espace masqué réservé à l'application dans ton propre Google Drive. Nous n'y avons pas accès. Tant que tu restes connecté, l'application peut rétablir la connexion à l'ouverture de l'écran de sauvegarde sans te redemander le compte et consulter la date de la dernière sauvegarde. Google traite à cette occasion des données de compte et de connexion."
     },
     {
       "number": 4,
+      "heading": "Question sur l'âge avant la connexion Google",
+      "body": "À partir de la version 1.1.1, l'application pose une question neutre sur ton année de naissance avant la connexion Google. L'année de naissance n'est ni enregistrée ni transmise. Si la réponse ne suffit pas, un marqueur de blocage est enregistré sur l'appareil et la connexion Google n'est pas disponible. Sans réponse suffisante, il n'y a pas non plus de connexion automatique. À partir de la version 1.1.2, rien n'est enregistré si la réponse suffit ; l'autorisation de se connecter ne dure que jusqu'à la fermeture de l'application. La version 1.1.1, en revanche, enregistre sur l'appareil que la question a été validée."
+    },
+    {
+      "number": 5,
+      "heading": "Achats via Google Play",
+      "body": "FamilyBash Pro est un achat intégré unique. Google Play traite les données d'achat, de paiement et de compte. L'application n'utilise que le statut de l'achat et l'enregistre sur l'appareil ; nous ne recevons aucune donnée de paiement."
+    },
+    {
+      "number": 6,
+      "heading": "Contenu du jeu, sauvegarde en fichier et suppression",
+      "body": "Tu peux demander une mise à jour du contenu depuis GitHub dans les paramètres ; GitHub reçoit ton adresse IP. Un fichier de sauvegarde local n'est créé que lorsque tu choisis l'exportation ; il est transmis via le menu de partage à la destination de ton choix. Tu peux supprimer les fichiers de sauvegarde là où tu les as enregistrés et la sauvegarde Drive dans l'application, où tu peux aussi te déconnecter. Pour supprimer les données de l'application sur l'appareil, y compris un marqueur de blocage, efface le stockage de l'application dans Android ou désinstalle-la. La sauvegarde automatique Android dans le cloud est désactivée pour cette application."
+    },
+    {
+      "number": 7,
       "heading": "Consultation et mise à jour des textes légaux",
       "body": "Pour maintenir à jour les mentions légales et la politique de confidentialité, l'application consulte les textes légaux publics de GitHub Pages ou raw.githubusercontent.com au maximum une fois toutes les 24 heures. Cette opération transmet techniquement ton adresse IP à GitHub. Aucun contenu de l'application ni profil d'utilisation ne nous est transmis. Sans connexion Internet, les versions intégrées à l'application sont affichées. La consultation repose sur notre intérêt légitime à maintenir à jour les informations obligatoires (art. 6, par. 1, point f du RGPD)."
     },
     {
-      "number": 5,
+      "number": 8,
       "heading": "Tes droits",
       "body": "En vertu du RGPD, tu disposes notamment des droits d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition, ainsi que du droit d'introduire une réclamation auprès d'une autorité de contrôle. Les données de l'application sont généralement conservées localement sous ton contrôle ; tu peux donc les consulter, les modifier ou les supprimer. Pour les données d'un compte Google utilisé volontairement, Google est l'interlocuteur compétent."
     },
     {
-      "number": 6,
+      "number": 9,
       "heading": "Modifications de cette politique",
       "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible dans l'application et à l'adresse indiquée."
     }

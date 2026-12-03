@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-03.1",
   "language": "it",
   "title": "Informativa sulla privacy",
   "app": "FamilyBash",
-  "stand": "8 ottobre 2026",
+  "stand": "3 dicembre 2026",
   "sections": [
     {
       "number": 1,
@@ -14,25 +14,40 @@
     {
       "number": 2,
       "heading": "Gioco di gruppo locale",
-      "body": "FamilyBash tratta solo localmente su un dispositivo i nomi dei giocatori, le fasce d'età, lo stato del gioco e le impostazioni. L'app è pensata per famiglie e bambini; non esistono account o profili di analisi e pubblicità."
+      "body": "FamilyBash tratta i nomi dei giocatori, le fasce d'età, i risultati delle partite e le impostazioni localmente sul tuo dispositivo. Questi dati lasciano il dispositivo solo se usi il backup facoltativo su Google Drive o se esporti e condividi tu stesso un file di backup. L'app è pensata per famiglie e bambini; non esistono account utente FamilyBash, server propri né profili di analisi o pubblicità."
     },
     {
       "number": 3,
-      "heading": "Contenuti, Drive e cancellazione",
-      "body": "Puoi richiedere aggiornamenti dei contenuti da GitHub nelle impostazioni; GitHub riceve il tuo indirizzo IP. Il backup Pro facoltativo usa l'appDataFolder di Google Drive; Google tratta dati dell'account e di pagamento. Puoi eliminare i backup locali dove li hai salvati e quelli nel cloud nell'app o nel tuo account Google. Il backup automatico Android nel cloud è disattivato per questa app."
+      "heading": "Backup facoltativo su Google Drive (funzione Pro)",
+      "body": "Il backup su Google Drive è facoltativo. Per usarlo accedi con il tuo account Google; l'app ne mostra l'indirizzo e-mail. Quando avvii un backup, un file con i nomi dei giocatori, le fasce d'età, i gruppi di giocatori salvati, i risultati delle partite e le impostazioni viene trasmesso in forma cifrata e salvato nell'appDataFolder, un'area nascosta e riservata all'app nel tuo Google Drive. Noi non vi abbiamo accesso. Finché resti connesso, all'apertura della schermata di backup l'app può ripristinare l'accesso senza chiederti di nuovo l'account e leggere la data dell'ultimo backup. Google tratta in tale contesto dati dell'account e di connessione."
     },
     {
       "number": 4,
+      "heading": "Domanda sull'età prima dell'accesso Google",
+      "body": "Dalla versione 1.1.1, prima dell'accesso a Google l'app pone una domanda neutra sul tuo anno di nascita. L'anno di nascita non viene né salvato né trasmesso. Se la risposta non è sufficiente, sul dispositivo viene salvato un contrassegno di blocco e l'accesso Google non è disponibile. Senza aver superato la domanda non avviene nemmeno l'accesso automatico. Dalla versione 1.1.2, se la risposta è sufficiente non viene salvato nulla; l'autorizzazione ad accedere vale solo fino alla chiusura dell'app. La versione 1.1.1 salva invece sul dispositivo che la domanda è stata superata."
+    },
+    {
+      "number": 5,
+      "heading": "Acquisti tramite Google Play",
+      "body": "FamilyBash Pro è un acquisto in-app una tantum. Google Play tratta i dati di acquisto, di pagamento e dell'account. L'app utilizza solo lo stato dell'acquisto e lo salva sul dispositivo; non riceviamo dati di pagamento."
+    },
+    {
+      "number": 6,
+      "heading": "Contenuti di gioco, backup su file e cancellazione",
+      "body": "Puoi richiedere aggiornamenti dei contenuti da GitHub nelle impostazioni; GitHub riceve il tuo indirizzo IP. Un file di backup locale viene creato solo quando scegli l'esportazione ed è consegnato tramite il menu di condivisione alla destinazione scelta da te. Puoi eliminare i file di backup dove li hai salvati e il backup su Drive nell'app, dove puoi anche disconnetterti. Per rimuovere i dati dell'app sul dispositivo, incluso un contrassegno di blocco, cancella la memoria dell'app in Android o disinstallala. Il backup automatico Android nel cloud è disattivato per questa app."
+    },
+    {
+      "number": 7,
       "heading": "Recupero e aggiornamento dei testi legali",
       "body": "Per mantenere aggiornati le note legali e l'informativa sulla privacy, l'app recupera i testi legali pubblici da GitHub Pages o raw.githubusercontent.com al massimo una volta ogni 24 ore. Tecnicamente ciò trasmette il tuo indirizzo IP a GitHub. A noi non vengono trasmessi contenuti dell'app né profili di utilizzo. Senza connessione Internet vengono mostrate le versioni incluse nell'app. Il recupero si basa sul nostro legittimo interesse a mantenere aggiornate le informazioni obbligatorie (art. 6, par. 1, lett. f GDPR)."
     },
     {
-      "number": 5,
+      "number": 8,
       "heading": "I tuoi diritti",
       "body": "Ai sensi del GDPR hai in particolare diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità e opposizione, nonché il diritto di proporre reclamo a un'autorità di controllo. I dati dell'app sono generalmente conservati localmente sotto il tuo controllo, quindi puoi consultarli, modificarli o eliminarli lì. Per i dati di un account Google utilizzato volontariamente, il referente competente è Google."
     },
     {
-      "number": 6,
+      "number": 9,
       "heading": "Modifiche alla presente informativa",
       "body": "La presente informativa viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione attuale è disponibile nell'app e all'indirizzo indicato."
     }

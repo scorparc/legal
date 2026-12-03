@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-03.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "FamilyBash",
-  "stand": "8 October 2026",
+  "stand": "3 December 2026",
   "sections": [
     {
       "number": 1,
@@ -14,25 +14,40 @@
     {
       "number": 2,
       "heading": "Local party game",
-      "body": "FamilyBash processes player names, age groups, game state and settings locally on one device only. The app is designed for families and children; there is no user account and no analytics or advertising profile."
+      "body": "FamilyBash processes player names, age groups, game results and settings locally on your device. This data only leaves the device if you use the optional Google Drive backup or export and share a backup file yourself. The app is designed for families and children; there is no FamilyBash user account, no server of our own and no analytics or advertising profile."
     },
     {
       "number": 3,
-      "heading": "Game content, Drive and deletion",
-      "body": "You can request game content updates from GitHub in Settings; GitHub receives your IP address. The optional Pro backup uses your Google Drive appDataFolder; Google processes account and payment data. You can delete local file backups where you saved them and cloud backups in the app or your Google account. Android's automatic cloud backup for this app is disabled."
+      "heading": "Optional Google Drive backup (Pro feature)",
+      "body": "The Google Drive backup is voluntary. To use it, you sign in with your Google account; the app displays its email address. When you start a backup, a file containing player names, age groups, saved player groups, game results and settings is transferred in encrypted form and stored in the appDataFolder, a hidden, app-specific area in your own Google Drive. We have no access to it. While you are signed in, the app may restore the sign-in without asking you to choose the account again when you open the backup screen, and retrieve the time of the last backup. Google processes account and connection data in this context."
     },
     {
       "number": 4,
+      "heading": "Age question before Google sign-in",
+      "body": "From app version 1.1.1, the app asks a neutral question about your year of birth before the Google sign-in. The year of birth is neither stored nor transmitted. If the answer does not qualify, a block flag is stored on the device and Google sign-in is not available. Without passing the question, there is no automatic sign-in either. From app version 1.1.2, nothing is stored if the answer qualifies; the permission to use sign-in lasts only until the app is closed. Version 1.1.1, by contrast, stores on the device that the question was passed."
+    },
+    {
+      "number": 5,
+      "heading": "Purchases through Google Play",
+      "body": "FamilyBash Pro is a one-time in-app purchase. Google Play processes the purchase, payment and account data. The app only uses the purchase status and stores it on the device; we do not receive payment data."
+    },
+    {
+      "number": 6,
+      "heading": "Game content, file backup and deletion",
+      "body": "You can request game content updates from GitHub in Settings; GitHub receives your IP address. A local backup file is only created when you choose to export, and is handed via the share dialog to the destination you choose. You can delete local file backups where you saved them and the Drive backup in the app, where you can also sign out. To remove the app data on the device, including a block flag, clear the app storage in Android or uninstall the app. Android's automatic cloud backup for this app is disabled."
+    },
+    {
+      "number": 7,
       "heading": "Fetching and updating the legal texts",
       "body": "To keep the legal notice and privacy policy current, the app fetches the public legal texts from GitHub Pages or raw.githubusercontent.com at most once every 24 hours. This technically transmits your IP address to GitHub. No app content or usage profile is transmitted to us. Without an internet connection, the versions bundled with the app are shown. The fetch is based on our legitimate interest in keeping mandatory information current (Art. 6(1)(f) GDPR)."
     },
     {
-      "number": 5,
+      "number": 8,
       "heading": "Your rights",
       "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. App data is generally stored locally under your control, so you can inspect, change or delete it there. For data in a Google account used voluntarily, Google is the relevant contact."
     },
     {
-      "number": 6,
+      "number": 9,
       "heading": "Changes to this policy",
       "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available in the app and at the linked address."
     }

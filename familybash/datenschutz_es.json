@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-03.1",
   "language": "es",
   "title": "Política de privacidad",
   "app": "FamilyBash",
-  "stand": "8 de octubre de 2026",
+  "stand": "3 de diciembre de 2026",
   "sections": [
     {
       "number": 1,
@@ -14,25 +14,40 @@
     {
       "number": 2,
       "heading": "Juego local para fiestas",
-      "body": "FamilyBash trata nombres de jugadores, grupos de edad, estado de juego y ajustes solo localmente en un dispositivo. La aplicación está pensada para familias y niños; no hay cuenta ni perfil de análisis o publicidad."
+      "body": "FamilyBash trata los nombres de los jugadores, los grupos de edad, los resultados de las partidas y los ajustes localmente en tu dispositivo. Estos datos solo salen del dispositivo si usas la copia de seguridad opcional en Google Drive o si tú mismo exportas y compartes un archivo de copia de seguridad. La aplicación está pensada para familias y niños; no hay cuenta de usuario de FamilyBash, ni servidor propio, ni perfiles de análisis o publicidad."
     },
     {
       "number": 3,
-      "heading": "Contenido, Drive y eliminación",
-      "body": "Puedes solicitar actualizaciones del contenido desde GitHub en Ajustes; GitHub recibe tu dirección IP. La copia Pro opcional utiliza el appDataFolder de Google Drive; Google trata datos de cuenta y pago. Puedes eliminar las copias locales donde las guardaste y las copias en la nube desde la aplicación o tu cuenta de Google. La copia automática en la nube de Android está desactivada para esta aplicación."
+      "heading": "Copia de seguridad opcional en Google Drive (función Pro)",
+      "body": "La copia de seguridad en Google Drive es voluntaria. Para usarla inicias sesión con tu cuenta de Google; la aplicación muestra su dirección de correo electrónico. Cuando inicias una copia, un archivo con los nombres de los jugadores, los grupos de edad, los grupos de jugadores guardados, los resultados de las partidas y los ajustes se transmite cifrado y se guarda en el appDataFolder, un área oculta y propia de la aplicación en tu propio Google Drive. No tenemos acceso a él. Mientras sigas conectado, la aplicación puede restablecer la sesión sin volver a pedirte la cuenta al abrir la pantalla de copia de seguridad y consultar la fecha de la última copia. Google trata para ello datos de cuenta y de conexión."
     },
     {
       "number": 4,
+      "heading": "Pregunta de edad antes de iniciar sesión en Google",
+      "body": "A partir de la versión 1.1.1, la aplicación hace una pregunta neutra sobre tu año de nacimiento antes del inicio de sesión en Google. El año de nacimiento no se guarda ni se transmite. Si la respuesta no es suficiente, se guarda en el dispositivo una marca de bloqueo y el inicio de sesión en Google no está disponible. Sin superar la pregunta tampoco hay inicio de sesión automático. A partir de la versión 1.1.2 no se guarda nada si la respuesta es suficiente; el permiso para iniciar sesión solo dura hasta que se cierra la aplicación. La versión 1.1.1, en cambio, guarda en el dispositivo que se superó la pregunta."
+    },
+    {
+      "number": 5,
+      "heading": "Compras a través de Google Play",
+      "body": "FamilyBash Pro es una compra única dentro de la aplicación. Google Play trata los datos de compra, pago y cuenta. La aplicación solo utiliza el estado de la compra y lo guarda en el dispositivo; no recibimos datos de pago."
+    },
+    {
+      "number": 6,
+      "heading": "Contenido del juego, copia en archivo y eliminación",
+      "body": "Puedes solicitar actualizaciones del contenido desde GitHub en Ajustes; GitHub recibe tu dirección IP. El archivo local de copia de seguridad solo se crea cuando eliges exportar y se entrega mediante el menú de compartir al destino que elijas. Puedes eliminar las copias en archivo donde las guardaste y la copia de Drive desde la aplicación, donde también puedes cerrar sesión. Para eliminar los datos de la aplicación en el dispositivo, incluida una marca de bloqueo, borra el almacenamiento de la aplicación en Android o desinstálala. La copia automática en la nube de Android está desactivada para esta aplicación."
+    },
+    {
+      "number": 7,
       "heading": "Consulta y actualización de los textos legales",
       "body": "Para mantener actualizado el aviso legal y la política de privacidad, la aplicación consulta los textos legales públicos de GitHub Pages o raw.githubusercontent.com como máximo una vez cada 24 horas. Esto transmite técnicamente tu dirección IP a GitHub. No nos envías contenido de la aplicación ni un perfil de uso. Sin conexión a Internet se muestran las versiones incluidas en la aplicación. La consulta se basa en nuestro interés legítimo por mantener actualizada la información obligatoria (art. 6, apdo. 1, letra f del RGPD)."
     },
     {
-      "number": 5,
+      "number": 8,
       "heading": "Tus derechos",
       "body": "Conforme al RGPD tienes, en particular, derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición, así como derecho a presentar una reclamación ante una autoridad de control. Los datos de la aplicación se guardan normalmente de forma local bajo tu control, por lo que puedes consultarlos, modificarlos o eliminarlos allí. Para los datos de una cuenta de Google utilizada voluntariamente, el contacto competente es Google."
     },
     {
-      "number": 6,
+      "number": 9,
       "heading": "Cambios de esta política",
       "body": "Esta política se actualizará cuando cambien la aplicación, los servicios utilizados o el tratamiento de datos. La versión actual está disponible en la aplicación y en la dirección enlazada."
     }
