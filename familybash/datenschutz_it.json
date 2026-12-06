@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-03.1",
+  "version": "2026-12-06.1",
   "language": "it",
   "title": "Informativa sulla privacy",
   "app": "FamilyBash",
-  "stand": "3 dicembre 2026",
+  "stand": "6 dicembre 2026",
   "sections": [
     {
       "number": 1,
@@ -24,7 +24,7 @@
     {
       "number": 4,
       "heading": "Domanda sull'età prima dell'accesso Google",
-      "body": "Dalla versione 1.1.1, prima dell'accesso a Google l'app pone una domanda neutra sul tuo anno di nascita. L'anno di nascita non viene né salvato né trasmesso. Se la risposta non è sufficiente, sul dispositivo viene salvato un contrassegno di blocco e l'accesso Google non è disponibile. Senza aver superato la domanda non avviene nemmeno l'accesso automatico. Dalla versione 1.1.2, se la risposta è sufficiente non viene salvato nulla; l'autorizzazione ad accedere vale solo fino alla chiusura dell'app. La versione 1.1.1 salva invece sul dispositivo che la domanda è stata superata."
+      "body": "Dalla versione 1.1.1, prima dell'accesso a Google l'app pone una domanda neutra sul tuo anno di nascita. L'anno di nascita non viene né salvato né trasmesso. Se la risposta non è sufficiente, sul dispositivo viene salvato un contrassegno di blocco e l'accesso Google non è disponibile. Senza aver superato la domanda non avviene nemmeno l'accesso automatico. Se la risposta è sufficiente non viene salvato nulla; viene salvato solo il contrassegno di blocco. Dalla versione 1.1.3, l'autorizzazione ad accedere a Google vale al massimo 30 minuti e termina prima non appena l'app passa in secondo piano o viene chiusa; la domanda viene poi riproposta. Nella versione 1.1.2 l'autorizzazione valeva fino alla chiusura dell'app. La versione 1.1.1 salva invece sul dispositivo che la domanda è stata superata."
     },
     {
       "number": 5,
@@ -38,16 +38,26 @@
     },
     {
       "number": 7,
-      "heading": "Recupero e aggiornamento dei testi legali",
-      "body": "Per mantenere aggiornati le note legali e l'informativa sulla privacy, l'app recupera i testi legali pubblici da GitHub Pages o raw.githubusercontent.com al massimo una volta ogni 24 ore. Tecnicamente ciò trasmette il tuo indirizzo IP a GitHub. A noi non vengono trasmessi contenuti dell'app né profili di utilizzo. Senza connessione Internet vengono mostrate le versioni incluse nell'app. Il recupero si basa sul nostro legittimo interesse a mantenere aggiornate le informazioni obbligatorie (art. 6, par. 1, lett. f GDPR)."
+      "heading": "Valutazione su Google Play",
+      "body": "Dopo partite completate, l'app può mostrare la scheda di valutazione di Google Play, al più presto dalla seconda partita completata e al massimo ogni 120 giorni. La scheda viene mostrata e trattata da Google Play; se e che cosa valutare lo decidi lì. L'app non riceve alcun contenuto della valutazione. In locale vengono salvati solo il numero di partite completate e il momento dell'ultima richiesta. La voce «Valuta l'app» nelle impostazioni apre soltanto la pagina dello store."
     },
     {
       "number": 8,
+      "heading": "Bambini e genitori",
+      "body": "FamilyBash non contiene pubblicità, tracciamento, analisi né account. I nomi dei giocatori e le fasce d'età dei bambini restano sul dispositivo. Lo lasciano solo se una persona ammessa dopo la domanda sull'età usa il backup facoltativo su Google Drive, oppure se qualcuno esporta un file di backup e lo condivide. L'accesso a Google è bloccato dopo una risposta non sufficiente. I genitori possono contattarci per domande all'indirizzo vardholt@gmail.com; possono cancellare da soli i dati sul dispositivo svuotando la memoria dell'app in Android o disinstallandola."
+    },
+    {
+      "number": 9,
+      "heading": "Recupero e aggiornamento dei testi legali",
+      "body": "Per mantenere aggiornati le note legali e l'informativa sulla privacy, l'app recupera i testi legali pubblici da raw.githubusercontent.com (GitHub) al massimo una volta ogni 24 ore, senza che tu debba fare nulla. Tecnicamente ciò trasmette il tuo indirizzo IP a GitHub. A noi non vengono trasmessi contenuti dell'app né profili di utilizzo. Senza connessione Internet vengono mostrate le versioni incluse nell'app. Il recupero si basa sul nostro legittimo interesse a mantenere aggiornate le informazioni obbligatorie (art. 6, par. 1, lett. f GDPR)."
+    },
+    {
+      "number": 10,
       "heading": "I tuoi diritti",
       "body": "Ai sensi del GDPR hai in particolare diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità e opposizione, nonché il diritto di proporre reclamo a un'autorità di controllo. I dati dell'app sono generalmente conservati localmente sotto il tuo controllo, quindi puoi consultarli, modificarli o eliminarli lì. Per i dati di un account Google utilizzato volontariamente, il referente competente è Google."
     },
     {
-      "number": 9,
+      "number": 11,
       "heading": "Modifiche alla presente informativa",
       "body": "La presente informativa viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione attuale è disponibile nell'app e all'indirizzo indicato."
     }

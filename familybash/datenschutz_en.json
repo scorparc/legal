@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-03.1",
+  "version": "2026-12-06.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "FamilyBash",
-  "stand": "3 December 2026",
+  "stand": "6 December 2026",
   "sections": [
     {
       "number": 1,
@@ -24,7 +24,7 @@
     {
       "number": 4,
       "heading": "Age question before Google sign-in",
-      "body": "From app version 1.1.1, the app asks a neutral question about your year of birth before the Google sign-in. The year of birth is neither stored nor transmitted. If the answer does not qualify, a block flag is stored on the device and Google sign-in is not available. Without passing the question, there is no automatic sign-in either. From app version 1.1.2, nothing is stored if the answer qualifies; the permission to use sign-in lasts only until the app is closed. Version 1.1.1, by contrast, stores on the device that the question was passed."
+      "body": "From app version 1.1.1, the app asks a neutral question about your year of birth before the Google sign-in. The year of birth is neither stored nor transmitted. If the answer does not qualify, a block flag is stored on the device and Google sign-in is not available. Without passing the question, there is no automatic sign-in either. If the answer qualifies, nothing is stored; only the block flag is stored. From app version 1.1.3, the permission to use Google sign-in lasts at most 30 minutes and ends earlier as soon as the app is moved to the background or closed; the question is then asked again. In version 1.1.2, the permission lasted until the app was closed. Version 1.1.1, by contrast, stores on the device that the question was passed."
     },
     {
       "number": 5,
@@ -38,16 +38,26 @@
     },
     {
       "number": 7,
-      "heading": "Fetching and updating the legal texts",
-      "body": "To keep the legal notice and privacy policy current, the app fetches the public legal texts from GitHub Pages or raw.githubusercontent.com at most once every 24 hours. This technically transmits your IP address to GitHub. No app content or usage profile is transmitted to us. Without an internet connection, the versions bundled with the app are shown. The fetch is based on our legitimate interest in keeping mandatory information current (Art. 6(1)(f) GDPR)."
+      "heading": "Review in Google Play",
+      "body": "After completed games, the app may show the Google Play review card, from the second completed game at the earliest and at most every 120 days. The card is displayed and processed by Google Play; whether and what you rate is up to you there. The app receives no review content. Only the number of completed games and the time of the last request are stored locally. The \"Rate app\" entry in Settings merely opens the store page."
     },
     {
       "number": 8,
+      "heading": "Children and parents",
+      "body": "FamilyBash contains no advertising, no tracking, no analytics and no accounts. Player names and age groups of children stay on the device. They only leave it if a person admitted after the age question uses the optional Google Drive backup, or if someone exports a backup file and shares it. Google sign-in is blocked after an answer that does not qualify. Parents can contact us with questions at vardholt@gmail.com; they can delete the data on the device themselves by clearing the app storage in Android or uninstalling the app."
+    },
+    {
+      "number": 9,
+      "heading": "Fetching and updating the legal texts",
+      "body": "To keep the legal notice and privacy policy current, the app fetches the public legal texts from raw.githubusercontent.com (GitHub) at most once every 24 hours, without you having to do anything. This technically transmits your IP address to GitHub. No app content or usage profile is transmitted to us. Without an internet connection, the versions bundled with the app are shown. The fetch is based on our legitimate interest in keeping mandatory information current (Art. 6(1)(f) GDPR)."
+    },
+    {
+      "number": 10,
       "heading": "Your rights",
       "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. App data is generally stored locally under your control, so you can inspect, change or delete it there. For data in a Google account used voluntarily, Google is the relevant contact."
     },
     {
-      "number": 9,
+      "number": 11,
       "heading": "Changes to this policy",
       "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available in the app and at the linked address."
     }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-03.1",
+  "version": "2026-12-06.1",
   "language": "fr",
   "title": "Politique de confidentialité",
   "app": "FamilyBash",
-  "stand": "3 décembre 2026",
+  "stand": "6 décembre 2026",
   "sections": [
     {
       "number": 1,
@@ -24,7 +24,7 @@
     {
       "number": 4,
       "heading": "Question sur l'âge avant la connexion Google",
-      "body": "À partir de la version 1.1.1, l'application pose une question neutre sur ton année de naissance avant la connexion Google. L'année de naissance n'est ni enregistrée ni transmise. Si la réponse ne suffit pas, un marqueur de blocage est enregistré sur l'appareil et la connexion Google n'est pas disponible. Sans réponse suffisante, il n'y a pas non plus de connexion automatique. À partir de la version 1.1.2, rien n'est enregistré si la réponse suffit ; l'autorisation de se connecter ne dure que jusqu'à la fermeture de l'application. La version 1.1.1, en revanche, enregistre sur l'appareil que la question a été validée."
+      "body": "À partir de la version 1.1.1, l'application pose une question neutre sur ton année de naissance avant la connexion Google. L'année de naissance n'est ni enregistrée ni transmise. Si la réponse ne suffit pas, un marqueur de blocage est enregistré sur l'appareil et la connexion Google n'est pas disponible. Sans réponse suffisante, il n'y a pas non plus de connexion automatique. Si la réponse suffit, rien n'est enregistré ; seul le marqueur de blocage l'est. À partir de la version 1.1.3, l'autorisation de se connecter à Google dure au maximum 30 minutes et prend fin plus tôt dès que l'application passe en arrière-plan ou est fermée ; la question est alors reposée. Dans la version 1.1.2, l'autorisation durait jusqu'à la fermeture de l'application. La version 1.1.1, en revanche, enregistre sur l'appareil que la question a été validée."
     },
     {
       "number": 5,
@@ -38,16 +38,26 @@
     },
     {
       "number": 7,
-      "heading": "Consultation et mise à jour des textes légaux",
-      "body": "Pour maintenir à jour les mentions légales et la politique de confidentialité, l'application consulte les textes légaux publics de GitHub Pages ou raw.githubusercontent.com au maximum une fois toutes les 24 heures. Cette opération transmet techniquement ton adresse IP à GitHub. Aucun contenu de l'application ni profil d'utilisation ne nous est transmis. Sans connexion Internet, les versions intégrées à l'application sont affichées. La consultation repose sur notre intérêt légitime à maintenir à jour les informations obligatoires (art. 6, par. 1, point f du RGPD)."
+      "heading": "Évaluation dans Google Play",
+      "body": "Après des parties terminées, l'application peut afficher la carte d'évaluation de Google Play, au plus tôt à partir de la deuxième partie terminée et au maximum tous les 120 jours. La carte est affichée et traitée par Google Play ; c'est là que tu décides si et quoi évaluer. L'application ne reçoit aucun contenu d'évaluation. Seuls le nombre de parties terminées et le moment de la dernière demande sont enregistrés localement. L'entrée « Évaluer l'application » dans les paramètres ouvre uniquement la page du store."
     },
     {
       "number": 8,
+      "heading": "Enfants et parents",
+      "body": "FamilyBash ne contient ni publicité, ni suivi, ni analyse, ni compte. Les noms des joueurs et les groupes d'âge des enfants restent sur l'appareil. Ils ne le quittent que si une personne admise après la question sur l'âge utilise la sauvegarde Google Drive facultative, ou si quelqu'un exporte un fichier de sauvegarde et le partage. La connexion Google est bloquée après une réponse insuffisante. Les parents peuvent nous contacter pour toute question à vardholt@gmail.com ; ils peuvent eux-mêmes supprimer les données de l'appareil en effaçant le stockage de l'application dans Android ou en la désinstallant."
+    },
+    {
+      "number": 9,
+      "heading": "Consultation et mise à jour des textes légaux",
+      "body": "Pour maintenir à jour les mentions légales et la politique de confidentialité, l'application consulte les textes légaux publics de raw.githubusercontent.com (GitHub) au maximum une fois toutes les 24 heures, sans action de ta part. Cette opération transmet techniquement ton adresse IP à GitHub. Aucun contenu de l'application ni profil d'utilisation ne nous est transmis. Sans connexion Internet, les versions intégrées à l'application sont affichées. La consultation repose sur notre intérêt légitime à maintenir à jour les informations obligatoires (art. 6, par. 1, point f du RGPD)."
+    },
+    {
+      "number": 10,
       "heading": "Tes droits",
       "body": "En vertu du RGPD, tu disposes notamment des droits d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition, ainsi que du droit d'introduire une réclamation auprès d'une autorité de contrôle. Les données de l'application sont généralement conservées localement sous ton contrôle ; tu peux donc les consulter, les modifier ou les supprimer. Pour les données d'un compte Google utilisé volontairement, Google est l'interlocuteur compétent."
     },
     {
-      "number": 9,
+      "number": 11,
       "heading": "Modifications de cette politique",
       "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible dans l'application et à l'adresse indiquée."
     }
