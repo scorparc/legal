@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-08.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "BonSafe",
-  "stand": "8 October 2026",
+  "stand": "8 December 2026",
   "sections": [
     {
       "number": 1,
@@ -14,7 +14,7 @@
     {
       "number": 2,
       "heading": "Core principle: your data stays on your device",
-      "body": "BonSafe is an offline app for receipts and warranties. Retailer, purchase date, amount, item name, categories, notes, warranty and return deadlines, and receipt photos are stored exclusively locally. No user account is required. We operate no own server and use no analytics, tracking or advertising SDKs."
+      "body": "BonSafe is an offline app for receipts and warranties. Retailer, purchase date, amount, item name, brand, model, serial and order number, categories, notes, warranty and return deadlines, receipt photos and attached PDF invoices are stored on your device. They leave it only when you use a backup, an export or sharing yourself. No user account is required. We operate no own server and use no analytics, tracking or advertising SDKs."
     },
     {
       "number": 3,
@@ -39,30 +39,40 @@
     {
       "number": 7,
       "heading": "Local backup, export and sharing",
-      "body": "Backup files and PDF exports are created locally. They are shared only when you actively open the system share dialog; you choose the recipient."
+      "body": "Backup files and PDF exports are created locally. They are shared only when you actively open the system share dialog; you choose the recipient. The calendar export creates a file with deadlines, retailer and item name, which you hand to a calendar app yourself. \"Feedback\" opens your email app; only the app version and language are filled in. We receive what you send, including your email address, and use it only to handle your request (Art. 6(1)(f) GDPR)."
     },
     {
       "number": 8,
+      "heading": "App lock",
+      "body": "The optional app lock uses your device's screen lock or biometrics. Android performs the check; the app only learns whether it succeeded and receives no biometric data."
+    },
+    {
+      "number": 9,
+      "heading": "Review request",
+      "body": "From time to time the app asks for a rating through Google Play's In-App Review. Google displays and processes it as an independent controller; the app does not learn whether or how you rated."
+    },
+    {
+      "number": 10,
       "heading": "Deleting data",
       "body": "Delete individual receipts in the app. Remove all local data by uninstalling or using Android's Clear storage option. Delete a Drive backup in the app or in your Google account under Google Drive → Settings → Manage apps → BonSafe. Deleted receipts first move to the trash and stay restorable there for 30 days; after that they are permanently removed from the device together with their photos. You can also delete them permanently right away from the trash."
     },
     {
-      "number": 9,
+      "number": 11,
       "heading": "References to other apps",
       "body": "Settings may show a \"More apps\" area. The list used for it is fetched together with the legal texts from the same public repository, at most once every 24 hours; the same note about your IP address applies as for fetching the legal texts. No information about you or your receipts is transmitted, and the list is not personalised. Opening an entry launches the Google Play Store, for which Google is independently responsible. The legal basis is our legitimate interest in informing you about our own apps (Art. 6(1)(f) GDPR)."
     },
     {
-      "number": 10,
+      "number": 12,
       "heading": "Fetching and updating the legal texts",
       "body": "To keep the legal notice and privacy policy current, the app fetches the public legal texts from GitHub Pages or raw.githubusercontent.com at most once every 24 hours. This technically transmits your IP address to GitHub. No app content or usage profile is transmitted to us. Without an internet connection, the versions bundled with the app are shown. The fetch is based on our legitimate interest in keeping mandatory information current (Art. 6(1)(f) GDPR)."
     },
     {
-      "number": 11,
+      "number": 13,
       "heading": "Your rights",
       "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. App data is generally stored locally under your control, so you can inspect, change or delete it there. For data in a Google account used voluntarily, Google is the relevant contact."
     },
     {
-      "number": 12,
+      "number": 14,
       "heading": "Changes to this policy",
       "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available in the app and at the linked address."
     }

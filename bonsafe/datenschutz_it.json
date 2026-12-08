@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-08.1",
   "language": "it",
   "title": "Informativa sulla privacy",
   "app": "BonSafe",
-  "stand": "8 ottobre 2026",
+  "stand": "8 dicembre 2026",
   "sections": [
     {
       "number": 1,
@@ -14,7 +14,7 @@
     {
       "number": 2,
       "heading": "Principio di base: i tuoi dati restano sul dispositivo",
-      "body": "BonSafe è un'app offline per ricevute e garanzie. Esercente, data di acquisto, importo, articolo, categorie, note, scadenze di garanzia e reso e foto delle ricevute vengono salvati esclusivamente in locale. Non è necessario alcun account. Non gestiamo un nostro server e non utilizziamo SDK di analisi, tracciamento o pubblicità."
+      "body": "BonSafe è un'app offline per ricevute e garanzie. Esercente, data di acquisto, importo, articolo, marca, modello, numero di serie e d'ordine, categorie, note, scadenze di garanzia e reso, foto delle ricevute e fatture PDF allegate vengono salvati sul tuo dispositivo. Lo lasciano solo quando usi tu un backup, un'esportazione o la condivisione. Non è necessario alcun account. Non gestiamo un nostro server e non utilizziamo SDK di analisi, tracciamento o pubblicità."
     },
     {
       "number": 3,
@@ -39,30 +39,40 @@
     {
       "number": 7,
       "heading": "Backup locale, esportazione e condivisione",
-      "body": "I file di backup e i PDF vengono creati localmente. Vengono condivisi solo quando apri attivamente il dialogo di condivisione del sistema; scegli tu il destinatario."
+      "body": "I file di backup e i PDF vengono creati localmente. Vengono condivisi solo quando apri attivamente il dialogo di condivisione del sistema; scegli tu il destinatario. L'esportazione nel calendario crea un file con scadenze, esercente e articolo, che consegni tu a un'app di calendario. \"Feedback\" apre la tua app di posta; sono precompilate solo la versione dell'app e la lingua. Riceviamo ciò che invii, compreso il tuo indirizzo e-mail, e lo usiamo solo per gestire la tua richiesta (art. 6, par. 1, lett. f GDPR)."
     },
     {
       "number": 8,
+      "heading": "Blocco dell'app",
+      "body": "Il blocco facoltativo utilizza il blocco schermo o la biometria del tuo dispositivo. La verifica è svolta da Android; l'app sa solo se è riuscita e non riceve dati biometrici."
+    },
+    {
+      "number": 9,
+      "heading": "Richiesta di recensione",
+      "body": "Di tanto in tanto l'app chiede una valutazione tramite la funzione In-App Review di Google Play. Google la mostra e la tratta come titolare autonomo; l'app non sa se né come hai valutato."
+    },
+    {
+      "number": 10,
       "heading": "Cancellazione dei dati",
       "body": "Elimina le ricevute singole nell'app. Rimuovi tutti i dati locali disinstallando l'app o usando l'opzione per cancellare lo spazio di archiviazione di Android. Elimina un backup Drive nell'app o nel tuo account Google, in Google Drive → Impostazioni → Gestisci app → BonSafe. Gli scontrini eliminati finiscono prima nel cestino e restano ripristinabili per 30 giorni; poi vengono rimossi definitivamente dal dispositivo insieme alle foto. Dal cestino puoi anche eliminarli subito in modo definitivo."
     },
     {
-      "number": 9,
+      "number": 11,
       "heading": "Riferimenti ad altre app",
       "body": "Nelle impostazioni può comparire una sezione \"Altre app\". L'elenco utilizzato viene scaricato insieme ai testi legali dallo stesso repository pubblico, al massimo una volta ogni 24 ore; vale la stessa indicazione sull'indirizzo IP prevista per il recupero dei testi legali. Non vengono trasmessi dati su di te o sulle tue ricevute e l'elenco non è personalizzato. Aprendo una voce si avvia il Google Play Store, di cui Google è titolare autonomo. La base giuridica è il nostro legittimo interesse a informare sulle nostre app (art. 6, par. 1, lett. f, GDPR)."
     },
     {
-      "number": 10,
+      "number": 12,
       "heading": "Recupero e aggiornamento dei testi legali",
       "body": "Per mantenere aggiornati le note legali e l'informativa sulla privacy, l'app recupera i testi legali pubblici da GitHub Pages o raw.githubusercontent.com al massimo una volta ogni 24 ore. Tecnicamente ciò trasmette il tuo indirizzo IP a GitHub. A noi non vengono trasmessi contenuti dell'app né profili di utilizzo. Senza connessione Internet vengono mostrate le versioni incluse nell'app. Il recupero si basa sul nostro legittimo interesse a mantenere aggiornate le informazioni obbligatorie (art. 6, par. 1, lett. f GDPR)."
     },
     {
-      "number": 11,
+      "number": 13,
       "heading": "I tuoi diritti",
       "body": "Ai sensi del GDPR hai in particolare diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità e opposizione, nonché il diritto di proporre reclamo a un'autorità di controllo. I dati dell'app sono generalmente conservati localmente sotto il tuo controllo, quindi puoi consultarli, modificarli o eliminarli lì. Per i dati di un account Google utilizzato volontariamente, il referente competente è Google."
     },
     {
-      "number": 12,
+      "number": 14,
       "heading": "Modifiche alla presente informativa",
       "body": "La presente informativa viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione attuale è disponibile nell'app e all'indirizzo indicato."
     }

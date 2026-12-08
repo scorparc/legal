@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-08.1",
   "language": "de",
   "title": "Datenschutzerklärung",
   "app": "BonSafe",
-  "stand": "8. Oktober 2026",
+  "stand": "8. Dezember 2026",
   "sections": [
     {
       "number": 1,
@@ -14,7 +14,7 @@
     {
       "number": 2,
       "heading": "Grundprinzip: Deine Daten bleiben auf deinem Gerät",
-      "body": "BonSafe ist eine Offline-App zur Verwaltung von Kassenbons und Garantien. Händler, Kaufdatum, Betrag, Artikelbezeichnung, Kategorien, Notizen, Garantie- und Rückgabefristen sowie Belegfotos werden ausschließlich lokal gespeichert. Es ist kein Nutzerkonto erforderlich. Wir betreiben keinen eigenen Server und verwenden keine Analyse-, Tracking- oder Werbe-SDKs."
+      "body": "BonSafe ist eine Offline-App zur Verwaltung von Kassenbons und Garantien. Händler, Kaufdatum, Betrag, Artikelbezeichnung, Marke, Modell, Serien- und Bestellnummer, Kategorien, Notizen, Garantie- und Rückgabefristen sowie Belegfotos und angehängte PDF-Rechnungen werden auf deinem Gerät gespeichert. Sie verlassen es nur, wenn du selbst eine Sicherung, einen Export oder das Teilen nutzt. Es ist kein Nutzerkonto erforderlich. Wir betreiben keinen eigenen Server und verwenden keine Analyse-, Tracking- oder Werbe-SDKs."
     },
     {
       "number": 3,
@@ -39,30 +39,40 @@
     {
       "number": 7,
       "heading": "Lokale Sicherung, Export und Teilen",
-      "body": "Sicherungsdateien und PDF-Exporte werden lokal erzeugt. Eine Weitergabe erfolgt nur, wenn du den System-Teilen-Dialog aktiv öffnest; du bestimmst den Empfänger."
+      "body": "Sicherungsdateien und PDF-Exporte werden lokal erzeugt. Eine Weitergabe erfolgt nur, wenn du den System-Teilen-Dialog aktiv öffnest; du bestimmst den Empfänger. Der Kalender-Export erzeugt eine Datei mit Fristen, Händler und Artikelbezeichnung, die du selbst an eine Kalender-App weitergibst. Über „Feedback“ öffnet sich dein E-Mail-Programm; vorausgefüllt sind nur App-Version und Sprache. Wir erhalten, was du absendest, samt deiner E-Mail-Adresse, und nutzen es nur zur Bearbeitung deines Anliegens (Art. 6 Abs. 1 lit. f DSGVO)."
     },
     {
       "number": 8,
+      "heading": "App-Sperre",
+      "body": "Die freiwillige App-Sperre nutzt die Displaysperre beziehungsweise Biometrie deines Geräts. Die Prüfung übernimmt Android; die App erfährt nur, ob sie erfolgreich war, und erhält keine biometrischen Daten."
+    },
+    {
+      "number": 9,
+      "heading": "Bewertungsanfrage",
+      "body": "Gelegentlich bittet die App über die Bewertungsfunktion von Google Play (In-App Review) um eine Bewertung. Anzeige und Verarbeitung übernimmt Google als eigenständiger Verantwortlicher; die App erfährt nicht, ob oder wie du bewertet hast."
+    },
+    {
+      "number": 10,
       "heading": "Datenlöschung",
       "body": "Einzelne Belege löschst du in der App. Alle lokalen Daten entfernst du durch Deinstallation oder über \"Speicher löschen\" in Android. Ein Drive-Backup löschst du in der App oder in deinem Google-Konto unter Google Drive → Einstellungen → Apps verwalten → BonSafe. Gelöschte Belege wandern zunächst in den Papierkorb und bleiben dort 30 Tage lang wiederherstellbar; danach werden sie samt ihren Fotos endgültig vom Gerät entfernt. Im Papierkorb kannst du sie auch sofort endgültig löschen."
     },
     {
-      "number": 9,
+      "number": 11,
       "heading": "Hinweise auf weitere Apps",
       "body": "In den Einstellungen kann ein Bereich \"Weitere Apps\" erscheinen. Die dafür verwendete Liste wird zusammen mit den Rechtstexten aus demselben öffentlichen Repository geladen, höchstens einmal alle 24 Stunden; es gilt derselbe Hinweis zur IP-Adresse wie beim Abruf der Rechtstexte. Es werden keine Angaben über dich oder deine Belege übertragen, und die Liste wird nicht personalisiert. Öffnest du einen Eintrag, wird der Google-Play-Store aufgerufen; dafür ist Google eigenständig verantwortlich. Rechtsgrundlage ist unser berechtigtes Interesse an der Information über eigene Apps (Art. 6 Abs. 1 lit. f DSGVO)."
     },
     {
-      "number": 10,
+      "number": 12,
       "heading": "Abruf und Aktualisierung der Rechtstexte",
       "body": "Damit Impressum und Datenschutzerklärung aktuell bleiben, ruft die App die öffentlichen Rechtstexte von GitHub Pages beziehungsweise raw.githubusercontent.com höchstens einmal alle 24 Stunden ab. Dabei wird technisch bedingt deine IP-Adresse an GitHub übertragen. Es werden keine App-Inhalte oder Nutzungsprofile an uns übermittelt. Ohne Internetverbindung werden die mit der App ausgelieferten Fassungen angezeigt. Der Abruf erfolgt in unserem berechtigten Interesse an aktuellen Pflichtinformationen (Art. 6 Abs. 1 lit. f DSGVO)."
     },
     {
-      "number": 11,
+      "number": 13,
       "heading": "Deine Rechte",
       "body": "Du hast nach der DSGVO insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde. Da die App-Daten grundsätzlich lokal bei dir liegen, kannst du sie dort selbst einsehen, ändern oder löschen. Für Daten in einem freiwillig genutzten Google-Konto ist Google der zuständige Ansprechpartner."
     },
     {
-      "number": 12,
+      "number": 14,
       "heading": "Änderungen dieser Erklärung",
       "body": "Diese Datenschutzerklärung wird bei Änderungen der App, der eingesetzten Dienste oder der Datenverarbeitung angepasst. Die jeweils aktuelle Fassung ist in der App und unter der verlinkten Adresse abrufbar."
     }

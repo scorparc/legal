@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-08.1",
   "language": "pt",
   "title": "Política de privacidade",
   "app": "BonSafe",
-  "stand": "8 de outubro de 2026",
+  "stand": "8 de dezembro de 2026",
   "sections": [
     {
       "number": 1,
@@ -14,7 +14,7 @@
     {
       "number": 2,
       "heading": "Princípio fundamental: os teus dados ficam no dispositivo",
-      "body": "BonSafe é uma aplicação offline para recibos e garantias. O comerciante, a data de compra, o valor, o artigo, as categorias, as notas, os prazos de garantia e devolução e as fotografias dos recibos são guardados exclusivamente localmente. Não é necessária uma conta. Não operamos um servidor próprio nem utilizamos SDK de análise, rastreio ou publicidade."
+      "body": "BonSafe é uma aplicação offline para recibos e garantias. O comerciante, a data de compra, o valor, o artigo, a marca, o modelo, o número de série e de encomenda, as categorias, as notas, os prazos de garantia e devolução, as fotografias dos recibos e as faturas PDF anexadas são guardados no teu dispositivo. Só saem dele quando tu usas uma cópia, uma exportação ou a partilha. Não é necessária uma conta. Não operamos um servidor próprio nem utilizamos SDK de análise, rastreio ou publicidade."
     },
     {
       "number": 3,
@@ -39,30 +39,40 @@
     {
       "number": 7,
       "heading": "Cópia local, exportação e partilha",
-      "body": "Os ficheiros de cópia e os PDF são criados localmente. Só são partilhados quando abres ativamente o diálogo de partilha do sistema; escolhes o destinatário."
+      "body": "Os ficheiros de cópia e os PDF são criados localmente. Só são partilhados quando abres ativamente o diálogo de partilha do sistema; escolhes o destinatário. A exportação para o calendário cria um ficheiro com os prazos, o comerciante e o artigo, que tu entregas a uma aplicação de calendário. \"Feedback\" abre a tua aplicação de e-mail; só são preenchidos a versão da aplicação e o idioma. Recebemos o que enviares, incluindo o teu endereço de e-mail, e usamo-lo apenas para tratar o teu pedido (art. 6.º, n.º 1, al. f) do RGPD)."
     },
     {
       "number": 8,
+      "heading": "Bloqueio da aplicação",
+      "body": "O bloqueio opcional usa o bloqueio de ecrã ou a biometria do teu dispositivo. A verificação é feita pelo Android; a aplicação só fica a saber se teve êxito e não recebe dados biométricos."
+    },
+    {
+      "number": 9,
+      "heading": "Pedido de avaliação",
+      "body": "De vez em quando, a aplicação pede uma avaliação através da função In-App Review do Google Play. A Google apresenta-a e trata-a como responsável independente; a aplicação não fica a saber se nem como avaliaste."
+    },
+    {
+      "number": 10,
       "heading": "Eliminação de dados",
       "body": "Elimina recibos individuais na aplicação. Remove todos os dados locais desinstalando a aplicação ou usando a opção de limpar o armazenamento do Android. Elimina uma cópia do Drive na aplicação ou na tua conta Google, em Google Drive → Definições → Gerir aplicações → BonSafe. Os recibos eliminados vão primeiro para a reciclagem e podem ser repostos durante 30 dias; depois são removidos definitivamente do dispositivo juntamente com as fotografias. Na reciclagem também os podes eliminar de imediato."
     },
     {
-      "number": 9,
+      "number": 11,
       "heading": "Referências a outras aplicações",
       "body": "Nas definições pode surgir uma secção \"Mais aplicações\". A lista utilizada é transferida juntamente com os textos legais a partir do mesmo repositório público, no máximo uma vez a cada 24 horas; aplica-se a mesma indicação sobre o teu endereço IP que na transferência dos textos legais. Não são transmitidos dados sobre ti nem sobre os teus recibos e a lista não é personalizada. Ao abrires uma entrada, é iniciada a Google Play Store, pela qual a Google é responsável de forma independente. A base jurídica é o nosso interesse legítimo em informar sobre as nossas aplicações (art. 6.º, n.º 1, al. f), RGPD)."
     },
     {
-      "number": 10,
+      "number": 12,
       "heading": "Consulta e atualização dos textos legais",
       "body": "Para manter atualizados o aviso legal e a política de privacidade, a aplicação consulta os textos legais públicos do GitHub Pages ou raw.githubusercontent.com no máximo uma vez a cada 24 horas. Tecnicamente, isto transmite o teu endereço IP ao GitHub. Não nos são enviados conteúdos da aplicação nem um perfil de utilização. Sem ligação à Internet são apresentadas as versões incluídas na aplicação. A consulta baseia-se no nosso interesse legítimo em manter atualizada a informação obrigatória (art. 6.º, n.º 1, alínea f, do RGPD)."
     },
     {
-      "number": 11,
+      "number": 13,
       "heading": "Os teus direitos",
       "body": "Nos termos do RGPD tens, em particular, direito de acesso, retificação, apagamento, limitação do tratamento, portabilidade e oposição, bem como o direito de apresentar uma reclamação junto de uma autoridade de controlo. Os dados da aplicação são geralmente guardados localmente sob o teu controlo, pelo que podes consultá-los, alterá-los ou eliminá-los aí. Para os dados de uma conta Google utilizada voluntariamente, o contacto competente é o Google."
     },
     {
-      "number": 12,
+      "number": 14,
       "heading": "Alterações a esta política",
       "body": "Esta política é atualizada quando mudam a aplicação, os serviços utilizados ou o tratamento de dados. A versão atual está disponível na aplicação e no endereço indicado."
     }
