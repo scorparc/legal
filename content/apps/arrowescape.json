@@ -1,0 +1,171 @@
+{
+  "name": "Arrowtide",
+  "kind": "app",
+  "documents": {
+    "de": {
+      "version": "2026-10-08.1",
+      "title": "Datenschutzerklärung",
+      "stand": "8. Oktober 2026"
+    },
+    "en": {
+      "version": "2026-10-08.1",
+      "title": "Privacy Policy",
+      "stand": "8 October 2026"
+    },
+    "es": {
+      "version": "2026-10-08.1",
+      "title": "Política de privacidad",
+      "stand": "8 de octubre de 2026"
+    },
+    "fr": {
+      "version": "2026-10-08.1",
+      "title": "Politique de confidentialité",
+      "stand": "8 octobre 2026"
+    },
+    "it": {
+      "version": "2026-10-08.1",
+      "title": "Informativa sulla privacy",
+      "stand": "8 ottobre 2026"
+    },
+    "pt": {
+      "version": "2026-10-08.1",
+      "title": "Política de privacidade",
+      "stand": "8 de outubro de 2026"
+    }
+  },
+  "sections": [
+    "controller",
+    {
+      "de": {
+        "heading": "Lokale Spieldaten",
+        "body": "Arrowtide speichert Spielfortschritt, Levelsterne, Rekorde, Tagesaufgaben, Serien, Münzen, Booster, Designs, Kaufstatus und Einstellungen in einer DataStore-Datei auf deinem Gerät. Es gibt kein Nutzerkonto, keinen eigenen Server und kein Analyse- oder Crash-Reporting-SDK. Kamera, Mikrofon, Kontakte und präziser Standort werden nicht verwendet. Teilen öffnet nur auf deinen Wunsch den Android-Teilen-Dialog mit einer lokal erstellten Ergebnisgrafik."
+      },
+      "en": {
+        "heading": "Local game data",
+        "body": "Arrowtide stores progress, level stars, records, daily challenges, streaks, coins, boosters, themes, purchase status and settings in a DataStore file on your device. There is no user account, own server, analytics SDK or crash-reporting SDK. Camera, microphone, contacts and precise location are not used. Sharing opens the Android share sheet only when you choose it, with a result image created locally."
+      },
+      "es": {
+        "heading": "Datos de juego locales",
+        "body": "Arrowtide guarda el progreso, las estrellas, los récords, los retos diarios, las rachas, las monedas, los potenciadores, los temas, el estado de compra y los ajustes en un archivo DataStore del dispositivo. No hay cuenta, servidor propio ni SDK de análisis o informes de fallos. No se usan cámara, micrófono, contactos ni ubicación precisa. Compartir abre la hoja de Android solo cuando lo eliges, con una imagen creada localmente."
+      },
+      "fr": {
+        "heading": "Données de jeu locales",
+        "body": "Arrowtide conserve progression, étoiles, records, défis quotidiens, séries, pièces, bonus, thèmes, statut d'achat et réglages dans un fichier DataStore sur ton appareil. Il n'y a ni compte, ni serveur propre, ni SDK d'analyse ou de rapport de plantage. La caméra, le micro, les contacts et la position précise ne sont pas utilisés. Le partage ouvre la feuille Android seulement à ta demande, avec une image créée localement."
+      },
+      "it": {
+        "heading": "Dati di gioco locali",
+        "body": "Arrowtide salva progressi, stelle, record, sfide giornaliere, serie, monete, potenziamenti, temi, stato degli acquisti e impostazioni in un file DataStore sul dispositivo. Non ci sono account, server propri o SDK di analisi e segnalazione degli arresti. Fotocamera, microfono, contatti e posizione precisa non vengono usati. La condivisione apre la schermata Android solo su tua scelta, con un'immagine creata localmente."
+      },
+      "pt": {
+        "heading": "Dados locais do jogo",
+        "body": "Arrowtide guarda progresso, estrelas, recordes, desafios diários, sequências, moedas, reforços, temas, estado de compra e definições num ficheiro DataStore no dispositivo. Não há conta, servidor próprio nem SDK de análise ou relatórios de falhas. Câmara, microfone, contactos e localização precisa não são usados. A partilha abre a folha do Android só quando a escolhes, com uma imagem criada localmente."
+      }
+    },
+    {
+      "de": {
+        "heading": "Werbung und Einwilligung",
+        "body": "Google AdMob zeigt gelegentliche Vollbildanzeigen zwischen Spielen und freiwillige Belohnungsvideos für Weiterspielen, Booster oder zusätzliche Münzen. Es gibt keine Banner. Vor Anzeigenanfragen prüft die Google User Messaging Platform (UMP), ob eine Einwilligung erforderlich ist, und zeigt gegebenenfalls ein Formular. Die App fordert Anzeigen nur an, wenn UMP dies erlaubt. Google kann IP-Adresse (und daraus abgeleiteten ungefähren Standort), Werbe- und App-Set-ID, App-Interaktionen und Diagnosedaten für Werbung, Messung und Betrugsprävention verarbeiten. Den UMP-Einstieg findest du unter Einstellungen, sofern er für dich erforderlich ist. Die Werbe-ID kannst du in Android zurücksetzen oder löschen. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) beziehungsweise für zulässige nicht personalisierte Werbung das berechtigte Interesse an der Finanzierung der App (Art. 6 Abs. 1 lit. f DSGVO)."
+      },
+      "en": {
+        "heading": "Ads and consent",
+        "body": "Google AdMob shows occasional interstitial ads between games and optional rewarded videos for continuing, boosters or extra coins. There are no banners. Before ad requests, Google User Messaging Platform (UMP) checks whether consent is required and shows a form if necessary. The app requests ads only when UMP permits this. Google may process IP address (and approximate location inferred from it), advertising and app set IDs, app interactions and diagnostic data for advertising, measurement and fraud prevention. Privacy options appear in Settings when UMP requires them. You can reset or delete the ad ID in Android. The legal basis is consent (Art. 6(1)(a) GDPR), or legitimate interest in funding the app for permissible non-personalised ads (Art. 6(1)(f) GDPR)."
+      },
+      "es": {
+        "heading": "Anuncios y consentimiento",
+        "body": "Google AdMob muestra anuncios intersticiales ocasionales entre partidas y vídeos recompensados opcionales para continuar, obtener potenciadores o monedas. No hay banners. Antes de solicitar anuncios, Google User Messaging Platform (UMP) comprueba si se requiere consentimiento y, en su caso, muestra un formulario. La app solo solicita anuncios cuando UMP lo permite. Google puede tratar la dirección IP (y la ubicación aproximada derivada), los ID de publicidad y de conjunto de apps, las interacciones y los datos de diagnóstico para publicidad, medición y prevención del fraude. Las opciones de privacidad aparecen en Ajustes cuando UMP lo exige. Puedes restablecer o borrar el ID de publicidad en Android. La base jurídica es el consentimiento (art. 6.1.a RGPD) o el interés legítimo en financiar la app para la publicidad no personalizada permitida (art. 6.1.f RGPD)."
+      },
+      "fr": {
+        "heading": "Publicités et consentement",
+        "body": "Google AdMob affiche parfois des interstitiels entre les parties et des vidéos récompensées facultatives pour continuer ou obtenir des bonus ou pièces. Il n'y a pas de bannière. Avant toute demande de publicité, Google User Messaging Platform (UMP) vérifie si un consentement est nécessaire et affiche un formulaire le cas échéant. L'app ne demande des annonces que si UMP l'autorise. Google peut traiter l'adresse IP (et la position approximative déduite), les identifiants publicitaire et App Set, les interactions et les diagnostics pour la publicité, la mesure et la lutte contre la fraude. Les options de confidentialité figurent dans les réglages si UMP l'exige. Tu peux réinitialiser ou supprimer l'identifiant publicitaire dans Android. La base juridique est le consentement (art. 6, par. 1, a RGPD) ou l'intérêt légitime à financer l'app pour les annonces non personnalisées autorisées (art. 6, par. 1, f RGPD)."
+      },
+      "it": {
+        "heading": "Pubblicità e consenso",
+        "body": "Google AdMob mostra occasionali annunci interstitial tra le partite e video con premio facoltativi per continuare, ottenere potenziamenti o monete. Non ci sono banner. Prima di richiedere annunci, Google User Messaging Platform (UMP) verifica se serve il consenso e mostra un modulo quando necessario. L'app richiede annunci solo se UMP lo consente. Google può trattare indirizzo IP (e posizione approssimativa dedotta), ID pubblicitario e App Set, interazioni e dati diagnostici per pubblicità, misurazione e prevenzione delle frodi. Le opzioni privacy sono nelle Impostazioni quando UMP le richiede. Puoi reimpostare o eliminare l'ID pubblicitario in Android. La base giuridica è il consenso (art. 6, par. 1, lett. a GDPR) o l'interesse legittimo a finanziare l'app per gli annunci non personalizzati consentiti (art. 6, par. 1, lett. f GDPR)."
+      },
+      "pt": {
+        "heading": "Publicidade e consentimento",
+        "body": "Google AdMob apresenta anúncios intersticiais ocasionais entre jogos e vídeos recompensados opcionais para continuar ou obter reforços ou moedas. Não há banners. Antes de pedir anúncios, Google User Messaging Platform (UMP) verifica se é necessário consentimento e mostra um formulário quando aplicável. A app só pede anúncios se UMP o permitir. Google pode tratar o endereço IP (e a localização aproximada inferida), os IDs de publicidade e App Set, interações e dados de diagnóstico para publicidade, medição e prevenção de fraude. As opções de privacidade aparecem nas Definições quando UMP o exige. Podes repor ou eliminar o ID de publicidade no Android. A base jurídica é o consentimento (art. 6.º, n.º 1, al. a do RGPD) ou o interesse legítimo em financiar a app para publicidade não personalizada permitida (art. 6.º, n.º 1, al. f do RGPD)."
+      }
+    },
+    {
+      "de": {
+        "heading": "Käufe und Play-Dienste",
+        "body": "Der einmalige Kauf „Werbung entfernen“ läuft über Google Play Billing; er entfernt Unterbrechungswerbung, freiwillige Belohnungsvideos bleiben verfügbar. Google verarbeitet Kauf- und Zahlungsdaten nach eigenen Regeln. Die App erhält den Kaufstatus und speichert die Berechtigung lokal; sie erhält keine Zahlungsdaten. Nach passenden Spielergebnissen kann die Google-Play-In-App-Bewertung aufgerufen werden. Dabei wird kein Spielstand an Google übergeben."
+      },
+      "en": {
+        "heading": "Purchases and Play services",
+        "body": "The one-time Remove Ads purchase uses Google Play Billing; it removes interstitial ads, while optional rewarded videos remain available. Google processes purchase and payment data under its own terms. The app receives the purchase status and stores the entitlement locally; it receives no payment details. After suitable results, Google Play In-App Review may be opened. No game progress is sent to Google for this."
+      },
+      "es": {
+        "heading": "Compras y servicios de Play",
+        "body": "La compra única para eliminar anuncios usa Google Play Billing; elimina los intersticiales, pero los vídeos recompensados opcionales siguen disponibles. Google trata los datos de compra y pago según sus propias condiciones. La app recibe el estado de compra y guarda el derecho localmente, sin recibir datos de pago. Tras ciertos resultados puede abrirse la valoración integrada de Google Play. No se envía el progreso del juego para ello."
+      },
+      "fr": {
+        "heading": "Achats et services Play",
+        "body": "L'achat unique de suppression des publicités utilise Google Play Billing; il supprime les interstitiels, mais les vidéos récompensées facultatives restent disponibles. Google traite les données d'achat et de paiement selon ses propres règles. L'app reçoit le statut d'achat et conserve le droit localement, sans recevoir les données de paiement. Après certains résultats, l'avis intégré de Google Play peut s'ouvrir. Aucune progression n'est envoyée à Google pour cela."
+      },
+      "it": {
+        "heading": "Acquisti e servizi Play",
+        "body": "L'acquisto una tantum per rimuovere gli annunci usa Google Play Billing; elimina gli interstitial, mentre i video con premio facoltativi restano disponibili. Google tratta i dati di acquisto e pagamento secondo le proprie regole. L'app riceve lo stato dell'acquisto e salva il diritto localmente, senza ricevere dati di pagamento. Dopo alcuni risultati può aprirsi la recensione in-app di Google Play. I progressi non vengono inviati a Google per questo."
+      },
+      "pt": {
+        "heading": "Compras e serviços Play",
+        "body": "A compra única para remover anúncios usa Google Play Billing; remove os intersticiais, mas os vídeos recompensados opcionais continuam disponíveis. Google trata dados de compra e pagamento segundo as suas regras. A app recebe o estado da compra e guarda o direito localmente, sem receber dados de pagamento. Após certos resultados, pode abrir-se a avaliação na app do Google Play. Nenhum progresso é enviado a Google para isso."
+      }
+    },
+    {
+      "de": {
+        "heading": "Android-Sicherung",
+        "body": "Die Android-Sicherung und Geräteübertragung sind auf die DataStore-Datei mit dem Spielfortschritt beschränkt. Ob eine Cloud-Sicherung stattfindet, bestimmen deine Android- und Google-Kontoeinstellungen. Daten des Werbe-SDK werden nicht durch die App gesichert."
+      },
+      "en": {
+        "heading": "Android backup",
+        "body": "Android backup and device transfer are limited to the DataStore progress file. Whether a cloud backup occurs depends on your Android and Google account settings. The app does not back up ad SDK data."
+      },
+      "es": {
+        "heading": "Copia de seguridad de Android",
+        "body": "La copia de seguridad y la transferencia entre dispositivos se limitan al archivo DataStore del progreso. La copia en la nube depende de tus ajustes de Android y de la cuenta de Google. La app no incluye datos del SDK publicitario en la copia."
+      },
+      "fr": {
+        "heading": "Sauvegarde Android",
+        "body": "La sauvegarde Android et le transfert d'appareil se limitent au fichier DataStore de progression. Une sauvegarde dans le cloud dépend de tes réglages Android et du compte Google. L'app ne sauvegarde pas les données du SDK publicitaire."
+      },
+      "it": {
+        "heading": "Backup Android",
+        "body": "Il backup Android e il trasferimento tra dispositivi sono limitati al file DataStore dei progressi. Un backup cloud dipende dalle impostazioni Android e dell'account Google. L'app non salva i dati dell'SDK pubblicitario nel backup."
+      },
+      "pt": {
+        "heading": "Cópia de segurança Android",
+        "body": "A cópia de segurança Android e a transferência de dispositivo limitam-se ao ficheiro DataStore do progresso. A cópia na nuvem depende das definições do Android e da conta Google. A app não inclui dados do SDK de publicidade na cópia."
+      }
+    },
+    {
+      "de": {
+        "heading": "Löschung",
+        "body": "Lokale Daten löschst du über Android → Apps → Arrowtide → Speicher löschen oder durch Deinstallation. Eine vorhandene Android-Cloud-Sicherung verwaltest du im Google-Konto. Da es kein App-Konto und keinen eigenen Server gibt, existiert keine gesonderte Löschanfrage für einen Server-Spielstand."
+      },
+      "en": {
+        "heading": "Deletion",
+        "body": "Delete local data through Android → Apps → Arrowtide → Clear storage or by uninstalling. Manage any Android cloud backup in your Google account. Since there is no app account or own server, there is no separate deletion request for server-side game progress."
+      },
+      "es": {
+        "heading": "Eliminación",
+        "body": "Borra los datos locales en Android → Aplicaciones → Arrowtide → Borrar almacenamiento o desinstalando la app. Gestiona las copias de Android en tu cuenta de Google. Al no haber cuenta ni servidor propio, no existe una solicitud separada para borrar progreso de un servidor."
+      },
+      "fr": {
+        "heading": "Suppression",
+        "body": "Efface les données locales via Android → Applications → Arrowtide → Effacer le stockage ou en désinstallant l'app. Gère les sauvegardes Android dans ton compte Google. Sans compte ni serveur propre, il n'existe pas de demande distincte de suppression d'une progression sur serveur."
+      },
+      "it": {
+        "heading": "Eliminazione",
+        "body": "Elimina i dati locali da Android → App → Arrowtide → Cancella spazio di archiviazione o disinstallando l'app. Gestisci eventuali backup Android nell'account Google. Non essendoci account o server propri, non esiste una richiesta separata per eliminare progressi dal server."
+      },
+      "pt": {
+        "heading": "Eliminação",
+        "body": "Apaga os dados locais em Android → Apps → Arrowtide → Limpar armazenamento ou desinstalando a app. Gere as cópias Android na conta Google. Como não há conta nem servidor próprio, não existe pedido separado para apagar progresso de um servidor."
+      }
+    },
+    "rights-short",
+    "changes-short"
+  ]
+}

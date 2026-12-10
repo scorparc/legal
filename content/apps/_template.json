@@ -1,0 +1,67 @@
+{
+  "name": "NAME",
+  "kind": "app | website",
+  "documents": {
+    "de": {
+      "version": "YYYY-MM-DD.1",
+      "title": "Datenschutzerklärung",
+      "stand": "DATE"
+    },
+    "en": {
+      "version": "YYYY-MM-DD.1",
+      "title": "Privacy Policy",
+      "stand": "DATE"
+    },
+    "es": {
+      "version": "YYYY-MM-DD.1",
+      "title": "Política de privacidad",
+      "stand": "DATE"
+    },
+    "fr": {
+      "version": "YYYY-MM-DD.1",
+      "title": "Politique de confidentialité",
+      "stand": "DATE"
+    },
+    "it": {
+      "version": "YYYY-MM-DD.1",
+      "title": "Informativa sulla privacy",
+      "stand": "DATE"
+    },
+    "pt": {
+      "version": "YYYY-MM-DD.1",
+      "title": "Política de privacidade",
+      "stand": "DATE"
+    }
+  },
+  "sections": [
+    "controller",
+    {
+      "de": {
+        "heading": "TODO",
+        "body": "TODO: data processed, verified against the code"
+      },
+      "en": {
+        "heading": "TODO",
+        "body": "TODO: data processed, verified against the code"
+      },
+      "es": {
+        "heading": "TODO",
+        "body": "TODO: data processed, verified against the code"
+      },
+      "fr": {
+        "heading": "TODO",
+        "body": "TODO: data processed, verified against the code"
+      },
+      "it": {
+        "heading": "TODO",
+        "body": "TODO: data processed, verified against the code"
+      },
+      "pt": {
+        "heading": "TODO",
+        "body": "TODO: data processed, verified against the code"
+      }
+    },
+    "rights",
+    "changes"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "name": "BabyLog",
+  "kind": "app",
+  "documents": {
+    "de": {
+      "version": "2026-10-08.1",
+      "title": "Datenschutzerklärung",
+      "stand": "8. Oktober 2026"
+    },
+    "en": {
+      "version": "2026-10-08.1",
+      "title": "Privacy Policy",
+      "stand": "8 October 2026"
+    },
+    "es": {
+      "version": "2026-10-08.1",
+      "title": "Política de privacidad",
+      "stand": "8 de octubre de 2026"
+    },
+    "fr": {
+      "version": "2026-10-08.1",
+      "title": "Politique de confidentialité",
+      "stand": "8 octobre 2026"
+    },
+    "it": {
+      "version": "2026-10-08.1",
+      "title": "Informativa sulla privacy",
+      "stand": "8 ottobre 2026"
+    },
+    "pt": {
+      "version": "2026-10-08.1",
+      "title": "Política de privacidade",
+      "stand": "8 de outubro de 2026"
+    }
+  },
+  "sections": [
+    "controller",
+    {
+      "de": {
+        "heading": "Lokale Baby-Dokumentation",
+        "body": "BabyLog speichert Profile, Fütterungen, Schlaf, Windeln, Wachstum, Temperatur, Symptome, Medikamente, Impfungen, Notizen und Fotos ausschließlich lokal. Diese Einträge können Gesundheitsdaten eines Kindes enthalten; es gibt kein Nutzerkonto und keinen eigenen Server."
+      },
+      "en": {
+        "heading": "Local baby records",
+        "body": "BabyLog stores profiles, feeding, sleep, nappies, growth, temperature, symptoms, medication, vaccinations, notes and photos locally only. These records may contain a child's health data; there is no user account and no own server."
+      },
+      "es": {
+        "heading": "Registros locales del bebé",
+        "body": "BabyLog guarda solo localmente perfiles, alimentación, sueño, pañales, crecimiento, temperatura, síntomas, medicación, vacunas, notas y fotos. Estos registros pueden contener datos de salud de un niño; no hay cuenta ni servidor propio."
+      },
+      "fr": {
+        "heading": "Données locales du bébé",
+        "body": "BabyLog conserve uniquement en local les profils, repas, sommeil, couches, croissance, température, symptômes, médicaments, vaccinations, notes et photos. Ces données peuvent contenir des données de santé d'un enfant ; aucun compte ni serveur propre n'est utilisé."
+      },
+      "it": {
+        "heading": "Dati locali del bambino",
+        "body": "BabyLog salva solo localmente profili, alimentazione, sonno, pannolini, crescita, temperatura, sintomi, farmaci, vaccinazioni, note e foto. Questi dati possono contenere dati sanitari di un bambino; non esistono account o server propri."
+      },
+      "pt": {
+        "heading": "Registos locais do bebé",
+        "body": "BabyLog guarda apenas localmente perfis, alimentação, sono, fraldas, crescimento, temperatura, sintomas, medicação, vacinas, notas e fotografias. Estes registos podem conter dados de saúde de uma criança; não existe conta nem servidor próprio."
+      }
+    },
+    {
+      "de": {
+        "heading": "Pro, Sicherung und Löschung",
+        "body": "BabyLog Pro wird einmalig über Google Play gekauft; Google verarbeitet Zahlungs- und Kontodaten. CSV/PDF-Exporte, lokale Sicherungen und das Teilen erfolgen nur auf deine aktive Auswahl. Lösche Einträge in der App oder alle lokalen Daten über Android."
+      },
+      "en": {
+        "heading": "Pro, backup and deletion",
+        "body": "BabyLog Pro is a one-time Google Play purchase; Google processes payment and account data. CSV/PDF exports, local backups and sharing occur only after your active choice. Delete records in the app or all local data through Android."
+      },
+      "es": {
+        "heading": "Pro, copias y eliminación",
+        "body": "BabyLog Pro se compra una sola vez mediante Google Play; Google trata los datos de pago y cuenta. Las exportaciones CSV/PDF, copias locales y el uso compartido solo se realizan tras tu elección activa. Elimina registros en la aplicación o todos los datos mediante Android."
+      },
+      "fr": {
+        "heading": "Pro, sauvegarde et suppression",
+        "body": "BabyLog Pro est un achat unique via Google Play ; Google traite les données de paiement et du compte. Les exports CSV/PDF, sauvegardes locales et partages ne sont effectués qu'après ton choix actif. Supprime les données dans l'application ou via Android."
+      },
+      "it": {
+        "heading": "Pro, backup e cancellazione",
+        "body": "BabyLog Pro è un acquisto una tantum tramite Google Play; Google tratta i dati di pagamento e dell'account. Esportazioni CSV/PDF, backup locali e condivisione avvengono solo dopo una tua scelta attiva. Elimina i dati nell'app o tramite Android."
+      },
+      "pt": {
+        "heading": "Pro, cópia e eliminação",
+        "body": "BabyLog Pro é uma compra única no Google Play; a Google trata os dados de pagamento e da conta. Exportações CSV/PDF, cópias locais e partilhas só ocorrem após a tua escolha ativa. Elimina registos na aplicação ou todos os dados através do Android."
+      }
+    },
+    {
+      "de": {
+        "heading": "Hinweise auf weitere Apps",
+        "body": "Im Bereich „Mehr“ kann ein Abschnitt „Weitere Apps“ erscheinen. Die dafür verwendete Liste wird zusammen mit den Rechtstexten aus demselben öffentlichen Repository geladen, höchstens einmal alle 24 Stunden; es gilt derselbe Hinweis zur IP-Adresse wie beim Abruf der Rechtstexte. Es werden keine Angaben über dich oder die Einträge zu deinem Kind übertragen, und die Liste wird nicht personalisiert. Öffnest du einen Eintrag, wird der Google-Play-Store aufgerufen; dafür ist Google eigenständig verantwortlich. Rechtsgrundlage ist unser berechtigtes Interesse an der Information über eigene Apps (Art. 6 Abs. 1 lit. f DSGVO)."
+      },
+      "en": {
+        "heading": "References to other apps",
+        "body": "The “More” tab may show a “More apps” section. The list used for it is fetched together with the legal texts from the same public repository, at most once every 24 hours; the same note about your IP address applies as for fetching the legal texts. No information about you or your child's records is transmitted, and the list is not personalised. Opening an entry launches the Google Play Store, for which Google is independently responsible. The legal basis is our legitimate interest in informing you about our own apps (Art. 6(1)(f) GDPR)."
+      },
+      "es": {
+        "heading": "Referencias a otras aplicaciones",
+        "body": "En la aplicación puede aparecer una sección con otras aplicaciones del mismo proveedor. La lista utilizada se descarga junto con los textos legales desde el mismo repositorio público, como máximo una vez cada 24 horas; se aplica la misma indicación sobre tu dirección IP que en la descarga de los textos legales. No se transmite ningún dato sobre ti ni sobre los registros del bebé, y la lista no está personalizada. Si abres una entrada, se inicia Google Play Store, del que Google es responsable de forma independiente. La base jurídica es nuestro interés legítimo en informar sobre nuestras propias aplicaciones (art. 6(1)(f) RGPD)."
+      },
+      "fr": {
+        "heading": "Références à d'autres applications",
+        "body": "L'application peut afficher une rubrique présentant d'autres applications du même éditeur. La liste utilisée est téléchargée avec les textes juridiques depuis le même dépôt public, au maximum une fois toutes les 24 heures ; la même remarque concernant ton adresse IP s'applique que pour le téléchargement des textes juridiques. Aucune information te concernant ou concernant les données du bébé n'est transmise, et la liste n'est pas personnalisée. L'ouverture d'une entrée lance le Google Play Store, dont Google est responsable de manière indépendante. La base légale est notre intérêt légitime à informer sur nos propres applications (art. 6, § 1, point f, RGPD)."
+      },
+      "it": {
+        "heading": "Riferimenti ad altre app",
+        "body": "Nell'app può comparire una sezione con altre app dello stesso fornitore. L'elenco utilizzato viene scaricato insieme ai testi legali dallo stesso repository pubblico, al massimo una volta ogni 24 ore; vale la stessa indicazione sull'indirizzo IP prevista per il recupero dei testi legali. Non vengono trasmessi dati su di te o sui dati del bambino e l'elenco non è personalizzato. Aprendo una voce si avvia il Google Play Store, di cui Google è titolare autonomo. La base giuridica è il nostro legittimo interesse a informare sulle nostre app (art. 6, par. 1, lett. f, GDPR)."
+      },
+      "pt": {
+        "heading": "Referências a outras aplicações",
+        "body": "Na aplicação pode surgir uma secção com outras aplicações do mesmo fornecedor. A lista utilizada é transferida juntamente com os textos legais a partir do mesmo repositório público, no máximo uma vez a cada 24 horas; aplica-se a mesma indicação sobre o teu endereço IP que na transferência dos textos legais. Não são transmitidos dados sobre ti nem sobre os registos do bebé e a lista não é personalizada. Ao abrires uma entrada, é iniciada a Google Play Store, pela qual a Google é responsável de forma independente. A base jurídica é o nosso interesse legítimo em informar sobre as nossas aplicações (art. 6.º, n.º 1, al. f), RGPD)."
+      }
+    },
+    "legal-sync",
+    "rights",
+    "changes"
+  ]
+}

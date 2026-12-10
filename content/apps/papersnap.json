@@ -1,0 +1,325 @@
+{
+  "name": "PaperSnap",
+  "kind": "app",
+  "documents": {
+    "de": {
+      "version": "2026-11-05.2",
+      "title": "Datenschutzerklärung",
+      "stand": "5. November 2026"
+    },
+    "en": {
+      "version": "2026-11-05.2",
+      "title": "Privacy Policy",
+      "stand": "5 November 2026"
+    },
+    "es": {
+      "version": "2026-11-05.2",
+      "title": "Política de privacidad",
+      "stand": "5 de noviembre de 2026"
+    },
+    "fr": {
+      "version": "2026-11-05.2",
+      "title": "Politique de confidentialité",
+      "stand": "5 novembre 2026"
+    },
+    "it": {
+      "version": "2026-11-05.2",
+      "title": "Informativa sulla privacy",
+      "stand": "5 novembre 2026"
+    },
+    "pt": {
+      "version": "2026-11-05.2",
+      "title": "Política de privacidade",
+      "stand": "5 de novembro de 2026"
+    }
+  },
+  "sections": [
+    "controller",
+    {
+      "de": {
+        "heading": "Grundprinzip: Deine Dokumente bleiben auf deinem Gerät",
+        "body": "PaperSnap wandelt Papier in PDF-Dateien um. Gescannte Seiten, erzeugte PDFs, Vorschaubilder, erkannter Text, Dokumentnamen und Kategorien werden ausschließlich im app-eigenen Speicher deines Geräts abgelegt. Es gibt kein Nutzerkonto, keinen eigenen Server und keine eigenen Analyse- oder Crash-Reporting-Dienste. Deine Dokumente werden nicht an uns übertragen."
+      },
+      "en": {
+        "heading": "Core principle: your documents stay on your device",
+        "body": "PaperSnap turns paper into PDF files. Scanned pages, generated PDFs, thumbnails, recognised text, document names and categories are stored exclusively in the app's own storage area on your device. There is no user account, no server of our own and no analytics or crash reporting services of our own. Your documents are never transferred to us."
+      },
+      "es": {
+        "heading": "Principio básico: tus documentos permanecen en tu dispositivo",
+        "body": "PaperSnap convierte el papel en archivos PDF. Las páginas escaneadas, los PDF generados, las miniaturas, el texto reconocido, los nombres de los documentos y las categorías se guardan exclusivamente en el área de almacenamiento propia de la app en tu dispositivo. No hay cuenta de usuario, ni servidor propio, ni servicios propios de analítica o de informes de fallos. Tus documentos nunca se transmiten a nosotros."
+      },
+      "fr": {
+        "heading": "Principe de base : tes documents restent sur ton appareil",
+        "body": "PaperSnap transforme le papier en fichiers PDF. Les pages scannées, les PDF générés, les miniatures, le texte reconnu, les noms de documents et les catégories sont enregistrés exclusivement dans l'espace de stockage propre à l'application sur ton appareil. Il n'y a ni compte utilisateur, ni serveur qui nous appartienne, ni service d'analyse ou de rapport de plantage qui nous soit propre. Tes documents ne nous sont jamais transmis."
+      },
+      "it": {
+        "heading": "Principio di base: i tuoi documenti restano sul dispositivo",
+        "body": "PaperSnap trasforma la carta in file PDF. Le pagine scansionate, i PDF generati, le anteprime, il testo riconosciuto, i nomi dei documenti e le categorie vengono salvati esclusivamente nell'area di archiviazione dell'app sul tuo dispositivo. Non esiste alcun account utente, nessun server di nostra proprietà e nessun servizio proprio di analisi o di segnalazione degli arresti anomali. I tuoi documenti non ci vengono mai trasmessi."
+      },
+      "pt": {
+        "heading": "Princípio fundamental: os teus documentos ficam no dispositivo",
+        "body": "O PaperSnap transforma papel em ficheiros PDF. As páginas digitalizadas, os PDF gerados, as miniaturas, o texto reconhecido, os nomes dos documentos e as categorias são guardados exclusivamente na área de armazenamento da própria app no teu dispositivo. Não existe conta de utilizador, nem servidor nosso, nem serviços próprios de análise ou de relatórios de falhas. Os teus documentos nunca nos são transmitidos."
+      }
+    },
+    {
+      "de": {
+        "heading": "Scannen und Bilder importieren",
+        "body": "Der Dokumentenscanner stammt von Google (ML Kit Document Scanner) und wird über die Google Play Services bereitgestellt. Bei der ersten Nutzung lädt Google dafür eine Komponente auf dein Gerät; dabei wird technisch bedingt deine IP-Adresse an Google übertragen. Aufnahme, Kantenerkennung und Zuschnitt laufen anschließend auf dem Gerät. Die App fordert selbst keine Kameraberechtigung an, sondern übergibt an den Google-Scanner. Bilder importierst du über die Android-Systemauswahl. Die App erhält dabei nur die von dir ausgewählten Dateien und keine Berechtigung für deine übrige Mediathek."
+      },
+      "en": {
+        "heading": "Scanning and importing images",
+        "body": "The document scanner is provided by Google (ML Kit Document Scanner) through Google Play Services. The first time you use it, Google downloads a component to your device; for technical reasons your IP address is transmitted to Google in the process. Capture, edge detection and cropping then run on your device. The app does not request camera permission itself, it hands over to the Google scanner. Images are imported through the Android system picker, so the app only receives the files you select and gets no permission for the rest of your media library."
+      },
+      "es": {
+        "heading": "Escaneo e importación de imágenes",
+        "body": "El escáner de documentos lo proporciona Google (ML Kit Document Scanner) a través de los servicios de Google Play. La primera vez que lo usas, Google descarga un componente en tu dispositivo; por motivos técnicos, en ese proceso se transmite tu dirección IP a Google. La captura, la detección de bordes y el recorte se ejecutan después en el dispositivo. La app no solicita permiso de cámara por sí misma, sino que cede el paso al escáner de Google. Las imágenes se importan mediante el selector del sistema Android, de modo que la app solo recibe los archivos que eliges y no obtiene permiso sobre el resto de tu galería."
+      },
+      "fr": {
+        "heading": "Numérisation et import d'images",
+        "body": "Le scanner de documents est fourni par Google (ML Kit Document Scanner) via les services Google Play. Lors de la première utilisation, Google télécharge un composant sur ton appareil ; pour des raisons techniques, ton adresse IP est transmise à Google à cette occasion. La capture, la détection des bords et le recadrage s'exécutent ensuite sur l'appareil. L'application ne demande pas elle-même l'autorisation d'accès à l'appareil photo, elle passe la main au scanner de Google. Les images s'importent via le sélecteur système d'Android : l'application ne reçoit que les fichiers que tu choisis et n'obtient aucune autorisation sur le reste de ta médiathèque."
+      },
+      "it": {
+        "heading": "Scansione e importazione di immagini",
+        "body": "Lo scanner di documenti è fornito da Google (ML Kit Document Scanner) tramite i servizi Google Play. Al primo utilizzo Google scarica un componente sul dispositivo; per motivi tecnici in questa fase il tuo indirizzo IP viene trasmesso a Google. Acquisizione, rilevamento dei bordi e ritaglio avvengono poi sul dispositivo. L'app non richiede autonomamente l'autorizzazione alla fotocamera, ma passa il controllo allo scanner di Google. Le immagini si importano tramite il selettore di sistema Android: l'app riceve solo i file che scegli e non ottiene alcuna autorizzazione sul resto della tua galleria."
+      },
+      "pt": {
+        "heading": "Digitalização e importação de imagens",
+        "body": "O scanner de documentos é fornecido pela Google (ML Kit Document Scanner) através dos serviços do Google Play. Na primeira utilização, a Google descarrega um componente para o teu dispositivo; por motivos técnicos, o teu endereço IP é transmitido à Google nesse processo. A captura, a deteção de bordas e o recorte são executados depois no dispositivo. A app não pede autorização de câmara por si própria, passando o controlo ao scanner da Google. As imagens são importadas através do seletor do sistema Android, pelo que a app recebe apenas os ficheiros que escolhes e não obtém autorização sobre o resto da tua galeria."
+      }
+    },
+    {
+      "de": {
+        "heading": "Texterkennung",
+        "body": "Die Texterkennung nutzt ML Kit Text Recognition. Sie ist in der App enthalten und arbeitet vollständig auf dem Gerät, auch ohne Internetverbindung. Der erkannte Text wird lokal zu deinem Dokument gespeichert, damit du danach suchen kannst. Weder Seitenbilder noch erkannter Text werden an uns oder an Dritte gesendet. Die Google-Komponenten für Scanner und Texterkennung übertragen laut Google Diagnose- und Nutzungsdaten per HTTPS an Google: Geräte- und App-Informationen, Installationskennungen (beim Scanner auch eine Gerätekennung), Leistungswerte, Konfiguration, Größe von Ein- und Ausgabe, Funktionsversion, Ereignistyp und Fehlercodes."
+      },
+      "en": {
+        "heading": "Text recognition",
+        "body": "Text recognition uses ML Kit Text Recognition. It ships with the app and runs entirely on your device, including without an internet connection. The recognised text is stored locally with your document so you can search it later. Neither page images nor recognised text are sent to us or to any third party. According to Google, the Google components for the scanner and text recognition send diagnostic and usage data to Google over HTTPS: device and app information, per-installation identifiers (for the scanner also a device identifier), performance metrics, configuration, input and output size, feature version, event type and error codes."
+      },
+      "es": {
+        "heading": "Reconocimiento de texto",
+        "body": "El reconocimiento de texto usa ML Kit Text Recognition. Viene incluido en la app y funciona íntegramente en el dispositivo, incluso sin conexión a internet. El texto reconocido se guarda localmente junto a tu documento para que puedas buscarlo después. Ni las imágenes de las páginas ni el texto reconocido se envían a nosotros ni a terceros. Según Google, los componentes de Google para el escáner y el reconocimiento de texto envían a Google datos de diagnóstico y de uso mediante HTTPS: información del dispositivo y de la app, identificadores de instalación (en el escáner, también un identificador de dispositivo), métricas de rendimiento, configuración, tamaño de entrada y salida, versión de la función, tipo de evento y códigos de error."
+      },
+      "fr": {
+        "heading": "Reconnaissance de texte",
+        "body": "La reconnaissance de texte utilise ML Kit Text Recognition. Elle est intégrée à l'application et fonctionne entièrement sur l'appareil, y compris sans connexion internet. Le texte reconnu est enregistré localement avec ton document afin que tu puisses le rechercher ensuite. Ni les images des pages ni le texte reconnu ne nous sont envoyés, ni à des tiers. Selon Google, les composants Google du scanner et de la reconnaissance de texte envoient à Google, via HTTPS, des données de diagnostic et d'utilisation : informations sur l'appareil et l'application, identifiants d'installation (pour le scanner, également un identifiant d'appareil), mesures de performance, configuration, taille des entrées et sorties, version de la fonction, type d'événement et codes d'erreur."
+      },
+      "it": {
+        "heading": "Riconoscimento del testo",
+        "body": "Il riconoscimento del testo utilizza ML Kit Text Recognition. È incluso nell'app e funziona interamente sul dispositivo, anche senza connessione a internet. Il testo riconosciuto viene salvato localmente insieme al documento, così puoi cercarlo in seguito. Né le immagini delle pagine né il testo riconosciuto vengono inviati a noi o a terzi. Secondo Google, i componenti Google per lo scanner e il riconoscimento del testo inviano a Google tramite HTTPS dati diagnostici e di utilizzo: informazioni sul dispositivo e sull'app, identificatori di installazione (per lo scanner anche un identificatore del dispositivo), metriche sulle prestazioni, configurazione, dimensione di input e output, versione della funzione, tipo di evento e codici di errore."
+      },
+      "pt": {
+        "heading": "Reconhecimento de texto",
+        "body": "O reconhecimento de texto utiliza o ML Kit Text Recognition. Vem incluído na app e funciona inteiramente no dispositivo, mesmo sem ligação à internet. O texto reconhecido é guardado localmente junto ao teu documento para que possas pesquisá-lo mais tarde. Nem as imagens das páginas nem o texto reconhecido são enviados para nós ou para terceiros. Segundo a Google, os componentes da Google para o scanner e o reconhecimento de texto enviam à Google, por HTTPS, dados de diagnóstico e de utilização: informações do dispositivo e da app, identificadores de instalação (no scanner, também um identificador do dispositivo), métricas de desempenho, configuração, tamanho de entrada e saída, versão da funcionalidade, tipo de evento e códigos de erro."
+      }
+    },
+    {
+      "de": {
+        "heading": "Werbung und Einwilligung",
+        "body": "Ab Version 1.2.2 zeigt PaperSnap bis auf Weiteres keine Werbung. Das Werbe-SDK von Google AdMob ist noch in der App enthalten, wird aber nicht gestartet; es gibt keine Einwilligungsabfrage, keine Anzeigen und keine Werbevideos, und die App fordert keine Werbe-ID an. Wird Werbung wieder eingeführt, passen wir diese Erklärung vorher an. Für ältere Versionen bis 1.2.1 gilt bis zur Aktualisierung: Die kostenlose Version ist werbefinanziert und zeigt Anzeigen von Google AdMob. Vor der ersten Anzeigenanfrage prüft die Google User Messaging Platform (UMP), ob eine Einwilligung erforderlich ist, und zeigt gegebenenfalls das Google-Formular. Erst danach wird das Werbe-SDK gestartet. Laut Googles Datendeklaration können dabei IP-Adresse und daraus abgeleiteter ungefährer Standort, Werbe- und App-Set-ID, Interaktionen mit Anzeigen sowie Diagnosedaten für Werbung, Messung und Betrugsprävention verarbeitet werden. Deine Dokumente, Seitenbilder und erkannten Texte werden nicht an Google übermittelt. Deine Entscheidung änderst du in der App unter Einstellungen → Datenschutzeinstellungen, sofern UMP diesen Einstieg bereitstellt; die Werbe-ID kannst du zusätzlich in den Android-Einstellungen zurücksetzen oder löschen. Nach Erreichen des täglichen Limits kannst du freiwillig ein Werbevideo ansehen, um für den laufenden Tag zusätzliche Texterkennungen zu erhalten. Ein Video startet nur, wenn du es ausdrücklich auswählst. Mit PaperSnap Pro entfällt die Werbung vollständig."
+      },
+      "en": {
+        "heading": "Advertising and consent",
+        "body": "From version 1.2.2, PaperSnap shows no advertising until further notice. The Google AdMob advertising SDK is still included in the app but is not started; there is no consent prompt, no ads and no ad videos, and the app does not request an advertising ID. If advertising is reintroduced, this policy will be updated beforehand. For older versions up to 1.2.1, the following applies until you update: The free version is ad supported and shows ads from Google AdMob. Before the first ad request, the Google User Messaging Platform (UMP) checks whether consent is required and shows Google's form where applicable. Only then is the advertising SDK started. According to Google's data declaration this may involve the IP address and the approximate location derived from it, advertising and app set ID, interactions with ads and diagnostic data for advertising, measurement and fraud prevention. Your documents, page images and recognised text are not transmitted to Google. You can change your choice in the app under Settings → Privacy settings, where UMP offers that entry point; you can also reset or delete the advertising ID in the Android settings. Once the daily limit is reached you can choose to watch an ad video to get additional text recognitions for the current day. A video only starts when you explicitly select it. PaperSnap Pro removes advertising entirely."
+      },
+      "es": {
+        "heading": "Publicidad y consentimiento",
+        "body": "Desde la versión 1.2.2, PaperSnap no muestra publicidad hasta nuevo aviso. El SDK publicitario de Google AdMob sigue incluido en la app, pero no se inicia; no hay solicitud de consentimiento, anuncios ni vídeos publicitarios, y la app no solicita ningún ID de publicidad. Si se vuelve a introducir la publicidad, esta política se actualizará antes. Para las versiones anteriores hasta la 1.2.1 se aplica lo siguiente hasta que actualices: La versión gratuita se financia con publicidad y muestra anuncios de Google AdMob. Antes de la primera solicitud de anuncios, la Google User Messaging Platform (UMP) comprueba si se requiere consentimiento y muestra el formulario de Google cuando procede. Solo después se inicia el SDK de publicidad. Según la declaración de datos de Google, en ese proceso pueden tratarse la dirección IP y la ubicación aproximada derivada de ella, el identificador de publicidad y de conjunto de apps, las interacciones con los anuncios y datos de diagnóstico para publicidad, medición y prevención del fraude. Tus documentos, las imágenes de las páginas y el texto reconocido no se transmiten a Google. Puedes cambiar tu decisión en la app en Ajustes → Ajustes de privacidad, siempre que UMP ofrezca ese acceso; además puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android. Al alcanzar el límite diario puedes ver voluntariamente un vídeo publicitario para obtener reconocimientos de texto adicionales durante el día en curso. Un vídeo solo se inicia si lo seleccionas expresamente. Con PaperSnap Pro la publicidad desaparece por completo."
+      },
+      "fr": {
+        "heading": "Publicité et consentement",
+        "body": "À partir de la version 1.2.2, PaperSnap n’affiche aucune publicité jusqu’à nouvel ordre. Le SDK publicitaire de Google AdMob reste inclus dans l’application, mais il n’est pas démarré ; il n’y a ni demande de consentement, ni annonces, ni vidéos publicitaires, et l’application ne demande aucun identifiant publicitaire. Si la publicité est réintroduite, cette politique sera mise à jour au préalable. Pour les versions antérieures jusqu’à la 1.2.1, ce qui suit s’applique jusqu’à ta mise à jour : La version gratuite est financée par la publicité et affiche des annonces de Google AdMob. Avant la première demande d'annonce, la Google User Messaging Platform (UMP) vérifie si un consentement est requis et affiche le formulaire de Google le cas échéant. Le SDK publicitaire n'est lancé qu'ensuite. Selon la déclaration de données de Google, cela peut impliquer l'adresse IP et la localisation approximative qui en découle, l'identifiant publicitaire et d'ensemble d'applications, les interactions avec les annonces ainsi que des données de diagnostic à des fins de publicité, de mesure et de prévention de la fraude. Tes documents, les images de pages et le texte reconnu ne sont pas transmis à Google. Tu peux modifier ton choix dans l'application sous Paramètres → Paramètres de confidentialité, lorsque UMP propose ce point d'entrée ; tu peux également réinitialiser ou supprimer l'identifiant publicitaire dans les paramètres Android. Une fois la limite quotidienne atteinte, tu peux choisir de regarder une vidéo publicitaire pour obtenir des reconnaissances de texte supplémentaires pour la journée en cours. Une vidéo ne démarre que si tu la sélectionnes expressément. Avec PaperSnap Pro, la publicité disparaît entièrement."
+      },
+      "it": {
+        "heading": "Pubblicità e consenso",
+        "body": "Dalla versione 1.2.2, PaperSnap non mostra pubblicità fino a nuovo avviso. L’SDK pubblicitario di Google AdMob è ancora incluso nell’app, ma non viene avviato; non ci sono richieste di consenso, annunci o video pubblicitari e l’app non richiede alcun ID pubblicità. Se la pubblicità verrà reintrodotta, questa informativa sarà aggiornata prima. Per le versioni precedenti fino alla 1.2.1 vale quanto segue fino all’aggiornamento: La versione gratuita è finanziata dalla pubblicità e mostra annunci di Google AdMob. Prima della prima richiesta di annunci, la Google User Messaging Platform (UMP) verifica se è necessario il consenso e mostra il modulo di Google quando previsto. Solo dopo viene avviato l'SDK pubblicitario. Secondo la dichiarazione sui dati di Google, possono essere trattati l'indirizzo IP e la posizione approssimativa da esso derivata, l'ID pubblicitario e l'ID del set di app, le interazioni con gli annunci e dati diagnostici per pubblicità, misurazione e prevenzione delle frodi. I tuoi documenti, le immagini delle pagine e il testo riconosciuto non vengono trasmessi a Google. Puoi modificare la tua scelta nell'app in Impostazioni → Impostazioni privacy, se UMP mette a disposizione questo accesso; puoi inoltre reimpostare o eliminare l'ID pubblicitario nelle impostazioni di Android. Raggiunto il limite giornaliero puoi guardare volontariamente un video pubblicitario per ottenere riconoscimenti del testo aggiuntivi per la giornata in corso. Un video si avvia solo se lo selezioni espressamente. Con PaperSnap Pro la pubblicità scompare completamente."
+      },
+      "pt": {
+        "heading": "Publicidade e consentimento",
+        "body": "A partir da versão 1.2.2, o PaperSnap não mostra publicidade até novo aviso. O SDK de publicidade do Google AdMob continua incluído na app, mas não é iniciado; não há pedido de consentimento, anúncios nem vídeos publicitários, e a app não solicita qualquer ID de publicidade. Se a publicidade for reintroduzida, esta política será atualizada antes disso. Para versões anteriores até à 1.2.1, aplica-se o seguinte até atualizares: A versão gratuita é financiada por publicidade e mostra anúncios do Google AdMob. Antes do primeiro pedido de anúncios, a Google User Messaging Platform (UMP) verifica se é necessário consentimento e apresenta o formulário da Google quando aplicável. Só depois é iniciado o SDK de publicidade. De acordo com a declaração de dados da Google, podem ser tratados o endereço IP e a localização aproximada dele derivada, o identificador de publicidade e do conjunto de apps, as interações com os anúncios e dados de diagnóstico para publicidade, medição e prevenção de fraude. Os teus documentos, as imagens das páginas e o texto reconhecido não são transmitidos à Google. Podes alterar a tua decisão na app em Definições → Definições de privacidade, sempre que a UMP disponibilizar esse acesso; podes ainda repor ou eliminar o identificador de publicidade nas definições do Android. Depois de atingires o limite diário podes ver voluntariamente um vídeo publicitário para obter reconhecimentos de texto adicionais durante o dia em curso. Um vídeo só começa se o selecionares expressamente. Com o PaperSnap Pro a publicidade desaparece por completo."
+      }
+    },
+    {
+      "de": {
+        "heading": "Käufe über Google Play",
+        "body": "PaperSnap Pro hebt die Grenzen für Seiten pro Dokument und für die tägliche Texterkennung auf und schaltet alle PDF-Werkzeuge sowie die hohe Scanqualität frei. Es handelt sich um einen einmaligen In-App-Kauf ohne Abo. Google wickelt Zahlung und Kontodaten als eigenständiger Verantwortlicher ab. Die App erhält nur Produkt-ID, Kaufstatus, Bestätigungsstatus und einen Kauf-Token, keine Zahlungsdaten. Der freigeschaltete Status wird lokal zwischengespeichert und erneut bei Google Play abgefragt, damit auch Erstattungen wirksam werden."
+      },
+      "en": {
+        "heading": "Purchases via Google Play",
+        "body": "PaperSnap Pro lifts the limits on pages per document and on daily text recognition, and unlocks all PDF tools as well as high scan quality. It is a one-time in-app purchase without a subscription. Google handles payment and account data as an independent controller. The app only receives the product ID, purchase state, acknowledgement state and a purchase token, never payment data. The unlocked state is cached locally and queried again at Google Play so that refunds take effect as well."
+      },
+      "es": {
+        "heading": "Compras a través de Google Play",
+        "body": "PaperSnap Pro suprime los límites de páginas por documento y de reconocimiento de texto diario, y desbloquea todas las herramientas PDF y la alta calidad de escaneo. Es una compra única dentro de la app, sin suscripción. Google gestiona el pago y los datos de cuenta como responsable independiente. La app solo recibe el identificador del producto, el estado de la compra, el estado de confirmación y un token de compra, nunca datos de pago. El estado desbloqueado se guarda localmente y se vuelve a consultar en Google Play para que los reembolsos también surtan efecto."
+      },
+      "fr": {
+        "heading": "Achats via Google Play",
+        "body": "PaperSnap Pro lève les limites de pages par document et de reconnaissance de texte quotidienne, et débloque tous les outils PDF ainsi que la qualité de scan élevée. Il s'agit d'un achat unique dans l'application, sans abonnement. Google traite le paiement et les données de compte en tant que responsable indépendant. L'application ne reçoit que l'identifiant du produit, l'état de l'achat, l'état de confirmation et un jeton d'achat, jamais de données de paiement. L'état débloqué est mis en cache localement puis redemandé auprès de Google Play afin que les remboursements prennent effet eux aussi."
+      },
+      "it": {
+        "heading": "Acquisti tramite Google Play",
+        "body": "PaperSnap Pro elimina i limiti di pagine per documento e di riconoscimento del testo giornaliero e sblocca tutti gli strumenti PDF e l'alta qualità di scansione. Si tratta di un acquisto singolo in-app, senza abbonamento. Google gestisce pagamento e dati dell'account come titolare autonomo. L'app riceve solo l'ID prodotto, lo stato dell'acquisto, lo stato di conferma e un token di acquisto, mai dati di pagamento. Lo stato sbloccato viene memorizzato localmente e richiesto nuovamente a Google Play, così anche i rimborsi hanno effetto."
+      },
+      "pt": {
+        "heading": "Compras através do Google Play",
+        "body": "O PaperSnap Pro elimina os limites de páginas por documento e de reconhecimento de texto diário e desbloqueia todas as ferramentas PDF e a alta qualidade de digitalização. É uma compra única na app, sem subscrição. A Google trata o pagamento e os dados da conta como responsável autónomo. A app recebe apenas o identificador do produto, o estado da compra, o estado de confirmação e um token de compra, nunca dados de pagamento. O estado desbloqueado é guardado localmente e consultado novamente no Google Play, para que os reembolsos também produzam efeito."
+      }
+    },
+    {
+      "de": {
+        "heading": "Teilen, Exportieren und Backups",
+        "body": "Ein Dokument verlässt die App nur, wenn du es aktiv auswählst: über „Teilen“, „PDF öffnen“ oder „Speichern unter…“. Beim Speichern bestimmst du den Zielordner über die Android-Dateiauswahl, beim Teilen die Empfänger-App; für deren Verarbeitung gilt deren Datenschutzerklärung. Android-Cloud-Backups sind für deine PDFs, Vorschaubilder und die Datenbank ausgeschlossen. Bei einem direkten Gerätewechsel über die Android-Übertragung werden sie mitgenommen."
+      },
+      "en": {
+        "heading": "Sharing, exporting and backups",
+        "body": "A document only leaves the app when you actively choose to do so: via \"Share\", \"Open PDF\" or \"Save as…\". When saving you pick the destination folder in the Android file picker, when sharing you pick the receiving app; their own privacy policy applies to what they do with it. Android cloud backups are excluded for your PDFs, thumbnails and the database. They are carried over when you migrate directly to a new device using the Android transfer."
+      },
+      "es": {
+        "heading": "Compartir, exportar y copias de seguridad",
+        "body": "Un documento solo sale de la app cuando tú lo decides: mediante «Compartir», «Abrir PDF» o «Guardar como…». Al guardar eliges la carpeta de destino en el selector de archivos de Android; al compartir eliges la app receptora, y a su tratamiento se aplica la política de privacidad de esa app. Las copias de seguridad en la nube de Android están excluidas para tus PDF, las miniaturas y la base de datos. Sí se transfieren cuando migras directamente a un dispositivo nuevo mediante la transferencia de Android."
+      },
+      "fr": {
+        "heading": "Partage, export et sauvegardes",
+        "body": "Un document ne quitte l'application que si tu le décides : via « Partager », « Ouvrir le PDF » ou « Enregistrer sous… ». Lors de l'enregistrement, tu choisis le dossier de destination dans le sélecteur de fichiers Android ; lors du partage, tu choisis l'application destinataire, dont la politique de confidentialité s'applique alors. Les sauvegardes cloud d'Android sont exclues pour tes PDF, les miniatures et la base de données. Elles sont en revanche reprises lors d'une migration directe vers un nouvel appareil via le transfert Android."
+      },
+      "it": {
+        "heading": "Condivisione, esportazione e backup",
+        "body": "Un documento lascia l'app solo quando lo decidi tu: tramite «Condividi», «Apri PDF» o «Salva con nome…». Durante il salvataggio scegli la cartella di destinazione nel selettore file di Android, durante la condivisione scegli l'app destinataria, alla cui informativa sulla privacy si applica il trattamento successivo. I backup cloud di Android sono esclusi per i tuoi PDF, le anteprime e il database. Vengono invece trasferiti quando passi direttamente a un nuovo dispositivo tramite il trasferimento Android."
+      },
+      "pt": {
+        "heading": "Partilha, exportação e cópias de segurança",
+        "body": "Um documento só sai da app quando o decides: através de «Partilhar», «Abrir PDF» ou «Guardar como…». Ao guardar, escolhes a pasta de destino no seletor de ficheiros do Android; ao partilhar, escolhes a app destinatária, aplicando-se a política de privacidade dessa app. As cópias de segurança na nuvem do Android estão excluídas para os teus PDF, as miniaturas e a base de dados. São, contudo, transferidas quando migras diretamente para um novo dispositivo através da transferência do Android."
+      }
+    },
+    {
+      "de": {
+        "heading": "Rechtstexte und App-Empfehlungen",
+        "body": "Höchstens einmal täglich lädt die App die aktuelle Datenschutzerklärung, das Impressum und die Liste unserer weiteren Apps von GitHub (raw.githubusercontent.com, Anbieter GitHub, Inc.). Dabei werden technisch bedingt deine IP-Adresse sowie Android-Version und Gerätemodell übertragen. Dokumente werden nicht mitgesendet."
+      },
+      "en": {
+        "heading": "Legal texts and app recommendations",
+        "body": "At most once a day, the app downloads the current privacy policy, the legal notice and the list of our other apps from GitHub (raw.githubusercontent.com, provided by GitHub, Inc.). For technical reasons, this transfers your IP address as well as your Android version and device model. Documents are not included."
+      },
+      "es": {
+        "heading": "Textos legales y recomendaciones de apps",
+        "body": "Como máximo una vez al día, la app descarga la política de privacidad vigente, el aviso legal y la lista de nuestras otras apps desde GitHub (raw.githubusercontent.com, proveedor: GitHub, Inc.). Por motivos técnicos, se transmiten tu dirección IP, la versión de Android y el modelo del dispositivo. No se envían documentos."
+      },
+      "fr": {
+        "heading": "Textes juridiques et recommandations d'applications",
+        "body": "Au maximum une fois par jour, l'application télécharge la politique de confidentialité en vigueur, les mentions légales et la liste de nos autres applications depuis GitHub (raw.githubusercontent.com, fournisseur : GitHub, Inc.). Pour des raisons techniques, ton adresse IP ainsi que ta version d'Android et ton modèle d'appareil sont transmis. Aucun document n'est envoyé."
+      },
+      "it": {
+        "heading": "Testi legali e app consigliate",
+        "body": "Al massimo una volta al giorno, l'app scarica l'informativa sulla privacy aggiornata, le note legali e l'elenco delle nostre altre app da GitHub (raw.githubusercontent.com, fornitore: GitHub, Inc.). Per motivi tecnici vengono trasmessi il tuo indirizzo IP, la versione di Android e il modello del dispositivo. I documenti non vengono inviati."
+      },
+      "pt": {
+        "heading": "Textos legais e recomendações de apps",
+        "body": "No máximo uma vez por dia, a app descarrega a política de privacidade atual, o aviso legal e a lista das nossas outras apps a partir do GitHub (raw.githubusercontent.com, fornecedor: GitHub, Inc.). Por razões técnicas, são transmitidos o teu endereço IP, a versão do Android e o modelo do dispositivo. Não são enviados documentos."
+      }
+    },
+    {
+      "de": {
+        "heading": "Bewertung in der App",
+        "body": "Die App kann dich über Google Play um eine Bewertung bitten. Das Fenster stammt von Google Play; Sterne und Text gehen direkt an Google und werden im Store veröffentlicht. Die App erfährt nicht, ob oder wie du bewertest."
+      },
+      "en": {
+        "heading": "Rating in the app",
+        "body": "The app may ask you for a rating through Google Play. The window comes from Google Play; stars and text go directly to Google and are published in the store. The app does not learn whether or how you rate it."
+      },
+      "es": {
+        "heading": "Valoración en la app",
+        "body": "La app puede pedirte una valoración a través de Google Play. La ventana procede de Google Play; las estrellas y el texto van directamente a Google y se publican en la tienda. La app no sabe si la valoras ni cómo."
+      },
+      "fr": {
+        "heading": "Évaluation dans l'application",
+        "body": "L'application peut te demander une évaluation via Google Play. La fenêtre provient de Google Play ; les étoiles et le texte sont transmis directement à Google et publiés sur le Store. L'application ne sait pas si tu l'évalues ni comment."
+      },
+      "it": {
+        "heading": "Valutazione nell'app",
+        "body": "L'app può chiederti una valutazione tramite Google Play. La finestra proviene da Google Play; stelle e testo vengono inviati direttamente a Google e pubblicati nello store. L'app non sa se e come la valuti."
+      },
+      "pt": {
+        "heading": "Avaliação na app",
+        "body": "A app pode pedir-te uma avaliação através do Google Play. A janela vem do Google Play; as estrelas e o texto vão diretamente para a Google e são publicados na loja. A app não sabe se nem como a avalias."
+      }
+    },
+    {
+      "de": {
+        "heading": "Datenlöschung",
+        "body": "Einzelne Dokumente löschst du in der App; PDF und Vorschaubild werden dabei vom Gerät entfernt. Sämtliche lokalen Daten einschließlich Einstellungen und zwischengespeichertem Pro-Status entfernst du über Android → Apps → PaperSnap → Speicher löschen oder durch Deinstallation. Vorschau-PDFs, die beim Teilen entstehen, werden automatisch aus dem Zwischenspeicher entfernt."
+      },
+      "en": {
+        "heading": "Deleting your data",
+        "body": "You delete individual documents in the app, which removes the PDF and its thumbnail from the device. All local data, including settings and the cached Pro state, is removed via Android → Apps → PaperSnap → Clear storage, or by uninstalling the app. Preview PDFs created for sharing are cleared from the cache automatically."
+      },
+      "es": {
+        "heading": "Eliminación de datos",
+        "body": "Los documentos individuales se eliminan en la app, lo que borra del dispositivo el PDF y su miniatura. Todos los datos locales, incluidos los ajustes y el estado Pro almacenado, se eliminan en Android → Aplicaciones → PaperSnap → Borrar almacenamiento, o desinstalando la app. Los PDF de vista previa creados al compartir se eliminan automáticamente de la caché."
+      },
+      "fr": {
+        "heading": "Suppression des données",
+        "body": "Tu supprimes chaque document dans l'application, ce qui retire du téléphone le PDF et sa miniature. Toutes les données locales, y compris les réglages et l'état Pro mis en cache, se suppriment via Android → Applications → PaperSnap → Effacer le stockage, ou en désinstallant l'application. Les PDF de prévisualisation créés pour le partage sont effacés automatiquement du cache."
+      },
+      "it": {
+        "heading": "Cancellazione dei dati",
+        "body": "I singoli documenti si eliminano nell'app: PDF e anteprima vengono rimossi dal dispositivo. Tutti i dati locali, comprese le impostazioni e lo stato Pro memorizzato, si rimuovono da Android → App → PaperSnap → Cancella archiviazione oppure disinstallando l'app. I PDF di anteprima creati per la condivisione vengono eliminati automaticamente dalla cache."
+      },
+      "pt": {
+        "heading": "Eliminação de dados",
+        "body": "Eliminas documentos individuais na app, o que remove do dispositivo o PDF e a respetiva miniatura. Todos os dados locais, incluindo as definições e o estado Pro guardado, são removidos em Android → Apps → PaperSnap → Limpar armazenamento, ou desinstalando a app. Os PDF de pré-visualização criados para partilha são eliminados automaticamente da cache."
+      }
+    },
+    {
+      "de": {
+        "heading": "Deine Rechte",
+        "body": "Du hast nach der DSGVO insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde. Da die App-Daten grundsätzlich lokal bei dir liegen, kannst du sie dort selbst einsehen, ändern oder löschen. Für Daten, die Google im Rahmen von Scanner, Texterkennung, Bewertungen, Werbung oder Käufen verarbeitet, ist Google der zuständige Ansprechpartner."
+      },
+      "en": {
+        "heading": "Your rights",
+        "body": "Under the GDPR you have in particular the right to information, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection authority. Because the app's data generally stays with you locally, you can view, change or delete it there yourself. For data that Google processes for the scanner, text recognition, ratings, advertising or purchases, Google is the responsible contact."
+      },
+      "es": {
+        "heading": "Tus derechos",
+        "body": "Conforme al RGPD tienes, en particular, derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad de los datos y oposición, así como derecho a presentar una reclamación ante una autoridad de control. Dado que los datos de la app se encuentran normalmente en tu dispositivo, puedes consultarlos, modificarlos o eliminarlos tú mismo. Para los datos que Google trata en relación con el escáner, el reconocimiento de texto, las valoraciones, la publicidad o las compras, Google es el interlocutor competente."
+      },
+      "fr": {
+        "heading": "Tes droits",
+        "body": "Le RGPD te donne notamment un droit d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition, ainsi que le droit d'introduire une réclamation auprès d'une autorité de protection des données. Comme les données de l'application restent en principe chez toi, tu peux les consulter, les modifier ou les supprimer toi-même. Pour les données traitées par Google dans le cadre du scanner, de la reconnaissance de texte, des évaluations, de la publicité ou des achats, Google est l'interlocuteur compétent."
+      },
+      "it": {
+        "heading": "I tuoi diritti",
+        "body": "In base al GDPR hai in particolare il diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità dei dati e opposizione, nonché il diritto di proporre reclamo a un'autorità di controllo. Poiché i dati dell'app restano in linea di principio sul tuo dispositivo, puoi consultarli, modificarli o eliminarli tu stesso. Per i dati che Google tratta in relazione a scanner, riconoscimento del testo, valutazioni, pubblicità o acquisti, il referente competente è Google."
+      },
+      "pt": {
+        "heading": "Os teus direitos",
+        "body": "Nos termos do RGPD tens, em especial, direito de acesso, retificação, apagamento, limitação do tratamento, portabilidade dos dados e oposição, bem como o direito de apresentar reclamação junto de uma autoridade de controlo. Uma vez que os dados da app permanecem, em princípio, contigo no dispositivo, podes consultá-los, alterá-los ou eliminá-los tu mesmo. Relativamente aos dados que a Google trata em relação ao scanner, ao reconhecimento de texto, às avaliações, à publicidade ou às compras, a Google é o interlocutor competente."
+      }
+    },
+    {
+      "de": {
+        "heading": "Änderungen dieser Erklärung",
+        "body": "Diese Datenschutzerklärung wird bei Änderungen der App, der eingesetzten Dienste oder der Datenverarbeitung angepasst. Die jeweils aktuelle Fassung ist unter der verlinkten Adresse abrufbar."
+      },
+      "en": {
+        "heading": "Changes to this policy",
+        "body": "This privacy policy is updated when the app, the services it uses or the data processing change. The current version is always available at the linked address."
+      },
+      "es": {
+        "heading": "Cambios en esta política",
+        "body": "Esta política de privacidad se adapta cuando cambian la app, los servicios utilizados o el tratamiento de datos. La versión vigente está siempre disponible en la dirección enlazada."
+      },
+      "fr": {
+        "heading": "Modifications de cette politique",
+        "body": "Cette politique de confidentialité est adaptée lorsque l'application, les services utilisés ou le traitement des données changent. La version en vigueur est toujours disponible à l'adresse indiquée."
+      },
+      "it": {
+        "heading": "Modifiche a questa informativa",
+        "body": "Questa informativa sulla privacy viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione attuale è sempre disponibile all'indirizzo collegato."
+      },
+      "pt": {
+        "heading": "Alterações a esta política",
+        "body": "Esta política de privacidade é adaptada sempre que a app, os serviços utilizados ou o tratamento de dados sofrem alterações. A versão em vigor está sempre disponível no endereço indicado."
+      }
+    }
+  ]
+}

@@ -12,29 +12,29 @@
       "body": "Marc Neumann – Anschrift siehe Impressum: https://scorparc.github.io/legal/impressum.html\nE-Mail: vardholt@gmail.com"
     },
     {
+      "number": 2,
       "heading": "Lokale Spieldaten",
-      "body": "Arrowtide speichert Spielfortschritt, Levelsterne, Rekorde, Tagesaufgaben, Serien, Münzen, Booster, Designs, Kaufstatus und Einstellungen in einer DataStore-Datei auf deinem Gerät. Es gibt kein Nutzerkonto, keinen eigenen Server und kein Analyse- oder Crash-Reporting-SDK. Kamera, Mikrofon, Kontakte und präziser Standort werden nicht verwendet. Teilen öffnet nur auf deinen Wunsch den Android-Teilen-Dialog mit einer lokal erstellten Ergebnisgrafik.",
-      "number": 2
+      "body": "Arrowtide speichert Spielfortschritt, Levelsterne, Rekorde, Tagesaufgaben, Serien, Münzen, Booster, Designs, Kaufstatus und Einstellungen in einer DataStore-Datei auf deinem Gerät. Es gibt kein Nutzerkonto, keinen eigenen Server und kein Analyse- oder Crash-Reporting-SDK. Kamera, Mikrofon, Kontakte und präziser Standort werden nicht verwendet. Teilen öffnet nur auf deinen Wunsch den Android-Teilen-Dialog mit einer lokal erstellten Ergebnisgrafik."
     },
     {
+      "number": 3,
       "heading": "Werbung und Einwilligung",
-      "body": "Google AdMob zeigt gelegentliche Vollbildanzeigen zwischen Spielen und freiwillige Belohnungsvideos für Weiterspielen, Booster oder zusätzliche Münzen. Es gibt keine Banner. Vor Anzeigenanfragen prüft die Google User Messaging Platform (UMP), ob eine Einwilligung erforderlich ist, und zeigt gegebenenfalls ein Formular. Die App fordert Anzeigen nur an, wenn UMP dies erlaubt. Google kann IP-Adresse (und daraus abgeleiteten ungefähren Standort), Werbe- und App-Set-ID, App-Interaktionen und Diagnosedaten für Werbung, Messung und Betrugsprävention verarbeiten. Den UMP-Einstieg findest du unter Einstellungen, sofern er für dich erforderlich ist. Die Werbe-ID kannst du in Android zurücksetzen oder löschen. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) beziehungsweise für zulässige nicht personalisierte Werbung das berechtigte Interesse an der Finanzierung der App (Art. 6 Abs. 1 lit. f DSGVO).",
-      "number": 3
+      "body": "Google AdMob zeigt gelegentliche Vollbildanzeigen zwischen Spielen und freiwillige Belohnungsvideos für Weiterspielen, Booster oder zusätzliche Münzen. Es gibt keine Banner. Vor Anzeigenanfragen prüft die Google User Messaging Platform (UMP), ob eine Einwilligung erforderlich ist, und zeigt gegebenenfalls ein Formular. Die App fordert Anzeigen nur an, wenn UMP dies erlaubt. Google kann IP-Adresse (und daraus abgeleiteten ungefähren Standort), Werbe- und App-Set-ID, App-Interaktionen und Diagnosedaten für Werbung, Messung und Betrugsprävention verarbeiten. Den UMP-Einstieg findest du unter Einstellungen, sofern er für dich erforderlich ist. Die Werbe-ID kannst du in Android zurücksetzen oder löschen. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) beziehungsweise für zulässige nicht personalisierte Werbung das berechtigte Interesse an der Finanzierung der App (Art. 6 Abs. 1 lit. f DSGVO)."
     },
     {
+      "number": 4,
       "heading": "Käufe und Play-Dienste",
-      "body": "Der einmalige Kauf „Werbung entfernen“ läuft über Google Play Billing; er entfernt Unterbrechungswerbung, freiwillige Belohnungsvideos bleiben verfügbar. Google verarbeitet Kauf- und Zahlungsdaten nach eigenen Regeln. Die App erhält den Kaufstatus und speichert die Berechtigung lokal; sie erhält keine Zahlungsdaten. Nach passenden Spielergebnissen kann die Google-Play-In-App-Bewertung aufgerufen werden. Dabei wird kein Spielstand an Google übergeben.",
-      "number": 4
+      "body": "Der einmalige Kauf „Werbung entfernen“ läuft über Google Play Billing; er entfernt Unterbrechungswerbung, freiwillige Belohnungsvideos bleiben verfügbar. Google verarbeitet Kauf- und Zahlungsdaten nach eigenen Regeln. Die App erhält den Kaufstatus und speichert die Berechtigung lokal; sie erhält keine Zahlungsdaten. Nach passenden Spielergebnissen kann die Google-Play-In-App-Bewertung aufgerufen werden. Dabei wird kein Spielstand an Google übergeben."
     },
     {
+      "number": 5,
       "heading": "Android-Sicherung",
-      "body": "Die Android-Sicherung und Geräteübertragung sind auf die DataStore-Datei mit dem Spielfortschritt beschränkt. Ob eine Cloud-Sicherung stattfindet, bestimmen deine Android- und Google-Kontoeinstellungen. Daten des Werbe-SDK werden nicht durch die App gesichert.",
-      "number": 5
+      "body": "Die Android-Sicherung und Geräteübertragung sind auf die DataStore-Datei mit dem Spielfortschritt beschränkt. Ob eine Cloud-Sicherung stattfindet, bestimmen deine Android- und Google-Kontoeinstellungen. Daten des Werbe-SDK werden nicht durch die App gesichert."
     },
     {
+      "number": 6,
       "heading": "Löschung",
-      "body": "Lokale Daten löschst du über Android → Apps → Arrowtide → Speicher löschen oder durch Deinstallation. Eine vorhandene Android-Cloud-Sicherung verwaltest du im Google-Konto. Da es kein App-Konto und keinen eigenen Server gibt, existiert keine gesonderte Löschanfrage für einen Server-Spielstand.",
-      "number": 6
+      "body": "Lokale Daten löschst du über Android → Apps → Arrowtide → Speicher löschen oder durch Deinstallation. Eine vorhandene Android-Cloud-Sicherung verwaltest du im Google-Konto. Da es kein App-Konto und keinen eigenen Server gibt, existiert keine gesonderte Löschanfrage für einen Server-Spielstand."
     },
     {
       "number": 7,

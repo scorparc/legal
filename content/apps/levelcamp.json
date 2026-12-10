@@ -1,0 +1,272 @@
+{
+  "name": "LevelCamp",
+  "kind": "app",
+  "documents": {
+    "de": {
+      "version": "2026-10-30.1",
+      "title": "Datenschutzerklärung",
+      "stand": "30. Oktober 2026"
+    },
+    "en": {
+      "version": "2026-10-30.1",
+      "title": "Privacy Policy",
+      "stand": "30 October 2026"
+    },
+    "es": {
+      "version": "2026-10-30.1",
+      "title": "Política de privacidad",
+      "stand": "30 de octubre de 2026"
+    },
+    "fr": {
+      "version": "2026-10-30.1",
+      "title": "Politique de confidentialité",
+      "stand": "30 octobre 2026"
+    },
+    "it": {
+      "version": "2026-10-30.1",
+      "title": "Informativa sulla privacy",
+      "stand": "30 ottobre 2026"
+    },
+    "pt": {
+      "version": "2026-10-30.1",
+      "title": "Política de privacidade",
+      "stand": "30 de outubro de 2026"
+    }
+  },
+  "sections": [
+    {
+      "de": {
+        "heading": "Verantwortlicher",
+        "body": "Marc Neumann – Anschrift siehe Impressum: https://scorparc.github.io/legal/impressum.html\nE-Mail: vardholt@gmail.com"
+      },
+      "en": {
+        "heading": "Controller",
+        "body": "Marc Neumann – address see legal notice: https://scorparc.github.io/legal/impressum_en.html\nEmail: vardholt@gmail.com"
+      },
+      "es": {
+        "heading": "Responsable",
+        "body": "Marc Neumann – dirección en el aviso legal: https://scorparc.github.io/legal/impressum_es.html\nCorreo electrónico: vardholt@gmail.com"
+      },
+      "fr": {
+        "heading": "Responsable du traitement",
+        "body": "Marc Neumann – adresse dans les mentions légales : https://scorparc.github.io/legal/impressum_fr.html\nE-mail : vardholt@gmail.com"
+      },
+      "it": {
+        "heading": "Titolare del trattamento",
+        "body": "Marc Neumann – indirizzo nelle note legali: https://scorparc.github.io/legal/impressum_it.html\nE-mail: vardholt@gmail.com"
+      },
+      "pt": {
+        "heading": "Responsável pelo tratamento",
+        "body": "Marc Neumann – morada no aviso legal: https://scorparc.github.io/legal/impressum_pt.html\nE-mail: vardholt@gmail.com"
+      }
+    },
+    {
+      "de": {
+        "heading": "Grundprinzip: Deine Daten bleiben auf deinem Gerät",
+        "body": "LevelCamp speichert Fahrzeugprofile mit Maßen, Smartphone-Positionen, Kalibrierungen, Auffahrhilfen, Checklisten, Einstellungen und den zuletzt bestätigten Pro-Status ausschließlich im privaten Speicher der App auf deinem Gerät. Die Bewegungssensoren werden nur im Arbeitsspeicher ausgewertet, um die Neigung zu berechnen; Sensor-Rohdaten werden weder gespeichert noch übertragen. Es gibt kein Nutzerkonto, keinen eigenen Server, keine Werbung und kein Analyse-, Tracking- oder Crash-Reporting-SDK. Standort, Kamera, Mikrofon und Kontakte werden nicht verwendet."
+      },
+      "en": {
+        "heading": "Principle: your data stays on your device",
+        "body": "LevelCamp stores vehicle profiles with dimensions, phone positions, calibrations, leveling aids, checklists, settings and the last confirmed Pro status exclusively in the app's private storage on your device. Motion sensors are evaluated only in memory to calculate inclination; raw sensor data is neither stored nor transmitted. There is no user account, no own server, no advertising and no analytics, tracking or crash-reporting SDK. Location, camera, microphone and contacts are not used."
+      },
+      "es": {
+        "heading": "Principio: tus datos permanecen en tu dispositivo",
+        "body": "LevelCamp guarda los perfiles de vehículos con sus medidas, las posiciones del móvil, las calibraciones, las ayudas de nivelación, las listas de comprobación, los ajustes y el último estado Pro confirmado exclusivamente en el almacenamiento privado de la aplicación en tu dispositivo. Los sensores de movimiento se evalúan solo en memoria para calcular la inclinación; los datos brutos de los sensores no se guardan ni se transmiten. No hay cuenta de usuario, servidor propio, publicidad ni SDK de análisis, seguimiento o informes de errores. No se utilizan la ubicación, la cámara, el micrófono ni los contactos."
+      },
+      "fr": {
+        "heading": "Principe : tes données restent sur ton appareil",
+        "body": "LevelCamp conserve les profils de véhicules avec leurs dimensions, les positions du téléphone, les étalonnages, les aides de mise à niveau, les listes de contrôle, les paramètres et le dernier statut Pro confirmé exclusivement dans le stockage privé de l'application sur ton appareil. Les capteurs de mouvement sont évalués uniquement en mémoire pour calculer l'inclinaison ; les données brutes des capteurs ne sont ni enregistrées ni transmises. Il n'y a pas de compte utilisateur, de serveur propre, de publicité ni de SDK d'analyse, de suivi ou de rapports de plantage. La localisation, l'appareil photo, le microphone et les contacts ne sont pas utilisés."
+      },
+      "it": {
+        "heading": "Principio: i tuoi dati restano sul tuo dispositivo",
+        "body": "LevelCamp salva i profili dei veicoli con le relative misure, le posizioni dello smartphone, le calibrazioni, gli ausili di livellamento, le liste di controllo, le impostazioni e l'ultimo stato Pro confermato esclusivamente nella memoria privata dell'app sul tuo dispositivo. I sensori di movimento vengono elaborati solo in memoria per calcolare l'inclinazione; i dati grezzi dei sensori non vengono né salvati né trasmessi. Non esistono account utente, server propri, pubblicità o SDK di analisi, tracciamento o segnalazione degli arresti anomali. Posizione, fotocamera, microfono e contatti non vengono utilizzati."
+      },
+      "pt": {
+        "heading": "Princípio: os teus dados ficam no teu dispositivo",
+        "body": "O LevelCamp guarda os perfis de veículos com as respetivas medidas, as posições do telemóvel, as calibrações, as ajudas de nivelamento, as listas de verificação, as definições e o último estado Pro confirmado exclusivamente no armazenamento privado da aplicação no teu dispositivo. Os sensores de movimento são avaliados apenas em memória para calcular a inclinação; os dados brutos dos sensores não são guardados nem transmitidos. Não existe conta de utilizador, servidor próprio, publicidade nem SDK de análise, rastreio ou relatórios de falhas. A localização, a câmara, o microfone e os contactos não são utilizados."
+      }
+    },
+    {
+      "de": {
+        "heading": "Lokale Fernanzeige",
+        "body": "Nur wenn du eine Fernanzeige-Sitzung startest, sucht LevelCamp per Netzwerkdiensterkennung (NSD/mDNS) ein zweites Gerät mit LevelCamp im selben WLAN oder Hotspot und verbindet sich direkt per TCP. Übertragen werden nur ein temporärer Kopplungscode, ein Sitzungsschlüssel sowie die aktuelle Anweisung, Stabilität, der Ausrichtungsstatus, eine Laufnummer und ein Zeitstempel. Die Zugangsdaten gelten höchstens 15 Minuten und bestehen nur, solange die App läuft. Für diese Funktion gibt es keinen Internet-Server; die Daten verlassen dein lokales Netz nicht."
+      },
+      "en": {
+        "heading": "Local remote display",
+        "body": "Only when you start a remote display session does LevelCamp use network service discovery (NSD/mDNS) to find a second device running LevelCamp on the same Wi-Fi network or hotspot and connect to it directly via TCP. Only a temporary pairing code, a session key and the current instruction, stability, level state, a sequence number and a timestamp are transmitted. The credentials are valid for at most 15 minutes and exist only while the app is running. There is no internet server for this feature; the data does not leave your local network."
+      },
+      "es": {
+        "heading": "Pantalla remota local",
+        "body": "Solo cuando inicias una sesión de pantalla remota, LevelCamp utiliza el descubrimiento de servicios de red (NSD/mDNS) para encontrar un segundo dispositivo con LevelCamp en la misma red wifi o punto de acceso y se conecta directamente por TCP. Solo se transmiten un código de emparejamiento temporal, una clave de sesión y la instrucción actual, la estabilidad, el estado de nivelación, un número de secuencia y una marca de tiempo. Las credenciales son válidas como máximo 15 minutos y solo existen mientras la aplicación está en ejecución. Esta función no utiliza ningún servidor de Internet; los datos no salen de tu red local."
+      },
+      "fr": {
+        "heading": "Affichage à distance local",
+        "body": "Uniquement lorsque tu démarres une session d'affichage à distance, LevelCamp utilise la découverte de services réseau (NSD/mDNS) pour trouver un second appareil exécutant LevelCamp sur le même réseau Wi-Fi ou point d'accès et s'y connecte directement via TCP. Seuls un code d'appairage temporaire, une clé de session ainsi que l'instruction actuelle, la stabilité, l'état de mise à niveau, un numéro de séquence et un horodatage sont transmis. Les identifiants sont valables 15 minutes au maximum et n'existent que pendant l'exécution de l'application. Cette fonction n'utilise aucun serveur Internet ; les données ne quittent pas ton réseau local."
+      },
+      "it": {
+        "heading": "Display remoto locale",
+        "body": "Solo quando avvii una sessione di display remoto, LevelCamp utilizza il rilevamento dei servizi di rete (NSD/mDNS) per trovare un secondo dispositivo con LevelCamp nella stessa rete Wi-Fi o hotspot e vi si collega direttamente tramite TCP. Vengono trasmessi solo un codice di abbinamento temporaneo, una chiave di sessione e l'istruzione attuale, la stabilità, lo stato di livellamento, un numero di sequenza e un indicatore temporale. Le credenziali sono valide al massimo 15 minuti ed esistono solo mentre l'app è in esecuzione. Per questa funzione non esiste alcun server Internet; i dati non lasciano la tua rete locale."
+      },
+      "pt": {
+        "heading": "Ecrã remoto local",
+        "body": "Apenas quando inicias uma sessão de ecrã remoto, o LevelCamp utiliza a deteção de serviços de rede (NSD/mDNS) para encontrar um segundo dispositivo com o LevelCamp na mesma rede Wi-Fi ou hotspot e liga-se diretamente por TCP. São transmitidos apenas um código de emparelhamento temporário, uma chave de sessão e a instrução atual, a estabilidade, o estado de nivelamento, um número de sequência e um carimbo de data/hora. As credenciais são válidas no máximo 15 minutos e só existem enquanto a aplicação está em execução. Esta função não utiliza nenhum servidor de Internet; os dados não saem da tua rede local."
+      }
+    },
+    {
+      "de": {
+        "heading": "Sicherung und Export",
+        "body": "Die Android-Sicherung ist für LevelCamp deaktiviert. Eine Sicherungsdatei mit deinen Fahrzeugen, Auffahrhilfen, Checklisten, Kalibrierungen und Einstellungen wird nur erstellt, wenn du den Export selbst startest, und an dem Ort gespeichert, den du im Android-Dateidialog wählst. Der Diagnose-Export enthält App-Version, Android-Version, Gerätehersteller und -modell, verfügbare Sensoren, die Anzahl deiner Einträge und Einstellungen, aber keine Maße oder Namen. Was mit exportierten Dateien geschieht, bestimmst du selbst."
+      },
+      "en": {
+        "heading": "Backup and export",
+        "body": "Android backup is disabled for LevelCamp. A backup file with your vehicles, leveling aids, checklists, calibrations and settings is created only when you start the export yourself, and it is saved at the location you choose in the Android file dialog. The diagnostic export contains the app version, Android version, device manufacturer and model, available sensors, the number of your entries and your settings, but no dimensions or names. You decide what happens to exported files."
+      },
+      "es": {
+        "heading": "Copia de seguridad y exportación",
+        "body": "La copia de seguridad de Android está desactivada para LevelCamp. Un archivo de copia con tus vehículos, ayudas de nivelación, listas de comprobación, calibraciones y ajustes solo se crea cuando inicias tú mismo la exportación, y se guarda en la ubicación que eliges en el diálogo de archivos de Android. La exportación de diagnóstico contiene la versión de la aplicación, la versión de Android, el fabricante y el modelo del dispositivo, los sensores disponibles, el número de tus entradas y tus ajustes, pero ninguna medida ni nombre. Tú decides qué ocurre con los archivos exportados."
+      },
+      "fr": {
+        "heading": "Sauvegarde et exportation",
+        "body": "La sauvegarde Android est désactivée pour LevelCamp. Un fichier de sauvegarde contenant tes véhicules, aides de mise à niveau, listes de contrôle, étalonnages et paramètres n'est créé que si tu lances toi-même l'exportation, et il est enregistré à l'emplacement que tu choisis dans la boîte de dialogue de fichiers d'Android. L'exportation de diagnostic contient la version de l'application, la version d'Android, le fabricant et le modèle de l'appareil, les capteurs disponibles, le nombre de tes entrées et tes paramètres, mais aucune dimension ni aucun nom. Tu décides de ce qu'il advient des fichiers exportés."
+      },
+      "it": {
+        "heading": "Backup ed esportazione",
+        "body": "Il backup di Android è disattivato per LevelCamp. Un file di backup con i tuoi veicoli, ausili di livellamento, liste di controllo, calibrazioni e impostazioni viene creato solo quando avvii tu stesso l'esportazione e viene salvato nella posizione che scegli nella finestra dei file di Android. L'esportazione diagnostica contiene la versione dell'app, la versione di Android, il produttore e il modello del dispositivo, i sensori disponibili, il numero delle tue voci e le tue impostazioni, ma nessuna misura né nome. Sei tu a decidere cosa succede ai file esportati."
+      },
+      "pt": {
+        "heading": "Cópia de segurança e exportação",
+        "body": "A cópia de segurança do Android está desativada para o LevelCamp. Um ficheiro de cópia com os teus veículos, ajudas de nivelamento, listas de verificação, calibrações e definições só é criado quando tu próprio inicias a exportação e é guardado no local que escolhes na caixa de diálogo de ficheiros do Android. A exportação de diagnóstico contém a versão da aplicação, a versão do Android, o fabricante e o modelo do dispositivo, os sensores disponíveis, o número das tuas entradas e as tuas definições, mas nenhuma medida nem nome. És tu que decides o que acontece aos ficheiros exportados."
+      }
+    },
+    {
+      "de": {
+        "heading": "Käufe über Google Play",
+        "body": "Die einmalige Pro-Freischaltung wird über Google Play Billing abgewickelt. Google verarbeitet Kauf- und Zahlungsdaten nach eigenen Datenschutzbestimmungen. Die App erhält nur den Kaufstatus, speichert die Freischaltung lokal und erhält keine Zahlungsdaten. Rechtsgrundlage ist die Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO)."
+      },
+      "en": {
+        "heading": "Purchases via Google Play",
+        "body": "The one-time Pro unlock is processed through Google Play Billing. Google processes purchase and payment data under its own privacy policy. The app receives only the purchase status, stores the unlock locally and receives no payment data. The legal basis is the performance of a contract (Art. 6(1)(b) GDPR)."
+      },
+      "es": {
+        "heading": "Compras a través de Google Play",
+        "body": "El desbloqueo Pro único se tramita mediante Google Play Billing. Google trata los datos de compra y pago según su propia política de privacidad. La aplicación solo recibe el estado de la compra, guarda el desbloqueo localmente y no recibe datos de pago. La base jurídica es la ejecución de un contrato (art. 6, apdo. 1, letra b del RGPD)."
+      },
+      "fr": {
+        "heading": "Achats via Google Play",
+        "body": "Le déverrouillage Pro unique est traité via Google Play Billing. Google traite les données d'achat et de paiement selon sa propre politique de confidentialité. L'application reçoit uniquement le statut de l'achat, enregistre le déverrouillage localement et ne reçoit aucune donnée de paiement. La base juridique est l'exécution d'un contrat (art. 6, par. 1, point b du RGPD)."
+      },
+      "it": {
+        "heading": "Acquisti tramite Google Play",
+        "body": "Lo sblocco Pro una tantum viene gestito tramite Google Play Billing. Google tratta i dati di acquisto e di pagamento secondo la propria informativa sulla privacy. L'app riceve solo lo stato dell'acquisto, salva lo sblocco in locale e non riceve dati di pagamento. La base giuridica è l'esecuzione di un contratto (art. 6, par. 1, lett. b GDPR)."
+      },
+      "pt": {
+        "heading": "Compras através do Google Play",
+        "body": "O desbloqueio Pro único é processado através do Google Play Billing. A Google trata os dados de compra e pagamento de acordo com a sua própria política de privacidade. A aplicação recebe apenas o estado da compra, guarda o desbloqueio localmente e não recebe dados de pagamento. A base jurídica é a execução de um contrato (art. 6.º, n.º 1, alínea b, do RGPD)."
+      }
+    },
+    {
+      "de": {
+        "heading": "Rechtstexte und externe Links",
+        "body": "Impressum und Datenschutzerklärung öffnet die App auf deinen Wunsch über GitHub Pages (scorparc.github.io) in deinem Browser. Die App selbst ruft dafür keine Daten aus dem Internet ab. Für die Verarbeitung im Browser gelten die Hinweise des Browsers und von GitHub."
+      },
+      "en": {
+        "heading": "Legal texts and external links",
+        "body": "At your request, the app opens the legal notice and privacy policy via GitHub Pages (scorparc.github.io) in your browser. The app itself does not fetch any data from the internet for this. Processing in the browser is governed by the information of the browser and of GitHub."
+      },
+      "es": {
+        "heading": "Textos legales y enlaces externos",
+        "body": "A petición tuya, la aplicación abre el aviso legal y la política de privacidad a través de GitHub Pages (scorparc.github.io) en tu navegador. La propia aplicación no descarga ningún dato de Internet para ello. El tratamiento en el navegador se rige por la información del navegador y de GitHub."
+      },
+      "fr": {
+        "heading": "Textes légaux et liens externes",
+        "body": "À ta demande, l'application ouvre les mentions légales et la politique de confidentialité via GitHub Pages (scorparc.github.io) dans ton navigateur. L'application elle-même ne télécharge aucune donnée depuis Internet à cet effet. Le traitement dans le navigateur est régi par les informations du navigateur et de GitHub."
+      },
+      "it": {
+        "heading": "Testi legali e link esterni",
+        "body": "Su tua richiesta, l'app apre le note legali e l'informativa sulla privacy tramite GitHub Pages (scorparc.github.io) nel tuo browser. L'app stessa non scarica alcun dato da Internet a questo scopo. Il trattamento nel browser è regolato dalle informazioni del browser e di GitHub."
+      },
+      "pt": {
+        "heading": "Textos legais e ligações externas",
+        "body": "A teu pedido, a aplicação abre o aviso legal e a política de privacidade através do GitHub Pages (scorparc.github.io) no teu navegador. A própria aplicação não transfere quaisquer dados da Internet para esse efeito. O tratamento no navegador rege-se pelas informações do navegador e do GitHub."
+      }
+    },
+    {
+      "de": {
+        "heading": "Löschung",
+        "body": "Fahrzeuge, Auffahrhilfen und Checklisten kannst du in der App löschen. Alle lokalen Daten entfernst du über Android → Apps → LevelCamp → Speicher löschen oder durch Deinstallation. Da es kein Konto und keinen Server gibt, liegen beim Anbieter keine Daten, die gelöscht werden müssten."
+      },
+      "en": {
+        "heading": "Deletion",
+        "body": "You can delete vehicles, leveling aids and checklists in the app. You remove all local data via Android → Apps → LevelCamp → Clear storage or by uninstalling. As there is no account and no server, the provider holds no data that would need to be deleted."
+      },
+      "es": {
+        "heading": "Eliminación",
+        "body": "Puedes eliminar vehículos, ayudas de nivelación y listas de comprobación en la aplicación. Todos los datos locales se eliminan en Android → Aplicaciones → LevelCamp → Borrar almacenamiento o desinstalando la aplicación. Como no hay cuenta ni servidor, el proveedor no conserva datos que deban eliminarse."
+      },
+      "fr": {
+        "heading": "Suppression",
+        "body": "Tu peux supprimer les véhicules, les aides de mise à niveau et les listes de contrôle dans l'application. Tu supprimes toutes les données locales via Android → Applications → LevelCamp → Vider le stockage ou en désinstallant l'application. Comme il n'existe ni compte ni serveur, le fournisseur ne détient aucune donnée à supprimer."
+      },
+      "it": {
+        "heading": "Cancellazione",
+        "body": "Puoi eliminare veicoli, ausili di livellamento e liste di controllo nell'app. Tutti i dati locali si rimuovono tramite Android → App → LevelCamp → Cancella spazio di archiviazione o disinstallando l'app. Poiché non esistono account né server, il fornitore non detiene dati da cancellare."
+      },
+      "pt": {
+        "heading": "Eliminação",
+        "body": "Podes eliminar veículos, ajudas de nivelamento e listas de verificação na aplicação. Todos os dados locais são removidos em Android → Aplicações → LevelCamp → Limpar armazenamento ou desinstalando a aplicação. Como não existe conta nem servidor, o fornecedor não detém dados que tenham de ser eliminados."
+      }
+    },
+    {
+      "de": {
+        "heading": "Deine Rechte",
+        "body": "Du hast nach der DSGVO insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde. Da die App-Daten lokal bei dir liegen, kannst du sie dort selbst einsehen, ändern oder löschen. Für Kaufdaten, die Google verarbeitet, ist Google der zuständige Ansprechpartner."
+      },
+      "en": {
+        "heading": "Your rights",
+        "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. As app data is stored locally under your control, you can inspect, change or delete it there. Google is the responsible contact for purchase data processed by Google."
+      },
+      "es": {
+        "heading": "Tus derechos",
+        "body": "Conforme al RGPD tienes, en particular, derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición, así como derecho a presentar una reclamación ante una autoridad de control. Como los datos de la aplicación se guardan localmente bajo tu control, puedes consultarlos, modificarlos o eliminarlos allí. Para los datos de compra que trata Google, el interlocutor competente es Google."
+      },
+      "fr": {
+        "heading": "Tes droits",
+        "body": "Conformément au RGPD, tu disposes notamment des droits d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition, ainsi que du droit d'introduire une réclamation auprès d'une autorité de contrôle. Les données de l'application étant conservées localement sous ton contrôle, tu peux les consulter, les modifier ou les supprimer sur place. Pour les données d'achat traitées par Google, l'interlocuteur compétent est Google."
+      },
+      "it": {
+        "heading": "I tuoi diritti",
+        "body": "Ai sensi del GDPR hai in particolare diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità e opposizione, nonché il diritto di proporre reclamo a un'autorità di controllo. Poiché i dati dell'app sono conservati localmente sotto il tuo controllo, puoi consultarli, modificarli o eliminarli lì. Per i dati di acquisto trattati da Google, l'interlocutore competente è Google."
+      },
+      "pt": {
+        "heading": "Os teus direitos",
+        "body": "Nos termos do RGPD tens, em particular, direito de acesso, retificação, apagamento, limitação do tratamento, portabilidade e oposição, bem como o direito de apresentar uma reclamação junto de uma autoridade de controlo. Como os dados da aplicação são guardados localmente sob o teu controlo, podes consultá-los, alterá-los ou eliminá-los aí. Para os dados de compra tratados pela Google, o interlocutor competente é a Google."
+      }
+    },
+    {
+      "de": {
+        "heading": "Änderungen dieser Erklärung",
+        "body": "Diese Datenschutzerklärung wird bei Änderungen der App, der eingesetzten Dienste oder der Datenverarbeitung angepasst. Die jeweils aktuelle Fassung ist unter der verlinkten Adresse abrufbar."
+      },
+      "en": {
+        "heading": "Changes to this policy",
+        "body": "This privacy policy is updated when the app, the services used or the data processing change. The current version is available at the linked address."
+      },
+      "es": {
+        "heading": "Cambios en esta política",
+        "body": "Esta política de privacidad se actualiza cuando cambian la aplicación, los servicios utilizados o el tratamiento de datos. La versión vigente está disponible en la dirección enlazada."
+      },
+      "fr": {
+        "heading": "Modifications de cette politique",
+        "body": "Cette politique de confidentialité est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version en vigueur est disponible à l'adresse indiquée."
+      },
+      "it": {
+        "heading": "Modifiche alla presente informativa",
+        "body": "La presente informativa sulla privacy viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione aggiornata è disponibile all'indirizzo collegato."
+      },
+      "pt": {
+        "heading": "Alterações a esta política",
+        "body": "Esta política de privacidade é atualizada quando a aplicação, os serviços utilizados ou o tratamento de dados mudam. A versão em vigor está disponível no endereço indicado."
+      }
+    }
+  ]
+}

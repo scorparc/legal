@@ -1,0 +1,146 @@
+{
+  "name": "Switch Rush",
+  "kind": "app",
+  "documents": {
+    "de": {
+      "version": "2026-10-08.1",
+      "title": "Datenschutzerklärung",
+      "stand": "8. Oktober 2026"
+    },
+    "en": {
+      "version": "2026-10-08.1",
+      "title": "Privacy Policy",
+      "stand": "8 October 2026"
+    },
+    "es": {
+      "version": "2026-10-08.1",
+      "title": "Política de privacidad",
+      "stand": "8 de octubre de 2026"
+    },
+    "fr": {
+      "version": "2026-10-08.1",
+      "title": "Politique de confidentialité",
+      "stand": "8 octobre 2026"
+    },
+    "it": {
+      "version": "2026-10-08.1",
+      "title": "Informativa sulla privacy",
+      "stand": "8 ottobre 2026"
+    },
+    "pt": {
+      "version": "2026-10-08.1",
+      "title": "Política de privacidade",
+      "stand": "8 de outubro de 2026"
+    }
+  },
+  "sections": [
+    "controller",
+    {
+      "de": {
+        "heading": "Grundprinzip: Dein Spielstand bleibt auf deinem Gerät",
+        "body": "Switch Rush ist ein Offline-Arcade-Spiel. Gespeichert werden ausschließlich lokal auf deinem Gerät: Highscore und Tagesbestwert, Münzstand, gekaufte und ausgewählte Skins, Anzahl der Runden, Gesamtspielzeit, Fortschritt der Tages-Challenge sowie die Einstellungen für Sound und Vibration. Es gibt kein Nutzerkonto, keinen eigenen Server und keine Analyse- oder Crash-Reporting-SDKs. Töne werden in der App erzeugt; Mikrofon, Kamera, Standort oder Kontakte werden nicht verwendet. Für die Vibration nutzt die App die Android-Berechtigung „Vibration“."
+      },
+      "en": {
+        "heading": "Core principle: your progress stays on your device",
+        "body": "Switch Rush is an offline arcade game. Only the following is stored, locally on your device: high score and daily best, coin balance, purchased and selected skins, number of runs, total play time, daily challenge progress and the sound and vibration settings. There is no user account, no own server and no analytics or crash-reporting SDK. Sounds are generated inside the app; microphone, camera, location and contacts are not used. The app uses the Android \"vibration\" permission for haptic feedback."
+      },
+      "es": {
+        "heading": "Principio básico: tu progreso permanece en tu dispositivo",
+        "body": "Switch Rush es un juego arcade sin conexión. Solo se guarda, de forma local en tu dispositivo: la puntuación máxima y la mejor del día, el saldo de monedas, los skins comprados y seleccionados, el número de partidas, el tiempo total de juego, el progreso del reto diario y los ajustes de sonido y vibración. No hay cuenta de usuario, ni servidor propio, ni SDK de análisis o informes de fallos. Los sonidos se generan en la aplicación; no se utilizan micrófono, cámara, ubicación ni contactos. La aplicación usa el permiso de Android «vibración» para la respuesta háptica."
+      },
+      "fr": {
+        "heading": "Principe de base : ta progression reste sur ton appareil",
+        "body": "Switch Rush est un jeu d'arcade hors ligne. Seuls les éléments suivants sont enregistrés, localement sur ton appareil : meilleur score et meilleur score du jour, solde de pièces, skins achetés et sélectionnés, nombre de parties, temps de jeu total, progression du défi du jour ainsi que les réglages du son et des vibrations. Il n'y a ni compte utilisateur, ni serveur propre, ni SDK d'analyse ou de rapport de plantage. Les sons sont générés dans l'application ; le micro, la caméra, la localisation et les contacts ne sont pas utilisés. L'application utilise l'autorisation Android « vibreur » pour le retour haptique."
+      },
+      "it": {
+        "heading": "Principio di base: i tuoi progressi restano sul dispositivo",
+        "body": "Switch Rush è un gioco arcade offline. Vengono salvati soltanto, in locale sul tuo dispositivo: record e miglior punteggio del giorno, saldo delle monete, skin acquistate e selezionate, numero di partite, tempo di gioco totale, avanzamento della sfida giornaliera e le impostazioni di suono e vibrazione. Non esistono account utente, server propri né SDK di analisi o di segnalazione degli arresti anomali. I suoni vengono generati nell'app; microfono, fotocamera, posizione e contatti non vengono utilizzati. Per il feedback aptico l'app usa l'autorizzazione Android «vibrazione»."
+      },
+      "pt": {
+        "heading": "Princípio fundamental: o teu progresso fica no dispositivo",
+        "body": "Switch Rush é um jogo arcade offline. É guardado apenas, localmente no teu dispositivo: a pontuação máxima e a melhor do dia, o saldo de moedas, as skins compradas e selecionadas, o número de partidas, o tempo total de jogo, o progresso do desafio diário e as definições de som e vibração. Não existe conta de utilizador, servidor próprio nem SDK de análise ou de relatórios de falhas. Os sons são gerados na aplicação; microfone, câmara, localização e contactos não são utilizados. A aplicação usa a permissão Android «vibração» para o feedback háptico."
+      }
+    },
+    {
+      "de": {
+        "heading": "Werbung und Einwilligung",
+        "body": "Switch Rush ist kostenlos und werbefinanziert. Angezeigt werden Anzeigen von Google AdMob: Banner im Menü, gelegentliche Vollbildanzeigen ausschließlich zwischen zwei Runden sowie Videos mit Belohnung, die nur starten, wenn du sie ausdrücklich auswählst (einmal weiterspielen oder Münzen verdreifachen). Vor der ersten Anzeigenanfrage prüft die Google User Messaging Platform (UMP), ob eine Einwilligung erforderlich ist, und zeigt gegebenenfalls das Google-Formular. Erst danach wird das Werbe-SDK gestartet. Laut Googles Datendeklaration können dabei IP-Adresse und daraus abgeleiteter ungefährer Standort, Werbe- und App-Set-ID, Interaktionen mit Anzeigen sowie Diagnosedaten für Werbung, Messung und Betrugsprävention verarbeitet werden. Dein Spielstand wird nicht an Google übermittelt. Deine Entscheidung änderst du in der App unter Einstellungen → Datenschutz- & Werbeeinstellungen, sofern UMP diesen Einstieg bereitstellt; die Werbe-ID kannst du zusätzlich in den Android-Einstellungen zurücksetzen oder löschen. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) beziehungsweise für nicht personalisierte Werbung unser berechtigtes Interesse an der Finanzierung der kostenlosen App (Art. 6 Abs. 1 lit. f DSGVO)."
+      },
+      "en": {
+        "heading": "Advertising and consent",
+        "body": "Switch Rush is free and financed by ads from Google AdMob: banners in the menus, occasional full-screen ads only between two runs, and rewarded videos that start only when you explicitly choose them (continue once or triple your coins). Before the first ad request, the Google User Messaging Platform (UMP) checks whether consent is required and shows the Google form if necessary. Only then is the ad SDK started. According to Google's data disclosure, the IP address and an approximate location derived from it, advertising and app set ID, ad interactions and diagnostic data may be processed for advertising, measurement and fraud prevention. Your game progress is not sent to Google. You can change your choice in the app under Settings → Privacy & ad settings when UMP provides this entry; you can also reset or delete the advertising ID in Android settings. The legal basis is your consent (Art. 6(1)(a) GDPR) or, for non-personalised ads, our legitimate interest in financing the free app (Art. 6(1)(f) GDPR)."
+      },
+      "es": {
+        "heading": "Publicidad y consentimiento",
+        "body": "Switch Rush es gratuito y se financia con anuncios de Google AdMob: banners en los menús, anuncios a pantalla completa ocasionales solo entre dos partidas y vídeos con recompensa que solo se inician si los eliges expresamente (continuar una vez o triplicar las monedas). Antes de la primera solicitud de anuncios, Google User Messaging Platform (UMP) comprueba si se necesita consentimiento y, en su caso, muestra el formulario de Google. Solo entonces se inicia el SDK de publicidad. Según la declaración de datos de Google, pueden tratarse la dirección IP y la ubicación aproximada derivada de ella, el ID de publicidad y de conjunto de aplicaciones, las interacciones con anuncios y datos de diagnóstico con fines de publicidad, medición y prevención del fraude. Tu progreso no se envía a Google. Puedes cambiar tu decisión en la aplicación en Ajustes → Privacidad y publicidad, si UMP ofrece esta opción; además puedes restablecer o eliminar el ID de publicidad en los ajustes de Android. La base jurídica es tu consentimiento (art. 6, apdo. 1, letra a del RGPD) o, para anuncios no personalizados, nuestro interés legítimo en financiar la aplicación gratuita (art. 6, apdo. 1, letra f del RGPD)."
+      },
+      "fr": {
+        "heading": "Publicité et consentement",
+        "body": "Switch Rush est gratuit et financé par des annonces Google AdMob : bannières dans les menus, annonces plein écran occasionnelles uniquement entre deux parties et vidéos récompensées qui ne démarrent que si tu les choisis expressément (continuer une fois ou tripler tes pièces). Avant la première demande d'annonce, Google User Messaging Platform (UMP) vérifie si un consentement est nécessaire et affiche le cas échéant le formulaire de Google. Ce n'est qu'ensuite que le SDK publicitaire est lancé. Selon la déclaration de données de Google, l'adresse IP et la localisation approximative qui en découle, l'identifiant publicitaire et l'identifiant de groupe d'applications, les interactions avec les annonces ainsi que des données de diagnostic peuvent être traités à des fins de publicité, de mesure et de prévention de la fraude. Ta progression n'est pas transmise à Google. Tu peux modifier ton choix dans l'application sous Paramètres → Confidentialité et publicité, si UMP propose cette entrée ; tu peux aussi réinitialiser ou supprimer l'identifiant publicitaire dans les paramètres Android. La base juridique est ton consentement (art. 6, par. 1, point a du RGPD) ou, pour les annonces non personnalisées, notre intérêt légitime à financer l'application gratuite (art. 6, par. 1, point f du RGPD)."
+      },
+      "it": {
+        "heading": "Pubblicità e consenso",
+        "body": "Switch Rush è gratuito e finanziato da annunci di Google AdMob: banner nei menu, annunci a schermo intero occasionali solo tra due partite e video con premio che partono solo se li scegli espressamente (continuare una volta o triplicare le monete). Prima della prima richiesta di annunci, Google User Messaging Platform (UMP) verifica se è necessario il consenso e, se del caso, mostra il modulo di Google. Solo dopo viene avviato l'SDK pubblicitario. Secondo la dichiarazione sui dati di Google, possono essere trattati l'indirizzo IP e la posizione approssimativa che ne deriva, l'ID pubblicità e l'ID set di app, le interazioni con gli annunci e dati diagnostici per pubblicità, misurazione e prevenzione delle frodi. I tuoi progressi non vengono inviati a Google. Puoi modificare la tua scelta nell'app in Impostazioni → Privacy e pubblicità, se UMP offre questa voce; puoi inoltre reimpostare o eliminare l'ID pubblicità nelle impostazioni di Android. La base giuridica è il tuo consenso (art. 6, par. 1, lett. a GDPR) oppure, per gli annunci non personalizzati, il nostro legittimo interesse a finanziare l'app gratuita (art. 6, par. 1, lett. f GDPR)."
+      },
+      "pt": {
+        "heading": "Publicidade e consentimento",
+        "body": "Switch Rush é gratuito e financiado por anúncios do Google AdMob: banners nos menus, anúncios em ecrã inteiro ocasionais apenas entre duas partidas e vídeos com recompensa que só começam se os escolheres expressamente (continuar uma vez ou triplicar as moedas). Antes do primeiro pedido de anúncios, a Google User Messaging Platform (UMP) verifica se é necessário consentimento e, se for o caso, apresenta o formulário da Google. Só depois é iniciado o SDK de publicidade. Segundo a declaração de dados da Google, podem ser tratados o endereço IP e a localização aproximada dele derivada, o ID de publicidade e o ID do conjunto de aplicações, as interações com anúncios e dados de diagnóstico para publicidade, medição e prevenção de fraude. O teu progresso não é enviado à Google. Podes alterar a tua decisão na aplicação em Definições → Privacidade e publicidade, se a UMP disponibilizar esta opção; podes ainda repor ou eliminar o ID de publicidade nas definições do Android. A base jurídica é o teu consentimento (art. 6.º, n.º 1, alínea a, do RGPD) ou, para anúncios não personalizados, o nosso interesse legítimo em financiar a aplicação gratuita (art. 6.º, n.º 1, alínea f, do RGPD)."
+      }
+    },
+    {
+      "de": {
+        "heading": "Android-Sicherung",
+        "body": "Damit dein Fortschritt bei einem Gerätewechsel erhalten bleibt, ist die Android-Sicherung auf die Spielstand-Datei beschränkt. Ob und wohin gesichert wird, legst du in den Android-Einstellungen deines Google-Kontos fest; Google ist dafür eigenständig verantwortlich. Daten des Werbe-SDK werden nicht gesichert."
+      },
+      "en": {
+        "heading": "Android backup",
+        "body": "To keep your progress when you change devices, Android backup is limited to the game progress file. Whether and where data is backed up is set in the Android settings of your Google account; Google is independently responsible for this. Ad SDK data is not backed up."
+      },
+      "es": {
+        "heading": "Copia de seguridad de Android",
+        "body": "Para conservar tu progreso al cambiar de dispositivo, la copia de seguridad de Android se limita al archivo de progreso del juego. Si se realiza una copia y dónde se guarda lo decides en los ajustes de Android de tu cuenta de Google; Google es responsable independiente de ello. Los datos del SDK de publicidad no se copian."
+      },
+      "fr": {
+        "heading": "Sauvegarde Android",
+        "body": "Afin de conserver ta progression lors d'un changement d'appareil, la sauvegarde Android est limitée au fichier de progression du jeu. Tu définis si et où les données sont sauvegardées dans les paramètres Android de ton compte Google ; Google en est responsable de manière indépendante. Les données du SDK publicitaire ne sont pas sauvegardées."
+      },
+      "it": {
+        "heading": "Backup di Android",
+        "body": "Per conservare i tuoi progressi quando cambi dispositivo, il backup di Android è limitato al file dei progressi di gioco. Se e dove viene eseguito il backup lo stabilisci nelle impostazioni Android del tuo account Google; Google ne è titolare autonomo. I dati dell'SDK pubblicitario non vengono salvati."
+      },
+      "pt": {
+        "heading": "Cópia de segurança do Android",
+        "body": "Para manteres o progresso ao mudar de dispositivo, a cópia de segurança do Android limita-se ao ficheiro de progresso do jogo. Se e onde é feita a cópia defines nas definições Android da tua conta Google; a Google é responsável autónoma por isso. Os dados do SDK de publicidade não são copiados."
+      }
+    },
+    "legal-sync-github",
+    {
+      "de": {
+        "heading": "Datenlöschung",
+        "body": "Sämtliche lokalen Daten entfernst du über Android → Apps → Switch Rush → Speicher löschen oder durch Deinstallation. Eine Android-Sicherung löschst du in deinem Google-Konto."
+      },
+      "en": {
+        "heading": "Deleting data",
+        "body": "Remove all local data via Android → Apps → Switch Rush → Clear storage, or by uninstalling. Delete an Android backup in your Google account."
+      },
+      "es": {
+        "heading": "Eliminación de datos",
+        "body": "Elimina todos los datos locales en Android → Aplicaciones → Switch Rush → Borrar almacenamiento, o desinstalando la aplicación. Una copia de seguridad de Android se elimina en tu cuenta de Google."
+      },
+      "fr": {
+        "heading": "Suppression des données",
+        "body": "Supprime toutes les données locales via Android → Applications → Switch Rush → Effacer le stockage, ou en désinstallant l'application. Une sauvegarde Android se supprime dans ton compte Google."
+      },
+      "it": {
+        "heading": "Cancellazione dei dati",
+        "body": "Rimuovi tutti i dati locali tramite Android → App → Switch Rush → Cancella archiviazione oppure disinstallando l'app. Un backup di Android si elimina nel tuo account Google."
+      },
+      "pt": {
+        "heading": "Eliminação de dados",
+        "body": "Remove todos os dados locais em Android → Aplicações → Switch Rush → Limpar armazenamento ou desinstalando a aplicação. Uma cópia de segurança do Android elimina-se na tua conta Google."
+      }
+    },
+    "rights-short",
+    "changes-short"
+  ]
+}

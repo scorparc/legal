@@ -1,0 +1,252 @@
+{
+  "name": "BonSafe",
+  "kind": "app",
+  "documents": {
+    "de": {
+      "version": "2026-12-08.1",
+      "title": "Datenschutzerklärung",
+      "stand": "8. Dezember 2026"
+    },
+    "en": {
+      "version": "2026-12-08.1",
+      "title": "Privacy Policy",
+      "stand": "8 December 2026"
+    },
+    "es": {
+      "version": "2026-12-08.1",
+      "title": "Política de privacidad",
+      "stand": "8 de diciembre de 2026"
+    },
+    "fr": {
+      "version": "2026-12-08.1",
+      "title": "Politique de confidentialité",
+      "stand": "8 décembre 2026"
+    },
+    "it": {
+      "version": "2026-12-08.1",
+      "title": "Informativa sulla privacy",
+      "stand": "8 dicembre 2026"
+    },
+    "pt": {
+      "version": "2026-12-08.1",
+      "title": "Política de privacidade",
+      "stand": "8 de dezembro de 2026"
+    }
+  },
+  "sections": [
+    "controller",
+    {
+      "de": {
+        "heading": "Grundprinzip: Deine Daten bleiben auf deinem Gerät",
+        "body": "BonSafe ist eine Offline-App zur Verwaltung von Kassenbons und Garantien. Händler, Kaufdatum, Betrag, Artikelbezeichnung, Marke, Modell, Serien- und Bestellnummer, Kategorien, Notizen, Garantie- und Rückgabefristen sowie Belegfotos und angehängte PDF-Rechnungen werden auf deinem Gerät gespeichert. Sie verlassen es nur, wenn du selbst eine Sicherung, einen Export oder das Teilen nutzt. Es ist kein Nutzerkonto erforderlich. Wir betreiben keinen eigenen Server und verwenden keine Analyse-, Tracking- oder Werbe-SDKs."
+      },
+      "en": {
+        "heading": "Core principle: your data stays on your device",
+        "body": "BonSafe is an offline app for receipts and warranties. Retailer, purchase date, amount, item name, brand, model, serial and order number, categories, notes, warranty and return deadlines, receipt photos and attached PDF invoices are stored on your device. They leave it only when you use a backup, an export or sharing yourself. No user account is required. We operate no own server and use no analytics, tracking or advertising SDKs."
+      },
+      "es": {
+        "heading": "Principio básico: tus datos permanecen en tu dispositivo",
+        "body": "BonSafe es una aplicación sin conexión para recibos y garantías. El comercio, la fecha de compra, el importe, el artículo, la marca, el modelo, el número de serie y de pedido, las categorías, las notas, los plazos de garantía y devolución, las fotos de los recibos y las facturas PDF adjuntas se guardan en tu dispositivo. Solo salen de él cuando tú utilizas una copia, una exportación o la función de compartir. No se necesita una cuenta. No operamos un servidor propio ni utilizamos SDK de análisis, seguimiento o publicidad."
+      },
+      "fr": {
+        "heading": "Principe de base : tes données restent sur ton appareil",
+        "body": "BonSafe est une application hors ligne pour les tickets et les garanties. Le commerçant, la date d'achat, le montant, l'article, la marque, le modèle, les numéros de série et de commande, les catégories, les notes, les délais de garantie et de retour, les photos des tickets et les factures PDF jointes sont conservés sur ton appareil. Ils ne le quittent que lorsque tu utilises toi-même une sauvegarde, un export ou le partage. Aucun compte n'est nécessaire. Nous n'exploitons pas de serveur propre et n'utilisons aucun SDK d'analyse, de suivi ou de publicité."
+      },
+      "it": {
+        "heading": "Principio di base: i tuoi dati restano sul dispositivo",
+        "body": "BonSafe è un'app offline per ricevute e garanzie. Esercente, data di acquisto, importo, articolo, marca, modello, numero di serie e d'ordine, categorie, note, scadenze di garanzia e reso, foto delle ricevute e fatture PDF allegate vengono salvati sul tuo dispositivo. Lo lasciano solo quando usi tu un backup, un'esportazione o la condivisione. Non è necessario alcun account. Non gestiamo un nostro server e non utilizziamo SDK di analisi, tracciamento o pubblicità."
+      },
+      "pt": {
+        "heading": "Princípio fundamental: os teus dados ficam no dispositivo",
+        "body": "BonSafe é uma aplicação offline para recibos e garantias. O comerciante, a data de compra, o valor, o artigo, a marca, o modelo, o número de série e de encomenda, as categorias, as notas, os prazos de garantia e devolução, as fotografias dos recibos e as faturas PDF anexadas são guardados no teu dispositivo. Só saem dele quando tu usas uma cópia, uma exportação ou a partilha. Não é necessária uma conta. Não operamos um servidor próprio nem utilizamos SDK de análise, rastreio ou publicidade."
+      }
+    },
+    "photos",
+    "notifications",
+    {
+      "de": {
+        "heading": "Optionales Google-Drive-Backup (Pro-Funktion)",
+        "body": "Wenn du die Backup-Funktion aktiv nutzt, werden deine Belege einschließlich Fotos als Sicherungsdatei in den versteckten, app-eigenen Bereich (\"appDataFolder\") deines Google-Drive-Kontos hochgeladen. Die Übertragung erfolgt verschlüsselt (TLS). Wir selbst erhalten keinen Zugriff. Google Ireland Limited verarbeitet Kontodaten als eigenständiger Verantwortlicher gemäß der Google-Datenschutzerklärung. Für die Anmeldung erhält die App deine E-Mail-Adresse zur Anzeige des verbundenen Kontos. Du kannst das Backup beenden, dich abmelden und die Sicherung löschen. Ist die Sicherung eingerichtet, aktualisiert die App sie beim Start automatisch, sobald die letzte Sicherung mehr als sieben Tage zurückliegt. Dabei wird stets dieselbe Datei überschrieben; ältere Stände werden nicht aufbewahrt."
+      },
+      "en": {
+        "heading": "Optional Google Drive backup (Pro feature)",
+        "body": "If you actively use the backup feature, receipts including photos are uploaded as a backup file to the hidden app-specific appDataFolder of your Google Drive account. The transfer is encrypted (TLS). We have no access to the backup. Google Ireland Limited processes account data as an independent controller under Google's privacy policy. The app receives your email address to display the connected account. You can stop the backup, sign out and delete the backup. Once set up, the app refreshes the backup automatically on launch as soon as the last one is more than seven days old. It always overwrites the same file; older versions are not kept."
+      },
+      "es": {
+        "heading": "Copia opcional en Google Drive (función Pro)",
+        "body": "Si utilizas activamente la función de copia, los recibos, incluidas las fotos, se cargan como archivo de copia en el área oculta appDataFolder de tu cuenta de Google Drive. La transferencia está cifrada (TLS). No tenemos acceso a la copia. Google Ireland Limited trata los datos de la cuenta como responsable independiente según su política de privacidad. La aplicación recibe tu correo electrónico para mostrar la cuenta conectada. Puedes detener la copia, cerrar sesión y eliminarla. Una vez configurada, la aplicación actualiza la copia automáticamente al iniciarse cuando la última tiene más de siete días. Siempre se sobrescribe el mismo archivo; no se conservan versiones anteriores."
+      },
+      "fr": {
+        "heading": "Sauvegarde Google Drive facultative (fonction Pro)",
+        "body": "Si tu utilises activement la sauvegarde, les tickets, photos comprises, sont téléversés sous forme de fichier dans la zone masquée appDataFolder de ton compte Google Drive. Le transfert est chiffré (TLS). Nous n'avons pas accès à la sauvegarde. Google Ireland Limited traite les données du compte en tant que responsable indépendant selon sa politique de confidentialité. L'application reçoit ton adresse e-mail pour afficher le compte connecté. Tu peux arrêter la sauvegarde, te déconnecter et la supprimer. Une fois configurée, l'application met à jour la sauvegarde automatiquement au démarrage dès que la dernière date de plus de sept jours. Le même fichier est toujours écrasé ; les versions antérieures ne sont pas conservées."
+      },
+      "it": {
+        "heading": "Backup Google Drive facoltativo (funzione Pro)",
+        "body": "Se utilizzi attivamente il backup, le ricevute, comprese le foto, vengono caricate come file nell'area nascosta appDataFolder del tuo account Google Drive. Il trasferimento è crittografato (TLS). Non abbiamo accesso al backup. Google Ireland Limited tratta i dati dell'account come titolare autonomo secondo la propria informativa. L'app riceve il tuo indirizzo e-mail per mostrare l'account collegato. Puoi interrompere il backup, disconnetterti ed eliminarlo. Una volta configurato, l'app aggiorna il backup automaticamente all'avvio quando l'ultimo risale a più di sette giorni fa. Viene sempre sovrascritto lo stesso file; le versioni precedenti non vengono conservate."
+      },
+      "pt": {
+        "heading": "Cópia opcional no Google Drive (função Pro)",
+        "body": "Se utilizares ativamente a função de cópia, os recibos, incluindo fotografias, são carregados como ficheiro para a área oculta appDataFolder da tua conta Google Drive. A transferência é cifrada (TLS). Não temos acesso à cópia. A Google Ireland Limited trata os dados da conta como responsável independente segundo a política de privacidade da Google. A aplicação recebe o teu e-mail para apresentar a conta ligada. Podes parar a cópia, terminar sessão e eliminá-la. Depois de configurada, a aplicação atualiza a cópia automaticamente ao iniciar quando a última tem mais de sete dias. É sempre substituído o mesmo ficheiro; versões anteriores não são guardadas."
+      }
+    },
+    {
+      "de": {
+        "heading": "Käufe über Google Play",
+        "body": "BonSafe Pro ist ein einmaliger In-App-Kauf. Google wickelt Zahlung und Kontodaten als eigenständiger Verantwortlicher ab. Wir erhalten keine Zahlungs- oder Identitätsdaten, sondern nur den Kaufstatus; die Freischaltung wird lokal gespeichert."
+      },
+      "en": {
+        "heading": "Purchases via Google Play",
+        "body": "BonSafe Pro is a one-time in-app purchase. Google handles payment and account data as an independent controller. We receive no payment or identity data, only the purchase status; the unlock is stored locally."
+      },
+      "es": {
+        "heading": "Compras mediante Google Play",
+        "body": "BonSafe Pro es una compra única dentro de la aplicación. Google gestiona los datos de pago y de la cuenta como responsable independiente. Solo recibimos el estado de la compra; la activación se guarda localmente."
+      },
+      "fr": {
+        "heading": "Achats via Google Play",
+        "body": "BonSafe Pro est un achat intégré unique. Google traite les données de paiement et du compte en tant que responsable indépendant. Nous ne recevons que le statut de l'achat ; l'activation est conservée en local."
+      },
+      "it": {
+        "heading": "Acquisti tramite Google Play",
+        "body": "BonSafe Pro è un acquisto in-app una tantum. Google gestisce i dati di pagamento e dell'account come titolare autonomo. Riceviamo solo lo stato dell'acquisto; lo sblocco viene salvato localmente."
+      },
+      "pt": {
+        "heading": "Compras através do Google Play",
+        "body": "BonSafe Pro é uma compra única na aplicação. A Google trata os dados de pagamento e da conta como responsável independente. Recebemos apenas o estado da compra; a ativação é guardada localmente."
+      }
+    },
+    {
+      "de": {
+        "heading": "Lokale Sicherung, Export und Teilen",
+        "body": "Sicherungsdateien und PDF-Exporte werden lokal erzeugt. Eine Weitergabe erfolgt nur, wenn du den System-Teilen-Dialog aktiv öffnest; du bestimmst den Empfänger. Der Kalender-Export erzeugt eine Datei mit Fristen, Händler und Artikelbezeichnung, die du selbst an eine Kalender-App weitergibst. Über „Feedback“ öffnet sich dein E-Mail-Programm; vorausgefüllt sind nur App-Version und Sprache. Wir erhalten, was du absendest, samt deiner E-Mail-Adresse, und nutzen es nur zur Bearbeitung deines Anliegens (Art. 6 Abs. 1 lit. f DSGVO)."
+      },
+      "en": {
+        "heading": "Local backup, export and sharing",
+        "body": "Backup files and PDF exports are created locally. They are shared only when you actively open the system share dialog; you choose the recipient. The calendar export creates a file with deadlines, retailer and item name, which you hand to a calendar app yourself. \"Feedback\" opens your email app; only the app version and language are filled in. We receive what you send, including your email address, and use it only to handle your request (Art. 6(1)(f) GDPR)."
+      },
+      "es": {
+        "heading": "Copia local, exportación y uso compartido",
+        "body": "Los archivos de copia y los PDF se crean localmente. Solo se comparten cuando abres activamente el diálogo del sistema; tú eliges el destinatario. La exportación al calendario crea un archivo con los plazos, el comercio y el artículo, que tú entregas a una aplicación de calendario. «Comentarios» abre tu aplicación de correo; solo se rellenan la versión de la aplicación y el idioma. Recibimos lo que envías, incluida tu dirección de correo, y lo usamos solo para atender tu consulta (art. 6.1.f RGPD)."
+      },
+      "fr": {
+        "heading": "Sauvegarde locale, export et partage",
+        "body": "Les fichiers de sauvegarde et les PDF sont créés en local. Ils ne sont partagés que lorsque tu ouvres activement la boîte de dialogue système ; tu choisis le destinataire. L'export vers le calendrier crée un fichier avec les délais, le commerçant et l'article, que tu transmets toi-même à une application de calendrier. « Commentaires » ouvre ton application e-mail ; seules la version de l'application et la langue sont préremplies. Nous recevons ce que tu envoies, y compris ton adresse e-mail, et l'utilisons uniquement pour traiter ta demande (art. 6, par. 1, point f, RGPD)."
+      },
+      "it": {
+        "heading": "Backup locale, esportazione e condivisione",
+        "body": "I file di backup e i PDF vengono creati localmente. Vengono condivisi solo quando apri attivamente il dialogo di condivisione del sistema; scegli tu il destinatario. L'esportazione nel calendario crea un file con scadenze, esercente e articolo, che consegni tu a un'app di calendario. \"Feedback\" apre la tua app di posta; sono precompilate solo la versione dell'app e la lingua. Riceviamo ciò che invii, compreso il tuo indirizzo e-mail, e lo usiamo solo per gestire la tua richiesta (art. 6, par. 1, lett. f GDPR)."
+      },
+      "pt": {
+        "heading": "Cópia local, exportação e partilha",
+        "body": "Os ficheiros de cópia e os PDF são criados localmente. Só são partilhados quando abres ativamente o diálogo de partilha do sistema; escolhes o destinatário. A exportação para o calendário cria um ficheiro com os prazos, o comerciante e o artigo, que tu entregas a uma aplicação de calendário. \"Feedback\" abre a tua aplicação de e-mail; só são preenchidos a versão da aplicação e o idioma. Recebemos o que enviares, incluindo o teu endereço de e-mail, e usamo-lo apenas para tratar o teu pedido (art. 6.º, n.º 1, al. f) do RGPD)."
+      }
+    },
+    {
+      "de": {
+        "heading": "App-Sperre",
+        "body": "Die freiwillige App-Sperre nutzt die Displaysperre beziehungsweise Biometrie deines Geräts. Die Prüfung übernimmt Android; die App erfährt nur, ob sie erfolgreich war, und erhält keine biometrischen Daten."
+      },
+      "en": {
+        "heading": "App lock",
+        "body": "The optional app lock uses your device's screen lock or biometrics. Android performs the check; the app only learns whether it succeeded and receives no biometric data."
+      },
+      "es": {
+        "heading": "Bloqueo de la aplicación",
+        "body": "El bloqueo opcional utiliza el bloqueo de pantalla o la biometría de tu dispositivo. Android realiza la comprobación; la aplicación solo sabe si ha tenido éxito y no recibe datos biométricos."
+      },
+      "fr": {
+        "heading": "Verrouillage de l'application",
+        "body": "Le verrouillage facultatif utilise le verrouillage d'écran ou la biométrie de ton appareil. Android effectue la vérification ; l'application sait seulement si elle a réussi et ne reçoit aucune donnée biométrique."
+      },
+      "it": {
+        "heading": "Blocco dell'app",
+        "body": "Il blocco facoltativo utilizza il blocco schermo o la biometria del tuo dispositivo. La verifica è svolta da Android; l'app sa solo se è riuscita e non riceve dati biometrici."
+      },
+      "pt": {
+        "heading": "Bloqueio da aplicação",
+        "body": "O bloqueio opcional usa o bloqueio de ecrã ou a biometria do teu dispositivo. A verificação é feita pelo Android; a aplicação só fica a saber se teve êxito e não recebe dados biométricos."
+      }
+    },
+    {
+      "de": {
+        "heading": "Bewertungsanfrage",
+        "body": "Gelegentlich bittet die App über die Bewertungsfunktion von Google Play (In-App Review) um eine Bewertung. Anzeige und Verarbeitung übernimmt Google als eigenständiger Verantwortlicher; die App erfährt nicht, ob oder wie du bewertet hast."
+      },
+      "en": {
+        "heading": "Review request",
+        "body": "From time to time the app asks for a rating through Google Play's In-App Review. Google displays and processes it as an independent controller; the app does not learn whether or how you rated."
+      },
+      "es": {
+        "heading": "Solicitud de valoración",
+        "body": "De vez en cuando la aplicación pide una valoración mediante la función In-App Review de Google Play. Google la muestra y la trata como responsable independiente; la aplicación no sabe si has valorado ni cómo."
+      },
+      "fr": {
+        "heading": "Demande d'avis",
+        "body": "De temps en temps, l'application demande un avis via la fonction In-App Review de Google Play. Google l'affiche et le traite en tant que responsable indépendant ; l'application ne sait pas si ni comment tu as noté."
+      },
+      "it": {
+        "heading": "Richiesta di recensione",
+        "body": "Di tanto in tanto l'app chiede una valutazione tramite la funzione In-App Review di Google Play. Google la mostra e la tratta come titolare autonomo; l'app non sa se né come hai valutato."
+      },
+      "pt": {
+        "heading": "Pedido de avaliação",
+        "body": "De vez em quando, a aplicação pede uma avaliação através da função In-App Review do Google Play. A Google apresenta-a e trata-a como responsável independente; a aplicação não fica a saber se nem como avaliaste."
+      }
+    },
+    {
+      "de": {
+        "heading": "Datenlöschung",
+        "body": "Einzelne Belege löschst du in der App. Alle lokalen Daten entfernst du durch Deinstallation oder über \"Speicher löschen\" in Android. Ein Drive-Backup löschst du in der App oder in deinem Google-Konto unter Google Drive → Einstellungen → Apps verwalten → BonSafe. Gelöschte Belege wandern zunächst in den Papierkorb und bleiben dort 30 Tage lang wiederherstellbar; danach werden sie samt ihren Fotos endgültig vom Gerät entfernt. Im Papierkorb kannst du sie auch sofort endgültig löschen."
+      },
+      "en": {
+        "heading": "Deleting data",
+        "body": "Delete individual receipts in the app. Remove all local data by uninstalling or using Android's Clear storage option. Delete a Drive backup in the app or in your Google account under Google Drive → Settings → Manage apps → BonSafe. Deleted receipts first move to the trash and stay restorable there for 30 days; after that they are permanently removed from the device together with their photos. You can also delete them permanently right away from the trash."
+      },
+      "es": {
+        "heading": "Eliminación de datos",
+        "body": "Puedes eliminar recibos individuales en la aplicación. Elimina todos los datos locales desinstalando la aplicación o usando la opción de borrar almacenamiento de Android. Elimina la copia de Drive en la aplicación o en tu cuenta de Google, en Google Drive → Ajustes → Gestionar aplicaciones → BonSafe. Los recibos eliminados van primero a la papelera y se pueden restaurar durante 30 días; después se borran definitivamente del dispositivo junto con sus fotos. También puedes eliminarlos de forma definitiva desde la papelera."
+      },
+      "fr": {
+        "heading": "Suppression des données",
+        "body": "Supprime les tickets individuels dans l'application. Supprime toutes les données locales en désinstallant l'application ou via l'option d'effacement du stockage Android. Supprime une sauvegarde Drive dans l'application ou dans ton compte Google, sous Google Drive → Paramètres → Gérer les applications → BonSafe. Les tickets supprimés vont d'abord à la corbeille et y restent restaurables pendant 30 jours ; ils sont ensuite définitivement effacés de l'appareil avec leurs photos. Tu peux aussi les supprimer immédiatement depuis la corbeille."
+      },
+      "it": {
+        "heading": "Cancellazione dei dati",
+        "body": "Elimina le ricevute singole nell'app. Rimuovi tutti i dati locali disinstallando l'app o usando l'opzione per cancellare lo spazio di archiviazione di Android. Elimina un backup Drive nell'app o nel tuo account Google, in Google Drive → Impostazioni → Gestisci app → BonSafe. Gli scontrini eliminati finiscono prima nel cestino e restano ripristinabili per 30 giorni; poi vengono rimossi definitivamente dal dispositivo insieme alle foto. Dal cestino puoi anche eliminarli subito in modo definitivo."
+      },
+      "pt": {
+        "heading": "Eliminação de dados",
+        "body": "Elimina recibos individuais na aplicação. Remove todos os dados locais desinstalando a aplicação ou usando a opção de limpar o armazenamento do Android. Elimina uma cópia do Drive na aplicação ou na tua conta Google, em Google Drive → Definições → Gerir aplicações → BonSafe. Os recibos eliminados vão primeiro para a reciclagem e podem ser repostos durante 30 dias; depois são removidos definitivamente do dispositivo juntamente com as fotografias. Na reciclagem também os podes eliminar de imediato."
+      }
+    },
+    {
+      "de": {
+        "heading": "Hinweise auf weitere Apps",
+        "body": "In den Einstellungen kann ein Bereich \"Weitere Apps\" erscheinen. Die dafür verwendete Liste wird zusammen mit den Rechtstexten aus demselben öffentlichen Repository geladen, höchstens einmal alle 24 Stunden; es gilt derselbe Hinweis zur IP-Adresse wie beim Abruf der Rechtstexte. Es werden keine Angaben über dich oder deine Belege übertragen, und die Liste wird nicht personalisiert. Öffnest du einen Eintrag, wird der Google-Play-Store aufgerufen; dafür ist Google eigenständig verantwortlich. Rechtsgrundlage ist unser berechtigtes Interesse an der Information über eigene Apps (Art. 6 Abs. 1 lit. f DSGVO)."
+      },
+      "en": {
+        "heading": "References to other apps",
+        "body": "Settings may show a \"More apps\" area. The list used for it is fetched together with the legal texts from the same public repository, at most once every 24 hours; the same note about your IP address applies as for fetching the legal texts. No information about you or your receipts is transmitted, and the list is not personalised. Opening an entry launches the Google Play Store, for which Google is independently responsible. The legal basis is our legitimate interest in informing you about our own apps (Art. 6(1)(f) GDPR)."
+      },
+      "es": {
+        "heading": "Referencias a otras aplicaciones",
+        "body": "En los ajustes puede aparecer una sección \"Más aplicaciones\". La lista utilizada se descarga junto con los textos legales desde el mismo repositorio público, como máximo una vez cada 24 horas; se aplica la misma indicación sobre tu dirección IP que en la descarga de los textos legales. No se transmite ningún dato sobre ti ni sobre tus recibos, y la lista no está personalizada. Si abres una entrada, se inicia Google Play Store, del que Google es responsable de forma independiente. La base jurídica es nuestro interés legítimo en informar sobre nuestras propias aplicaciones (art. 6(1)(f) RGPD)."
+      },
+      "fr": {
+        "heading": "Références à d'autres applications",
+        "body": "Les paramètres peuvent afficher une rubrique \"Autres applications\". La liste utilisée est téléchargée avec les textes juridiques depuis le même dépôt public, au maximum une fois toutes les 24 heures ; la même remarque concernant ton adresse IP s'applique que pour le téléchargement des textes juridiques. Aucune information te concernant ou concernant tes tickets n'est transmise, et la liste n'est pas personnalisée. L'ouverture d'une entrée lance le Google Play Store, dont Google est responsable de manière indépendante. La base légale est notre intérêt légitime à informer sur nos propres applications (art. 6, § 1, point f, RGPD)."
+      },
+      "it": {
+        "heading": "Riferimenti ad altre app",
+        "body": "Nelle impostazioni può comparire una sezione \"Altre app\". L'elenco utilizzato viene scaricato insieme ai testi legali dallo stesso repository pubblico, al massimo una volta ogni 24 ore; vale la stessa indicazione sull'indirizzo IP prevista per il recupero dei testi legali. Non vengono trasmessi dati su di te o sulle tue ricevute e l'elenco non è personalizzato. Aprendo una voce si avvia il Google Play Store, di cui Google è titolare autonomo. La base giuridica è il nostro legittimo interesse a informare sulle nostre app (art. 6, par. 1, lett. f, GDPR)."
+      },
+      "pt": {
+        "heading": "Referências a outras aplicações",
+        "body": "Nas definições pode surgir uma secção \"Mais aplicações\". A lista utilizada é transferida juntamente com os textos legais a partir do mesmo repositório público, no máximo uma vez a cada 24 horas; aplica-se a mesma indicação sobre o teu endereço IP que na transferência dos textos legais. Não são transmitidos dados sobre ti nem sobre os teus recibos e a lista não é personalizada. Ao abrires uma entrada, é iniciada a Google Play Store, pela qual a Google é responsável de forma independente. A base jurídica é o nosso interesse legítimo em informar sobre as nossas aplicações (art. 6.º, n.º 1, al. f), RGPD)."
+      }
+    },
+    "legal-sync",
+    "rights",
+    "changes"
+  ]
+}

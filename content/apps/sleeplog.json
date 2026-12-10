@@ -1,0 +1,195 @@
+{
+  "name": "SleepLog",
+  "kind": "app",
+  "documents": {
+    "de": {
+      "version": "2026-10-08.1",
+      "title": "Datenschutzerklärung",
+      "stand": "8. Oktober 2026"
+    },
+    "en": {
+      "version": "2026-10-08.1",
+      "title": "Privacy Policy",
+      "stand": "8 October 2026"
+    },
+    "es": {
+      "version": "2026-10-08.1",
+      "title": "Política de privacidad",
+      "stand": "8 de octubre de 2026"
+    },
+    "fr": {
+      "version": "2026-10-08.1",
+      "title": "Politique de confidentialité",
+      "stand": "8 octobre 2026"
+    },
+    "it": {
+      "version": "2026-10-08.1",
+      "title": "Informativa sulla privacy",
+      "stand": "8 ottobre 2026"
+    },
+    "pt": {
+      "version": "2026-10-08.1",
+      "title": "Política de privacidade",
+      "stand": "8 de outubro de 2026"
+    }
+  },
+  "sections": [
+    "controller",
+    {
+      "de": {
+        "heading": "Lokale Kinder- und Protokolldaten",
+        "body": "SleepLog speichert die von dir eingegebenen Kinderprofile (Name und Geburtsdatum), Schlaf-, Wach-, Fütterungs-, Weinen- und sonstigen Protokollereignisse mit Zeitangaben, optionale Schnellkommentare und Freitextnotizen sowie Tagesmarkierungen zu Krankheit, Zahnen oder Infektion in einer lokalen Datenbank auf dem Gerät. App-Einstellungen und der lokale Freischaltstatus von SleepLog Pro werden ebenfalls auf dem Gerät gespeichert. Diese Angaben betreffen Kinder und können gesundheitsbezogene Informationen enthalten. Sie werden ausschließlich lokal für Ansichten, Auswertungen und PDF-Protokolle verarbeitet; die App übermittelt sie nicht an uns. Es gibt kein Nutzerkonto und keinen eigenen App-Server."
+      },
+      "en": {
+        "heading": "Local child and log data",
+        "body": "SleepLog stores the child profiles you enter (name and date of birth), sleep, wake, feeding, crying and other log events with time information, optional quick comments and free-text notes, and daily markers for illness, teething or infection in a local database on the device. App settings and the local unlock state of SleepLog Pro are also stored on the device. This information concerns children and may contain health-related information. It is processed only locally for views, evaluations and PDF logs; the app does not transmit it to us. There is no user account and no app server of our own."
+      },
+      "es": {
+        "heading": "Datos locales de menores y del registro",
+        "body": "SleepLog guarda en una base de datos local del dispositivo los perfiles infantiles introducidos (nombre y fecha de nacimiento), eventos de sueño, vigilia, alimentación, llanto y otros eventos del registro con información horaria, comentarios rápidos opcionales y notas de texto libre, así como marcadores diarios de enfermedad, dentición o infección. Los ajustes de la aplicación y el estado local de desbloqueo de SleepLog Pro también se guardan en el dispositivo. Esta información se refiere a menores y puede contener información relacionada con la salud. Se trata solo localmente para vistas, evaluaciones y registros PDF; la aplicación no nos la transmite. No hay cuenta de usuario ni servidor propio."
+      },
+      "fr": {
+        "heading": "Données locales concernant les enfants et le journal",
+        "body": "SleepLog enregistre dans une base de données locale les profils d'enfants saisis (nom et date de naissance), les événements de sommeil, d'éveil, d'alimentation, de pleurs et autres événements avec horaires, les commentaires rapides facultatifs et notes libres, ainsi que les marqueurs de maladie, dentition ou infection. Les réglages et l'état local de déverrouillage de SleepLog Pro sont aussi enregistrés sur l'appareil. Ces données concernent des enfants et peuvent être relatives à la santé. Elles ne sont traitées que localement pour les vues, évaluations et journaux PDF ; l'application ne nous les transmet pas. Il n'existe ni compte utilisateur ni serveur propre."
+      },
+      "it": {
+        "heading": "Dati locali di bambini e registro",
+        "body": "SleepLog memorizza in un database locale sul dispositivo i profili dei bambini inseriti (nome e data di nascita), eventi di sonno, veglia, alimentazione, pianto e altri eventi con orari, commenti rapidi facoltativi e note libere, nonché indicatori di malattia, dentizione o infezione. Anche impostazioni e stato locale di sblocco di SleepLog Pro sono memorizzati sul dispositivo. Questi dati riguardano minori e possono essere relativi alla salute. Sono trattati solo localmente per viste, valutazioni e registri PDF; l'app non ce li trasmette. Non esistono account utente né server propri."
+      },
+      "pt": {
+        "heading": "Dados locais de crianças e de registo",
+        "body": "O SleepLog guarda numa base de dados local do dispositivo os perfis das crianças introduzidos (nome e data de nascimento), eventos de sono, vigília, alimentação, choro e outros eventos com horários, comentários rápidos opcionais e notas livres, bem como marcadores de doença, dentição ou infeção. As definições e o estado local de desbloqueio do SleepLog Pro também são guardados no dispositivo. Estes dados dizem respeito a crianças e podem ser relacionados com a saúde. São tratados apenas localmente para vistas, avaliações e registos PDF; a aplicação não nos transmite esses dados. Não existem conta de utilizador nem servidor próprio."
+      }
+    },
+    {
+      "de": {
+        "heading": "Benachrichtigungen, Zeitzone und Dateien",
+        "body": "Wenn du Erinnerungen aktivierst, plant die App eine tägliche lokale Benachrichtigung und fragt unter Android die Benachrichtigungsberechtigung ab. Für die Planung liest sie die Zeitzonenkennung, keine geografischen Standortdaten. SleepLog exportiert JSON-Sicherungen und CSV-Dateien, importiert JSON-Sicherungen und erzeugt PDFs zum Drucken oder Teilen. Beim Speichern wählst du den Zielort im Android-Dateidialog; dort kann auch Google Drive oder ein anderer eingerichteter Dokumentanbieter verfügbar sein. Die App enthält keine Google-Anmeldung, Drive-API oder automatische Cloud-Synchronisierung. Erst deine Auswahl übergibt die Datei an den Anbieter oder Empfänger; für dessen Verarbeitung gelten dessen Datenschutzbestimmungen. JSON-, CSV- und PDF-Dateien können Kinder- und Gesundheitsdaten im Klartext enthalten. Schütze exportierte Dateien selbst und lösche Kopien separat; das Löschen in SleepLog entfernt sie nicht. Temporäre Exportdateien liegen im App-Cache, bis sie durch die App, Android oder das Löschen des App-Speichers entfernt werden. Die App verwendet keine Kamera- oder Foto-Funktion."
+      },
+      "en": {
+        "heading": "Notifications, time zone and files",
+        "body": "If you enable reminders, the app schedules a daily local notification and requests Android notification permission. Scheduling uses the device time-zone identifier, not geographic location. SleepLog exports JSON backups and CSV files, imports JSON backups, and generates PDFs for printing or sharing. When saving, you choose a destination in the Android file picker; Google Drive or another configured document provider may also be available there. The app has no Google sign-in, Drive API or automatic cloud synchronization. Only your selection passes the file to the provider or recipient; their privacy terms apply to their processing. JSON, CSV and PDF files may contain child and health data in plain text. Protect exported files yourself and delete copies separately; deleting data in SleepLog does not delete those copies. Temporary exports remain in the app cache until removed by the app, Android or clearing app storage. The app uses no camera or photo feature."
+      },
+      "es": {
+        "heading": "Notificaciones, zona horaria y archivos",
+        "body": "Si activas los recordatorios, la aplicación programa una notificación local diaria y solicita el permiso de notificaciones de Android. Para ello utiliza el identificador de zona horaria del dispositivo, no la ubicación geográfica. SleepLog exporta copias JSON y archivos CSV, importa copias JSON y genera PDF para imprimir o compartir. Al guardar, eliges un destino en el selector de archivos de Android; Google Drive u otro proveedor de documentos configurado también puede estar disponible. La aplicación no incluye inicio de sesión de Google, API de Drive ni sincronización automática en la nube. Solo tu selección entrega el archivo al proveedor o destinatario; su tratamiento se rige por sus propias condiciones de privacidad. Los archivos JSON, CSV y PDF pueden contener datos de menores y salud en texto sin cifrar. Protege los archivos exportados y elimina las copias por separado; borrar datos en SleepLog no elimina esas copias. Las exportaciones temporales permanecen en la caché hasta que las elimine la aplicación, Android o el borrado del almacenamiento de la aplicación. No hay función de cámara ni fotos."
+      },
+      "fr": {
+        "heading": "Notifications, fuseau horaire et fichiers",
+        "body": "Si vous activez les rappels, l'application programme une notification locale quotidienne et demande l'autorisation de notification Android. Elle utilise l'identifiant du fuseau horaire, pas la position géographique. SleepLog exporte des sauvegardes JSON et des fichiers CSV, importe des sauvegardes JSON et génère des PDF à imprimer ou partager. Lors de l'enregistrement, vous choisissez une destination dans le sélecteur de fichiers Android ; Google Drive ou un autre fournisseur de documents configuré peut y être disponible. L'application n'intègre ni connexion Google, ni API Drive, ni synchronisation automatique dans le cloud. Seul votre choix transmet le fichier au fournisseur ou destinataire ; son traitement relève de ses propres règles de confidentialité. Les fichiers JSON, CSV et PDF peuvent contenir des données d'enfants et de santé en clair. Protégez les fichiers exportés et supprimez les copies séparément ; leur suppression dans SleepLog ne supprime pas ces copies. Les exports temporaires restent dans le cache jusqu'à leur suppression par l'application, Android ou l'effacement du stockage de l'application. Aucune fonction appareil photo ou photos n'est utilisée."
+      },
+      "it": {
+        "heading": "Notifiche, fuso orario e file",
+        "body": "Se attivi i promemoria, l'app programma una notifica locale giornaliera e richiede il permesso di notifica Android. Usa l'identificatore del fuso orario, non la posizione geografica. SleepLog esporta backup JSON e file CSV, importa backup JSON e genera PDF da stampare o condividere. Quando salvi, scegli una destinazione nel selettore di file Android; può essere disponibile anche Google Drive o un altro fornitore di documenti configurato. L'app non contiene accesso Google, API Drive o sincronizzazione cloud automatica. Solo la tua scelta trasmette il file al fornitore o destinatario; il trattamento è soggetto alle sue condizioni di privacy. I file JSON, CSV e PDF possono contenere dati di minori e salute in chiaro. Proteggi i file esportati ed elimina separatamente le copie; la cancellazione in SleepLog non le elimina. Le esportazioni temporanee restano nella cache finché non vengono eliminate dall'app, da Android o cancellando l'archivio dell'app. Non è utilizzata alcuna funzione fotocamera o foto."
+      },
+      "pt": {
+        "heading": "Notificações, fuso horário e ficheiros",
+        "body": "Se ativares os lembretes, a aplicação agenda uma notificação local diária e pede a permissão de notificações do Android. Utiliza o identificador do fuso horário, não a localização geográfica. SleepLog exporta cópias JSON e ficheiros CSV, importa cópias JSON e gera PDF para imprimir ou partilhar. Ao guardar, escolhes um destino no seletor de ficheiros do Android; o Google Drive ou outro fornecedor de documentos configurado também pode estar disponível. A aplicação não inclui início de sessão Google, API Drive ou sincronização automática na nuvem. Só a tua escolha entrega o ficheiro ao fornecedor ou destinatário; aplicam-se as condições de privacidade desse serviço. Ficheiros JSON, CSV e PDF podem conter dados de crianças e de saúde em texto simples. Protege os ficheiros exportados e elimina as cópias separadamente; apagar dados no SleepLog não apaga essas cópias. As exportações temporárias ficam na cache até serem eliminadas pela aplicação, pelo Android ou pela limpeza do armazenamento da aplicação. Não utiliza funções de câmara ou fotografias."
+      }
+    },
+    {
+      "de": {
+        "heading": "SleepLog Pro und Google Play Billing",
+        "body": "SleepLog Pro ist ein einmaliger In-App-Kauf. Die App fragt bei Google Play die Produktverfügbarkeit ab und kann Kauf- oder Wiederherstellungsvorgänge über Google Play Billing starten. Google verarbeitet die für den Kauf erforderlichen Zahlungs- und Kontodaten nach seinen eigenen Datenschutzbestimmungen. Die App speichert den Freischaltstatus lokal; ein eigener Server verarbeitet keine Zahlungsdaten."
+      },
+      "en": {
+        "heading": "SleepLog Pro and Google Play Billing",
+        "body": "SleepLog Pro is a one-time in-app purchase. The app queries Google Play for product availability and can start purchase or restore processes through Google Play Billing. Google processes the payment and account data required for the purchase under its own privacy terms. The app stores the unlock state locally; no server of our own processes payment data."
+      },
+      "es": {
+        "heading": "SleepLog Pro y Google Play Billing",
+        "body": "SleepLog Pro es una compra única dentro de la aplicación. La aplicación consulta a Google Play la disponibilidad del producto y puede iniciar compras o restauraciones mediante Google Play Billing. Google trata los datos de pago y cuenta requeridos según sus propias condiciones de privacidad. La aplicación guarda el estado de desbloqueo localmente; ningún servidor propio trata datos de pago."
+      },
+      "fr": {
+        "heading": "SleepLog Pro et Google Play Billing",
+        "body": "SleepLog Pro est un achat unique intégré à l'application. L'application interroge Google Play sur la disponibilité du produit et peut lancer des achats ou restaurations par Google Play Billing. Google traite les données de paiement et de compte nécessaires selon ses propres règles de confidentialité. L'application enregistre l'état de déverrouillage localement ; aucun serveur propre ne traite de données de paiement."
+      },
+      "it": {
+        "heading": "SleepLog Pro e Google Play Billing",
+        "body": "SleepLog Pro è un acquisto una tantum in-app. L'app interroga Google Play sulla disponibilità del prodotto e può avviare acquisti o ripristini tramite Google Play Billing. Google tratta i dati di pagamento e account necessari secondo le proprie regole sulla privacy. L'app memorizza localmente lo stato di sblocco; nessun server proprio tratta dati di pagamento."
+      },
+      "pt": {
+        "heading": "SleepLog Pro e Google Play Billing",
+        "body": "O SleepLog Pro é uma compra única na aplicação. A aplicação consulta o Google Play sobre a disponibilidade do produto e pode iniciar compras ou restauros através do Google Play Billing. A Google trata os dados de pagamento e conta necessários segundo as suas próprias regras de privacidade. A aplicação guarda localmente o estado de desbloqueio; nenhum servidor próprio trata dados de pagamento."
+      }
+    },
+    {
+      "de": {
+        "heading": "GitHub-Abrufe, externe Links und keine Analyse",
+        "body": "Die App lädt Rechtstexte zuerst aus einem lokalen Cache und danach aus gebündelten JSON-Dateien. Im Hintergrund versucht sie, Impressum und Datenschutzerklärung für alle unterstützten Sprachen von raw.githubusercontent.com/scorparc/legal zu aktualisieren. Ein Synchronisationsversuch erfolgt höchstens einmal in 24 Stunden, auch nach einem fehlgeschlagenen Versuch; bei Netzwerk-, HTTP- oder JSON-Fehlern bleiben Cache und Fallback gültig und ein späterer Versuch ist möglich. Dabei wird technisch bedingt die IP-Adresse an GitHub übertragen, nicht aber Protokoll-, Kinder- oder Nutzungsdaten. Eine Liste weiterer Apps kann ebenfalls von dort geladen werden. Auf deinen Tap können GitHub Pages, die Methodik-Website des Kinderspitals Zürich oder Store-Seiten geöffnet werden; dafür gelten die Datenschutzbestimmungen der jeweiligen Angebote. Im App-Code sind keine Analyse-, Werbe-, Crash-Reporting- oder Tracking-Dienste konfiguriert. Es gibt keine automatische Cloud-Sicherung; Android-System-Backups und Datenübertragungen sind deaktiviert. Rechtsgrundlage für den GitHub-Abruf ist unser berechtigtes Interesse an aktuellen Pflichtinformationen (Art. 6 Abs. 1 lit. f DSGVO)."
+      },
+      "en": {
+        "heading": "GitHub retrievals, external links and no analytics",
+        "body": "The app loads legal texts first from a local cache and then from bundled JSON files. In the background it attempts to update the legal notice and privacy policy for all supported languages from raw.githubusercontent.com/scorparc/legal. A synchronization attempt occurs at most once every 24 hours, including after a failed attempt; after network, HTTP or JSON errors, the cache and fallback remain valid and a later attempt is possible. This technically transmits the IP address to GitHub, but not log, child or usage data. A list of further apps can also be loaded there. When you tap, GitHub Pages, the methodology website of Kinderspital Zürich or store pages can be opened; the privacy terms of the respective services apply. No analytics, advertising, crash-reporting or tracking services are configured in the app code. There is no automatic cloud backup; Android system backups and data transfers are disabled. The legal basis for the GitHub retrieval is our legitimate interest in up-to-date mandatory information (Art. 6(1)(f) GDPR)."
+      },
+      "es": {
+        "heading": "Consultas a GitHub, enlaces externos y ausencia de análisis",
+        "body": "La aplicación carga los textos legales primero desde una caché local y después desde archivos JSON incluidos. En segundo plano intenta actualizar el aviso legal y la política de privacidad para todos los idiomas admitidos desde raw.githubusercontent.com/scorparc/legal. Se realiza un intento de sincronización como máximo cada 24 horas, incluso después de un intento fallido; tras errores de red, HTTP o JSON, la caché y el respaldo siguen siendo válidos y puede haber otro intento. Esto transmite técnicamente la IP a GitHub, pero no datos de registro, menores ni uso. También se puede cargar allí una lista de otras aplicaciones. Al pulsar, pueden abrirse GitHub Pages, el sitio de metodología del Kinderspital Zürich o páginas de tienda; se aplican las condiciones de cada servicio. No hay configurados en el código servicios de análisis, publicidad, informes de fallos o seguimiento. No hay copias automáticas en la nube; las copias y transferencias del sistema Android están desactivadas. La base jurídica para la consulta a GitHub es nuestro interés legítimo en información obligatoria actualizada (art. 6.1.f RGPD)."
+      },
+      "fr": {
+        "heading": "Récupérations GitHub, liens externes et absence d'analyse",
+        "body": "L'application charge les textes juridiques d'abord depuis un cache local puis depuis les fichiers JSON intégrés. En arrière-plan, elle tente de mettre à jour les mentions légales et la politique de confidentialité pour toutes les langues prises en charge depuis raw.githubusercontent.com/scorparc/legal. Une tentative de synchronisation a lieu au plus toutes les 24 heures, y compris après un échec ; après des erreurs réseau, HTTP ou JSON, le cache et la solution de secours restent valides et une tentative ultérieure est possible. L'adresse IP est techniquement transmise à GitHub, mais pas les données de journal, d'enfants ou d'utilisation. Une liste d'autres applications peut aussi y être chargée. Un tap peut ouvrir GitHub Pages, le site de méthodologie du Kinderspital Zürich ou des pages de boutique ; les règles de chaque service s'appliquent. Aucun service d'analyse, publicité, rapport de panne ou suivi n'est configuré. Il n'y a pas de sauvegarde cloud automatique ; les sauvegardes et transferts Android sont désactivés. La base juridique de la récupération GitHub est notre intérêt légitime à disposer d'informations obligatoires à jour (art. 6, par. 1, f RGPD)."
+      },
+      "it": {
+        "heading": "Recuperi GitHub, link esterni e assenza di analisi",
+        "body": "L'app carica i testi legali prima da una cache locale e poi dai file JSON inclusi. In background tenta di aggiornare note legali e informativa per tutte le lingue supportate da raw.githubusercontent.com/scorparc/legal. Un tentativo di sincronizzazione avviene al massimo ogni 24 ore, anche dopo un tentativo non riuscito; dopo errori di rete, HTTP o JSON, cache e fallback restano validi ed è possibile un tentativo successivo. L'indirizzo IP è trasmesso tecnicamente a GitHub, non i dati di registro, minori o utilizzo. Può esservi caricata anche una lista di altre app. Un tap può aprire GitHub Pages, il sito metodologico del Kinderspital Zürich o pagine dello store; si applicano le regole di ciascun servizio. Non sono configurati servizi di analisi, pubblicità, segnalazione crash o tracciamento. Non esiste un backup cloud automatico; backup e trasferimenti Android sono disabilitati. La base giuridica del recupero GitHub è il nostro legittimo interesse a informazioni obbligatorie aggiornate (art. 6, par. 1, lett. f GDPR)."
+      },
+      "pt": {
+        "heading": "Obtenções GitHub, ligações externas e ausência de análise",
+        "body": "A aplicação carrega os textos legais primeiro de uma cache local e depois dos ficheiros JSON incluídos. Em segundo plano tenta atualizar o aviso legal e a política para todos os idiomas suportados a partir de raw.githubusercontent.com/scorparc/legal. Uma tentativa de sincronização ocorre no máximo a cada 24 horas, incluindo após uma tentativa falhada; após erros de rede, HTTP ou JSON, cache e alternativa mantêm-se válidas e é possível uma nova tentativa. O endereço IP é tecnicamente transmitido à GitHub, não os dados de registo, crianças ou utilização. Também pode ser carregada uma lista de outras aplicações. Um toque pode abrir GitHub Pages, o site metodológico do Kinderspital Zürich ou páginas de loja; aplicam-se as regras de cada serviço. Não estão configurados serviços de análise, publicidade, comunicação de falhas ou rastreamento. Não existe backup automático em nuvem; backups e transferências Android estão desativados. A base jurídica da obtenção GitHub é o nosso interesse legítimo em informações obrigatórias atualizadas (art. 6.º, n.º 1, al. f) do RGPD)."
+      }
+    },
+    {
+      "de": {
+        "heading": "Löschung und deine Rechte",
+        "body": "Du kannst einzelne Einträge oder Kinderprofile in der App löschen und die lokalen App-Daten über die Geräteeinstellungen entfernen. Nach der DSGVO hast du insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde. Soweit Daten ausschließlich auf deinem Gerät liegen, kannst du sie dort selbst einsehen, ändern oder löschen. Für Daten, die Google im Rahmen eines Kaufs verarbeitet, ist Google der zuständige Ansprechpartner. Diese Erklärung wird bei Änderungen von Funktionen, Diensten oder Datenverarbeitungen angepasst; die aktuelle Fassung ist in der App und auf Wunsch im Browser in der gewählten Sprache verfügbar."
+      },
+      "en": {
+        "heading": "Deletion and your rights",
+        "body": "You can delete individual entries or child profiles in the app and remove local app data through device settings. Under the GDPR, you have in particular the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. Where data is stored only on your device, you can inspect, change or delete it there yourself. Google is the relevant contact for data it processes as part of a purchase. This policy is updated when functions, services or data processing change; the current version is available in the app and, if you wish, in the browser in the selected language."
+      },
+      "es": {
+        "heading": "Eliminación y tus derechos",
+        "body": "Puedes eliminar entradas individuales o perfiles infantiles en la aplicación y borrar sus datos locales mediante los ajustes del dispositivo. Conforme al RGPD tienes, en particular, derechos de acceso, rectificación, supresión, limitación, portabilidad y oposición, así como el derecho a reclamar ante una autoridad de control. Si los datos están solo en tu dispositivo, puedes consultarlos, modificarlos o eliminarlos allí. Google es el contacto competente para los datos que trata como parte de una compra. Esta política se actualiza si cambian funciones, servicios o tratamientos; la versión actual está disponible en la aplicación y, si lo deseas, en el navegador en el idioma elegido."
+      },
+      "fr": {
+        "heading": "Suppression et vos droits",
+        "body": "Vous pouvez supprimer des entrées ou profils d'enfants dans l'application et supprimer les données locales dans les réglages de l'appareil. Le RGPD vous confère notamment les droits d'accès, rectification, effacement, limitation, portabilité et opposition, ainsi que le droit de réclamation auprès d'une autorité de contrôle. Si les données sont uniquement sur votre appareil, vous pouvez les consulter, modifier ou supprimer. Google est le contact compétent pour les données traitées dans le cadre d'un achat. Cette politique est mise à jour en cas de changement de fonctions, services ou traitements ; la version actuelle est disponible dans l'application et, si vous le souhaitez, dans le navigateur dans la langue choisie."
+      },
+      "it": {
+        "heading": "Cancellazione e diritti",
+        "body": "Puoi cancellare voci o profili di bambini nell'app e rimuovere i dati locali nelle impostazioni del dispositivo. Il GDPR ti riconosce in particolare i diritti di accesso, rettifica, cancellazione, limitazione, portabilità e opposizione, nonché il diritto di reclamo a un'autorità di controllo. Se i dati sono solo sul dispositivo, puoi consultarli, modificarli o cancellarli. Google è il contatto competente per dati trattati nell'ambito di un acquisto. Questa informativa è aggiornata quando cambiano funzioni, servizi o trattamenti; la versione attuale è disponibile nell'app e, se vuoi, nel browser nella lingua scelta."
+      },
+      "pt": {
+        "heading": "Eliminação e os seus direitos",
+        "body": "Pode eliminar entradas ou perfis de crianças na aplicação e remover dados locais nas definições do dispositivo. O RGPD confere-lhe, em particular, os direitos de acesso, retificação, apagamento, limitação, portabilidade e oposição, bem como o direito de reclamar junto de uma autoridade de controlo. Se os dados estiverem apenas no dispositivo, pode consultá-los, alterá-los ou eliminá-los. A Google é o contacto competente para dados tratados no âmbito de uma compra. Esta política é atualizada quando mudam funções, serviços ou tratamentos; a versão atual está disponível na aplicação e, se desejar, no navegador no idioma escolhido."
+      }
+    },
+    {
+      "de": {
+        "heading": "Optionale App-Sperre",
+        "body": "Die kostenlose App-Sperre verwendet unter Android die eingerichtete Geräte-PIN, das Muster oder Passwort. Android prüft die Eingabe; SleepLog erhält nur das Ergebnis, nicht die Zugangsdaten. Die Einstellung wird lokal gespeichert. Die App sperrt beim Verlassen und beim Neustart. Bei aktivierter Sperre wird der App-Inhalt in Bildschirmaufnahmen und der Übersicht zuletzt verwendeter Apps geschützt. Dies ist eine Zugangssperre, keine zusätzliche Verschlüsselung der Datenbank oder exportierter Dateien. Eine sichere Gerätesperre ist erforderlich."
+      },
+      "en": {
+        "heading": "Optional app lock",
+        "body": "The free Android app lock uses the configured device PIN, pattern or password. Android verifies the credential; SleepLog receives only the result, not the credential. The setting is stored locally. The app locks when you leave it and on restart. When enabled, the app content is protected in screen captures and the recent-apps overview. This is an access lock, not additional encryption of the database or exported files. A secure device screen lock is required."
+      },
+      "es": {
+        "heading": "Bloqueo opcional de la aplicación",
+        "body": "El bloqueo gratuito en Android utiliza el PIN, patrón o contraseña del dispositivo. Android verifica la credencial; SleepLog solo recibe el resultado, no la credencial. La configuración se guarda localmente. La aplicación se bloquea al salir y al reiniciarse. Cuando está activado, el contenido se protege en capturas de pantalla y en la vista de aplicaciones recientes. Es un bloqueo de acceso, no un cifrado adicional de la base de datos ni de los archivos exportados. Se requiere un bloqueo de pantalla seguro."
+      },
+      "fr": {
+        "heading": "Verrouillage facultatif de l'application",
+        "body": "Le verrouillage gratuit sous Android utilise le code PIN, schéma ou mot de passe du téléphone. Android vérifie ces éléments ; SleepLog ne reçoit que le résultat, pas les identifiants. Le réglage est conservé localement. L'application se verrouille lorsqu'on la quitte et au redémarrage. Lorsqu'il est activé, son contenu est protégé dans les captures d'écran et l'aperçu des applications récentes. Il s'agit d'un verrou d'accès, pas d'un chiffrement supplémentaire de la base ou des fichiers exportés. Un verrouillage sécurisé du téléphone est nécessaire."
+      },
+      "it": {
+        "heading": "Blocco facoltativo dell'app",
+        "body": "Il blocco gratuito su Android usa PIN, sequenza o password del dispositivo. Android verifica la credenziale; SleepLog riceve solo il risultato, non la credenziale. L'impostazione è salvata localmente. L'app si blocca quando viene lasciata e al riavvio. Quando attivo, il contenuto è protetto nelle acquisizioni dello schermo e nella panoramica delle app recenti. È un blocco di accesso, non una crittografia aggiuntiva del database o dei file esportati. È necessario un blocco schermo sicuro."
+      },
+      "pt": {
+        "heading": "Bloqueio opcional da aplicação",
+        "body": "O bloqueio gratuito no Android utiliza o PIN, padrão ou palavra-passe do dispositivo. O Android verifica a credencial; SleepLog recebe apenas o resultado, não a credencial. A definição fica guardada localmente. A aplicação bloqueia ao sair e ao reiniciar. Quando ativo, o conteúdo é protegido em capturas de ecrã e na vista de aplicações recentes. É um bloqueio de acesso, não encriptação adicional da base de dados ou dos ficheiros exportados. É necessário um bloqueio de ecrã seguro."
+      }
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "name": "ScootKeeper",
+  "kind": "app",
+  "documents": {
+    "de": {
+      "version": "2026-11-21.1",
+      "title": "Datenschutzerklärung",
+      "stand": "21. November 2026"
+    },
+    "en": {
+      "version": "2026-11-21.1",
+      "title": "Privacy Policy",
+      "stand": "21 November 2026"
+    },
+    "es": {
+      "version": "2026-11-21.1",
+      "title": "Política de privacidad",
+      "stand": "21 de noviembre de 2026"
+    },
+    "fr": {
+      "version": "2026-11-21.1",
+      "title": "Politique de confidentialité",
+      "stand": "21 novembre 2026"
+    },
+    "it": {
+      "version": "2026-11-21.1",
+      "title": "Informativa sulla privacy",
+      "stand": "21 novembre 2026"
+    },
+    "pt": {
+      "version": "2026-11-21.1",
+      "title": "Política de privacidade",
+      "stand": "21 de novembro de 2026"
+    }
+  },
+  "sections": [
+    "controller",
+    {
+      "de": {
+        "heading": "Grundprinzip: Deine Daten bleiben auf deinem Gerät",
+        "body": "ScootKeeper ist eine Offline-App. Fahrzeugprofile, Rahmennummern, Wartungseinträge, Akku- und Kilometerdaten, Reifendruckwerte, Erinnerungen und Fotos werden ausschließlich lokal gespeichert. Wir betreiben keinen eigenen Server und verwenden keine Analyse-, Tracking- oder Werbe-SDKs."
+      },
+      "en": {
+        "heading": "Core principle: your data stays on your device",
+        "body": "ScootKeeper is an offline app. Vehicle profiles, frame numbers, maintenance entries, battery and mileage data, tyre-pressure values, reminders and photos are stored exclusively locally. We operate no own server and use no analytics, tracking or advertising SDKs."
+      },
+      "es": {
+        "heading": "Principio básico: tus datos permanecen en tu dispositivo",
+        "body": "ScootKeeper es una aplicación sin conexión. Los perfiles de vehículos, números de bastidor, mantenimientos, datos de batería y kilometraje, presiones de neumáticos, recordatorios y fotos se guardan únicamente de forma local. No operamos un servidor propio ni utilizamos SDK de análisis, seguimiento o publicidad."
+      },
+      "fr": {
+        "heading": "Principe de base : tes données restent sur ton appareil",
+        "body": "ScootKeeper est une application hors ligne. Les profils de véhicules, numéros de cadre, opérations d'entretien, données de batterie et de kilométrage, pressions des pneus, rappels et photos sont conservés exclusivement en local. Nous n'exploitons pas de serveur propre et n'utilisons aucun SDK d'analyse, de suivi ou de publicité."
+      },
+      "it": {
+        "heading": "Principio di base: i tuoi dati restano sul dispositivo",
+        "body": "ScootKeeper è un'app offline. Profili dei veicoli, numeri di telaio, interventi di manutenzione, dati di batteria e chilometraggio, pressioni degli pneumatici, promemoria e foto vengono salvati esclusivamente in locale. Non gestiamo un nostro server e non utilizziamo SDK di analisi, tracciamento o pubblicità."
+      },
+      "pt": {
+        "heading": "Princípio fundamental: os teus dados ficam no dispositivo",
+        "body": "ScootKeeper é uma aplicação offline. Perfis de veículos, números de quadro, registos de manutenção, dados da bateria e quilometragem, pressão dos pneus, lembretes e fotografias são guardados exclusivamente localmente. Não operamos um servidor próprio nem utilizamos SDK de análise, rastreio ou publicidade."
+      }
+    },
+    "photos",
+    "notifications",
+    {
+      "de": {
+        "heading": "Optionales Google-Drive-Backup (Pro-Funktion)",
+        "body": "Wenn du die Backup-Funktion aktiv nutzt, werden deine App-Daten einschließlich Fotos als Sicherungsdatei in den versteckten, app-eigenen Bereich (\"appDataFolder\") deines Google-Drive-Kontos hochgeladen. Die Übertragung erfolgt verschlüsselt (TLS). Wir erhalten keinen Zugriff auf die Sicherung. Google Ireland Limited verarbeitet Kontodaten als eigenständiger Verantwortlicher. Für die Anmeldung nutzt du Google Sign-In; deine Google-E-Mail-Adresse wird nur zur Anzeige des verbundenen Kontos verwendet. Ist das Backup eingerichtet, aktualisiert die App es beim Start automatisch, sobald das letzte älter als sieben Tage ist. Du kannst das Backup beenden und dich abmelden."
+      },
+      "en": {
+        "heading": "Optional Google Drive backup (Pro feature)",
+        "body": "If you actively use the backup feature, app data including photos is uploaded as a backup file to the hidden app-specific appDataFolder of your Google Drive account. The transfer is encrypted (TLS). We have no access to the backup. Google Ireland Limited processes account data as an independent controller. You sign in with Google Sign-In; your Google email address is used only to display the connected account. Once set up, the app refreshes the backup automatically on launch as soon as the last one is more than seven days old. You can stop the backup and sign out."
+      },
+      "es": {
+        "heading": "Copia opcional en Google Drive (función Pro)",
+        "body": "Si utilizas activamente la copia, los datos de la aplicación, incluidas las fotos, se cargan como archivo en el área oculta appDataFolder de tu cuenta de Google Drive. La transferencia está cifrada (TLS). No tenemos acceso a la copia. Google Ireland Limited trata los datos de la cuenta como responsable independiente. Inicias sesión con Google Sign-In; tu dirección de correo de Google se usa solo para mostrar la cuenta conectada. Una vez configurada, la aplicación actualiza la copia automáticamente al iniciarse cuando la última tiene más de siete días. Puedes detener la copia y cerrar sesión."
+      },
+      "fr": {
+        "heading": "Sauvegarde Google Drive facultative (fonction Pro)",
+        "body": "Si tu utilises activement la sauvegarde, les données de l'application, photos comprises, sont téléversées dans la zone masquée appDataFolder de ton compte Google Drive. Le transfert est chiffré (TLS). Nous n'avons pas accès à la sauvegarde. Google Ireland Limited traite les données du compte en tant que responsable indépendant. Tu te connectes avec Google Sign-In ; ton adresse e-mail Google sert uniquement à afficher le compte connecté. Une fois configurée, l'application met à jour la sauvegarde automatiquement au démarrage dès que la dernière date de plus de sept jours. Tu peux arrêter la sauvegarde et te déconnecter."
+      },
+      "it": {
+        "heading": "Backup Google Drive facoltativo (funzione Pro)",
+        "body": "Se utilizzi attivamente il backup, i dati dell'app, comprese le foto, vengono caricati nell'area nascosta appDataFolder del tuo account Google Drive. Il trasferimento è crittografato (TLS). Non abbiamo accesso al backup. Google Ireland Limited tratta i dati dell'account come titolare autonomo. Accedi con Google Sign-In; il tuo indirizzo email Google viene usato solo per mostrare l'account collegato. Una volta configurato, l'app aggiorna il backup automaticamente all'avvio quando l'ultimo risale a più di sette giorni fa. Puoi interrompere il backup e disconnetterti."
+      },
+      "pt": {
+        "heading": "Cópia opcional no Google Drive (função Pro)",
+        "body": "Se utilizares ativamente a cópia, os dados da aplicação, incluindo fotografias, são carregados para a área oculta appDataFolder da tua conta Google Drive. A transferência é cifrada (TLS). Não temos acesso à cópia. A Google Ireland Limited trata os dados da conta como responsável independente. Inicias sessão com o Google Sign-In; o teu endereço de email Google é usado apenas para mostrar a conta associada. Depois de configurada, a aplicação atualiza a cópia automaticamente ao iniciar, assim que a última tiver mais de sete dias. Podes parar a cópia e terminar sessão."
+      }
+    },
+    {
+      "de": {
+        "heading": "Exporte und Teilen",
+        "body": "PDF-, CSV- und Kalender-Exporte werden lokal erzeugt und nur geteilt, wenn du den System-Teilen-Dialog aktiv öffnest. Du bestimmst den Empfänger."
+      },
+      "en": {
+        "heading": "Exports and sharing",
+        "body": "PDF, CSV and calendar exports are created locally and shared only when you actively open the system share dialog. You choose the recipient."
+      },
+      "es": {
+        "heading": "Exportaciones y uso compartido",
+        "body": "Las exportaciones PDF, CSV y de calendario se crean localmente y solo se comparten cuando abres activamente el diálogo del sistema. Tú eliges el destinatario."
+      },
+      "fr": {
+        "heading": "Exports et partage",
+        "body": "Les exports PDF, CSV et calendrier sont créés en local et partagés uniquement lorsque tu ouvres activement la boîte de dialogue système. Tu choisis le destinataire."
+      },
+      "it": {
+        "heading": "Esportazioni e condivisione",
+        "body": "Le esportazioni PDF, CSV e calendario vengono create localmente e condivise solo quando apri attivamente il dialogo di condivisione del sistema. Scegli tu il destinatario."
+      },
+      "pt": {
+        "heading": "Exportações e partilha",
+        "body": "As exportações PDF, CSV e de calendário são criadas localmente e só são partilhadas quando abres ativamente o diálogo de partilha do sistema. Escolhes o destinatário."
+      }
+    },
+    {
+      "de": {
+        "heading": "Google Play: Kauf und Bewertung",
+        "body": "Pro ist ein einmaliger In-App-Kauf über Google Play Billing. Google verarbeitet Zahlungs- und Kontodaten; wir erhalten nur den Kaufstatus. Nachdem du eine Wartung erfasst oder eine Erinnerung erledigt hast, kann die App direkt danach höchstens alle 120 Tage die von Google Play bereitgestellte Bewertungsfunktion öffnen. Ob der Dialog tatsächlich erscheint, entscheidet Google Play. Lokal gespeichert werden dafür nur ein Zähler und der Zeitpunkt der letzten Anfrage. Tippst du in den Einstellungen auf „App bewerten“, öffnet die App die ScootKeeper-Seite in Google Play; dort gelten die Datenschutzhinweise von Google. Die App übermittelt dabei keine Fahrzeug-, Wartungs- oder Backupdaten."
+      },
+      "en": {
+        "heading": "Google Play: purchase and review",
+        "body": "Pro is a one-time in-app purchase through Google Play Billing. Google processes payment and account data; we receive only the purchase status. After you log a maintenance entry or complete a reminder, the app may open the review feature provided by Google Play right afterwards, at most once every 120 days. Google Play decides whether the dialog actually appears. For this, the app stores locally only a counter and the time of the last request. If you tap “Rate the app” in Settings, the app opens the ScootKeeper page on Google Play, where Google's privacy notices apply. The app does not transmit vehicle, maintenance or backup data through it."
+      },
+      "es": {
+        "heading": "Google Play: compra y valoración",
+        "body": "Pro es una compra única dentro de la aplicación mediante Google Play Billing. Google trata los datos de pago y de la cuenta; solo recibimos el estado de compra. Después de que registres un mantenimiento o completes un recordatorio, la aplicación puede abrir justo después, como máximo una vez cada 120 días, la función de valoración proporcionada por Google Play. Google Play decide si el diálogo aparece realmente. Para ello, la aplicación guarda localmente solo un contador y el momento de la última solicitud. Si tocas «Valorar la app» en los ajustes, la aplicación abre la página de ScootKeeper en Google Play, donde se aplican los avisos de privacidad de Google. La aplicación no transmite datos de vehículo, mantenimiento ni copia de seguridad a través de ella."
+      },
+      "fr": {
+        "heading": "Google Play : achat et évaluation",
+        "body": "Pro est un achat intégré unique via Google Play Billing. Google traite les données de paiement et du compte ; nous recevons uniquement le statut d'achat. Après que tu as enregistré un entretien ou effectué un rappel, l'application peut ouvrir juste après, au maximum une fois tous les 120 jours, la fonction d'évaluation fournie par Google Play. C'est Google Play qui décide si la boîte de dialogue s'affiche réellement. Pour cela, l'application enregistre localement uniquement un compteur et l'heure de la dernière demande. Si tu touches « Noter l'app » dans les paramètres, l'application ouvre la page ScootKeeper sur Google Play, où s'appliquent les règles de confidentialité de Google. L'application ne transmet aucune donnée de véhicule, d'entretien ou de sauvegarde par ce biais."
+      },
+      "it": {
+        "heading": "Google Play: acquisto e valutazione",
+        "body": "Pro è un acquisto in-app una tantum tramite Google Play Billing. Google tratta i dati di pagamento e dell'account; riceviamo solo lo stato dell'acquisto. Dopo che hai registrato una manutenzione o completato un promemoria, subito dopo l'app può aprire, al massimo una volta ogni 120 giorni, la funzione di valutazione fornita da Google Play. È Google Play a decidere se la finestra compare davvero. A tal fine l'app salva localmente solo un contatore e il momento dell'ultima richiesta. Se tocchi «Valuta l'app» nelle impostazioni, l'app apre la pagina di ScootKeeper su Google Play, dove valgono le informative sulla privacy di Google. L'app non trasmette dati di veicolo, manutenzione o backup tramite tale funzione."
+      },
+      "pt": {
+        "heading": "Google Play: compra e avaliação",
+        "body": "O Pro é uma compra única na aplicação através do Google Play Billing. A Google trata os dados de pagamento e da conta; recebemos apenas o estado da compra. Depois de registares uma manutenção ou concluíres um lembrete, a aplicação pode abrir logo a seguir, no máximo uma vez a cada 120 dias, a função de avaliação fornecida pelo Google Play. É o Google Play que decide se o diálogo aparece efetivamente. Para isso, a aplicação guarda localmente apenas um contador e o momento do último pedido. Se tocares em «Avaliar a app» nas definições, a aplicação abre a página do ScootKeeper no Google Play, onde se aplicam os avisos de privacidade da Google. A aplicação não transmite dados de veículo, manutenção ou cópia de segurança através dela."
+      }
+    },
+    {
+      "de": {
+        "heading": "Datenlöschung",
+        "body": "Alle lokalen Daten löschst du durch Deinstallation oder über \"Speicher löschen\" in Android. Ein Drive-Backup löschst du in deinem Google-Konto unter Google Drive → Einstellungen → Apps verwalten → ScootKeeper."
+      },
+      "en": {
+        "heading": "Deleting data",
+        "body": "Remove all local data by uninstalling the app or using Android's Clear storage option. Delete a Drive backup in your Google account under Google Drive → Settings → Manage apps → ScootKeeper."
+      },
+      "es": {
+        "heading": "Eliminación de datos",
+        "body": "Elimina todos los datos locales desinstalando la aplicación o usando la opción de borrar almacenamiento de Android. Elimina una copia de Drive en tu cuenta de Google, en Google Drive → Ajustes → Gestionar aplicaciones → ScootKeeper."
+      },
+      "fr": {
+        "heading": "Suppression des données",
+        "body": "Supprime toutes les données locales en désinstallant l'application ou via l'option d'effacement du stockage Android. Supprime une sauvegarde Drive dans ton compte Google, sous Google Drive → Paramètres → Gérer les applications → ScootKeeper."
+      },
+      "it": {
+        "heading": "Cancellazione dei dati",
+        "body": "Rimuovi tutti i dati locali disinstallando l'app o usando l'opzione per cancellare lo spazio di archiviazione di Android. Elimina un backup Drive nel tuo account Google, in Google Drive → Impostazioni → Gestisci app → ScootKeeper."
+      },
+      "pt": {
+        "heading": "Eliminação de dados",
+        "body": "Remove todos os dados locais desinstalando a aplicação ou usando a opção de limpar o armazenamento do Android. Elimina uma cópia do Drive na tua conta Google, em Google Drive → Definições → Gerir aplicações → ScootKeeper."
+      }
+    },
+    "legal-sync",
+    "rights",
+    "changes"
+  ]
+}
