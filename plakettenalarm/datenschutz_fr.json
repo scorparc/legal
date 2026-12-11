@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-10.1",
   "language": "fr",
   "title": "Politique de confidentialité",
   "app": "PlakettenAlarm",
-  "stand": "8 octobre 2026",
+  "stand": "10 décembre 2026",
   "sections": [
     {
       "number": 1,
@@ -39,7 +39,7 @@
     {
       "number": 7,
       "heading": "Google Play : fonction d'évaluation",
-      "body": "Une fois la liste de contrôle de la saison entièrement cochée, l'application peut ouvrir une fois par année d'assurance la fonction d'évaluation fournie par Google Play. C'est Google Play qui décide si la boîte de dialogue s'affiche réellement. L'application ne transmet aucune donnée de véhicule, d'assurance ou d'utilisation."
+      "body": "L'application peut ouvrir au maximum une fois par année d'assurance la fonction d'évaluation fournie par Google Play : une fois la liste de contrôle de la saison entièrement cochée, ou à l'ouverture de l'application à partir du deuxième jour d'utilisation, si un véhicule est enregistré et les notifications autorisées. C'est Google Play qui décide si la boîte de dialogue s'affiche réellement. Pour cela, au maximum deux jours d'utilisation et le fait que la demande a déjà été faite pour cette année d'assurance sont conservés en local. Si vous touchez « Noter l'application » dans les paramètres, la page de l'application sur Google Play s'ouvre ; les informations de confidentialité de Google s'y appliquent. L'application ne transmet aucune donnée de véhicule, d'assurance ou d'utilisation."
     },
     {
       "number": 8,

@@ -3,34 +3,34 @@
   "kind": "app",
   "documents": {
     "de": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-10.1",
       "title": "Datenschutzerklärung",
-      "stand": "8. Oktober 2026"
+      "stand": "10. Dezember 2026"
     },
     "en": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-10.1",
       "title": "Privacy Policy",
-      "stand": "8 October 2026"
+      "stand": "10 December 2026"
     },
     "es": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-10.1",
       "title": "Política de privacidad",
-      "stand": "8 de octubre de 2026"
+      "stand": "10 de diciembre de 2026"
     },
     "fr": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-10.1",
       "title": "Politique de confidentialité",
-      "stand": "8 octobre 2026"
+      "stand": "10 décembre 2026"
     },
     "it": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-10.1",
       "title": "Informativa sulla privacy",
-      "stand": "8 ottobre 2026"
+      "stand": "10 dicembre 2026"
     },
     "pt": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-10.1",
       "title": "Política de privacidade",
-      "stand": "8 de outubro de 2026"
+      "stand": "10 de dezembro de 2026"
     }
   },
   "sections": [
@@ -118,27 +118,27 @@
     {
       "de": {
         "heading": "Google Play: Bewertungsfunktion",
-        "body": "Wenn du die Saison-Checkliste vollständig abgehakt hast, kann die App einmal pro Verkehrsjahr die von Google Play bereitgestellte Bewertungsfunktion öffnen. Ob der Dialog tatsächlich erscheint, entscheidet Google Play. Die App übermittelt dabei keine Fahrzeug-, Versicherungs- oder Nutzungsdaten."
+        "body": "Die App kann höchstens einmal pro Verkehrsjahr die von Google Play bereitgestellte Bewertungsfunktion öffnen: wenn du die Saison-Checkliste vollständig abgehakt hast, oder beim Öffnen der App ab dem zweiten Nutzungstag, sofern ein Fahrzeug angelegt ist und Benachrichtigungen erlaubt sind. Ob der Dialog tatsächlich erscheint, entscheidet Google Play. Lokal gespeichert werden dafür höchstens zwei Nutzungstage und ob in diesem Verkehrsjahr schon gefragt wurde. Tippst du in den Einstellungen auf „App bewerten“, öffnet sich die Seite der App in Google Play; dort gelten die Datenschutzhinweise von Google. Die App übermittelt dabei keine Fahrzeug-, Versicherungs- oder Nutzungsdaten."
       },
       "en": {
         "heading": "Google Play: review prompt",
-        "body": "Once you have fully completed the season checklist, the app may open the review function provided by Google Play once per insurance year. Google Play decides whether the dialog actually appears. The app transmits no vehicle, insurance or usage data in the process."
+        "body": "The app may open the review function provided by Google Play at most once per insurance year: once you have fully completed the season checklist, or when you open the app from the second day of use, provided a vehicle has been added and notifications are allowed. Google Play decides whether the dialog actually appears. For this, the app stores locally at most two days of use and whether it has already asked in this insurance year. If you tap “Rate the app” in the settings, the app's page on Google Play opens, where Google's privacy notices apply. The app transmits no vehicle, insurance or usage data in the process."
       },
       "es": {
         "heading": "Google Play: función de valoración",
-        "body": "Cuando hayas completado por entero la lista de comprobación de la temporada, la aplicación puede abrir una vez por año de seguro la función de valoración proporcionada por Google Play. Google Play decide si el diálogo aparece realmente. La aplicación no transmite datos del vehículo, del seguro ni de uso."
+        "body": "La aplicación puede abrir como máximo una vez por año de seguro la función de valoración proporcionada por Google Play: cuando hayas completado por entero la lista de comprobación de la temporada, o al abrir la aplicación a partir del segundo día de uso, siempre que haya un vehículo registrado y las notificaciones estén permitidas. Google Play decide si el diálogo aparece realmente. Para ello se guardan localmente como máximo dos días de uso y si ya se ha preguntado en ese año de seguro. Si tocas «Valorar la app» en los ajustes, se abre la página de la aplicación en Google Play; allí se aplica la información de privacidad de Google. La aplicación no transmite datos del vehículo, del seguro ni de uso."
       },
       "fr": {
         "heading": "Google Play : fonction d'évaluation",
-        "body": "Une fois la liste de contrôle de la saison entièrement cochée, l'application peut ouvrir une fois par année d'assurance la fonction d'évaluation fournie par Google Play. C'est Google Play qui décide si la boîte de dialogue s'affiche réellement. L'application ne transmet aucune donnée de véhicule, d'assurance ou d'utilisation."
+        "body": "L'application peut ouvrir au maximum une fois par année d'assurance la fonction d'évaluation fournie par Google Play : une fois la liste de contrôle de la saison entièrement cochée, ou à l'ouverture de l'application à partir du deuxième jour d'utilisation, si un véhicule est enregistré et les notifications autorisées. C'est Google Play qui décide si la boîte de dialogue s'affiche réellement. Pour cela, au maximum deux jours d'utilisation et le fait que la demande a déjà été faite pour cette année d'assurance sont conservés en local. Si vous touchez « Noter l'application » dans les paramètres, la page de l'application sur Google Play s'ouvre ; les informations de confidentialité de Google s'y appliquent. L'application ne transmet aucune donnée de véhicule, d'assurance ou d'utilisation."
       },
       "it": {
         "heading": "Google Play: funzione di valutazione",
-        "body": "Quando hai completato interamente la lista di controllo stagionale, l'app può aprire una volta per anno assicurativo la funzione di valutazione fornita da Google Play. È Google Play a decidere se la finestra viene effettivamente mostrata. L'app non trasmette dati del veicolo, dell'assicurazione o di utilizzo."
+        "body": "L'app può aprire al massimo una volta per anno assicurativo la funzione di valutazione fornita da Google Play: quando hai completato interamente la lista di controllo stagionale, oppure all'apertura dell'app dal secondo giorno di utilizzo, se è stato inserito un veicolo e le notifiche sono consentite. È Google Play a decidere se la finestra viene effettivamente mostrata. A tal fine vengono salvati in locale al massimo due giorni di utilizzo e se la richiesta è già stata fatta in quell'anno assicurativo. Se tocchi «Valuta l'app» nelle impostazioni, si apre la pagina dell'app su Google Play; lì si applicano le informazioni sulla privacy di Google. L'app non trasmette dati del veicolo, dell'assicurazione o di utilizzo."
       },
       "pt": {
         "heading": "Google Play: função de avaliação",
-        "body": "Depois de concluíres integralmente a lista de verificação da época, a aplicação pode abrir uma vez por ano de seguro a função de avaliação disponibilizada pelo Google Play. É o Google Play que decide se a caixa de diálogo é efetivamente apresentada. A aplicação não transmite dados do veículo, do seguro ou de utilização."
+        "body": "A aplicação pode abrir no máximo uma vez por ano de seguro a função de avaliação disponibilizada pelo Google Play: depois de concluíres integralmente a lista de verificação da época, ou ao abrires a aplicação a partir do segundo dia de utilização, desde que haja um veículo registado e as notificações estejam permitidas. É o Google Play que decide se a caixa de diálogo é efetivamente apresentada. Para isso são guardados localmente no máximo dois dias de utilização e se o pedido já foi feito nesse ano de seguro. Se tocares em «Avaliar a app» nas definições, abre-se a página da aplicação no Google Play; aí aplicam-se as informações de privacidade da Google. A aplicação não transmite dados do veículo, do seguro ou de utilização."
       }
     },
     {

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-10.1",
   "language": "it",
   "title": "Informativa sulla privacy",
   "app": "PlakettenAlarm",
-  "stand": "8 ottobre 2026",
+  "stand": "10 dicembre 2026",
   "sections": [
     {
       "number": 1,
@@ -39,7 +39,7 @@
     {
       "number": 7,
       "heading": "Google Play: funzione di valutazione",
-      "body": "Quando hai completato interamente la lista di controllo stagionale, l'app può aprire una volta per anno assicurativo la funzione di valutazione fornita da Google Play. È Google Play a decidere se la finestra viene effettivamente mostrata. L'app non trasmette dati del veicolo, dell'assicurazione o di utilizzo."
+      "body": "L'app può aprire al massimo una volta per anno assicurativo la funzione di valutazione fornita da Google Play: quando hai completato interamente la lista di controllo stagionale, oppure all'apertura dell'app dal secondo giorno di utilizzo, se è stato inserito un veicolo e le notifiche sono consentite. È Google Play a decidere se la finestra viene effettivamente mostrata. A tal fine vengono salvati in locale al massimo due giorni di utilizzo e se la richiesta è già stata fatta in quell'anno assicurativo. Se tocchi «Valuta l'app» nelle impostazioni, si apre la pagina dell'app su Google Play; lì si applicano le informazioni sulla privacy di Google. L'app non trasmette dati del veicolo, dell'assicurazione o di utilizzo."
     },
     {
       "number": 8,

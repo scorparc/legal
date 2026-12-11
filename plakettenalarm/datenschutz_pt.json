@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-10.1",
   "language": "pt",
   "title": "Política de privacidade",
   "app": "PlakettenAlarm",
-  "stand": "8 de outubro de 2026",
+  "stand": "10 de dezembro de 2026",
   "sections": [
     {
       "number": 1,
@@ -39,7 +39,7 @@
     {
       "number": 7,
       "heading": "Google Play: função de avaliação",
-      "body": "Depois de concluíres integralmente a lista de verificação da época, a aplicação pode abrir uma vez por ano de seguro a função de avaliação disponibilizada pelo Google Play. É o Google Play que decide se a caixa de diálogo é efetivamente apresentada. A aplicação não transmite dados do veículo, do seguro ou de utilização."
+      "body": "A aplicação pode abrir no máximo uma vez por ano de seguro a função de avaliação disponibilizada pelo Google Play: depois de concluíres integralmente a lista de verificação da época, ou ao abrires a aplicação a partir do segundo dia de utilização, desde que haja um veículo registado e as notificações estejam permitidas. É o Google Play que decide se a caixa de diálogo é efetivamente apresentada. Para isso são guardados localmente no máximo dois dias de utilização e se o pedido já foi feito nesse ano de seguro. Se tocares em «Avaliar a app» nas definições, abre-se a página da aplicação no Google Play; aí aplicam-se as informações de privacidade da Google. A aplicação não transmite dados do veículo, do seguro ou de utilização."
     },
     {
       "number": 8,

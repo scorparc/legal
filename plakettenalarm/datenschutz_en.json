@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-10.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "PlakettenAlarm",
-  "stand": "8 October 2026",
+  "stand": "10 December 2026",
   "sections": [
     {
       "number": 1,
@@ -39,7 +39,7 @@
     {
       "number": 7,
       "heading": "Google Play: review prompt",
-      "body": "Once you have fully completed the season checklist, the app may open the review function provided by Google Play once per insurance year. Google Play decides whether the dialog actually appears. The app transmits no vehicle, insurance or usage data in the process."
+      "body": "The app may open the review function provided by Google Play at most once per insurance year: once you have fully completed the season checklist, or when you open the app from the second day of use, provided a vehicle has been added and notifications are allowed. Google Play decides whether the dialog actually appears. For this, the app stores locally at most two days of use and whether it has already asked in this insurance year. If you tap “Rate the app” in the settings, the app's page on Google Play opens, where Google's privacy notices apply. The app transmits no vehicle, insurance or usage data in the process."
     },
     {
       "number": 8,
