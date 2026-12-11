@@ -119,6 +119,25 @@ def check_urls() -> list[str]:
         return [problem for problem in pool.map(fetch_problem, urls) if problem]
 
 
+def stale_online(name: str) -> str | None:
+    """Reports a published JSON file whose online content differs from the local one."""
+    request = urllib.request.Request(
+        f"{PUBLIC}{name}?check={int(time.time())}", headers={"User-Agent": "legal-check"},
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=20) as response:
+            online = json.loads(response.read().decode("utf-8-sig"))
+    except (OSError, ValueError) as error:
+        return f"cannot read ({error}): {name}"
+    return None if online == load(LEGAL / name) else f"online differs from local: {name}"
+
+
+def check_online_current() -> list[str]:
+    names = [name for name in published_files() if name.endswith(".json")]
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        return [problem for problem in pool.map(stale_online, names) if problem]
+
+
 def central_file(slug: str, name: str) -> Path | None:
     """Central counterpart of a bundled file, or None if it is not a legal text."""
     if slug == "kidcento":
@@ -171,6 +190,7 @@ def main() -> None:
     results = [report("generated files match content/", check_generator())]
     if not args.offline:
         results.append(report("published URLs reachable", check_urls()))
+        results.append(report("website shows the current texts", check_online_current()))
     results.append(report("app fallbacks up to date", check_fallbacks()))
     results.append(report("website texts match content/sites/", check_sites()))
     sys.exit(0 if all(results) else 1)
