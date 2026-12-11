@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-11.1",
   "language": "de",
   "title": "Impressum",
-  "updated": "2026-10-08",
+  "updated": "2026-12-11",
   "sections": [
     {
       "heading": "Angaben gemäß § 5 DDG",
@@ -12,6 +12,10 @@
     {
       "heading": "Kontakt",
       "body": "E-Mail: vardholt@gmail.com"
+    },
+    {
+      "heading": "Umsatzsteuer",
+      "body": "Kleinunternehmer im Sinne von § 19 Abs. 1 UStG; Umsatzsteuer wird nicht ausgewiesen."
     },
     {
       "heading": "Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV",
@@ -23,7 +27,7 @@
     },
     {
       "heading": "Haftungshinweis",
-      "body": "Alle Inhalte der Apps werden sorgfältig recherchiert, erfolgen jedoch ohne Gewähr und stellen keine Rechts- oder Fachberatung dar."
+      "body": "Alle Inhalte der Apps und Websites werden sorgfältig recherchiert, erfolgen jedoch ohne Gewähr und stellen keine Rechts- oder Fachberatung dar."
     }
   ]
 }

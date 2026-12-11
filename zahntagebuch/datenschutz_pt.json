@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-11.1",
   "language": "pt",
   "title": "Política de privacidade",
   "app": "ZahnTagebuch",
-  "stand": "8 de outubro de 2026",
+  "stand": "11 de dezembro de 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Responsável pelo tratamento",
-      "body": "Marc Neumann – morada: ver aviso legal: https://scorparc.github.io/legal/impressum_pt.html\nE-mail: vardholt@gmail.com"
+      "body": "Marc Neumann – morada: ver aviso legal: https://legal.vardholt.com/impressum_pt.html\nE-mail: vardholt@gmail.com"
     },
     {
       "number": 2,
       "heading": "Princípio fundamental: armazenamento local e transferências opcionais",
-      "body": "ZahnTagebuch é uma aplicação offline para documentar os dentes de leite e a mudança da dentição. Nomes e datas de nascimento das crianças, fotografias de perfil, eventos dentários com data, notas, valores opcionais da fada dos dentes, fotografias dentárias e lembretes são inicialmente guardados localmente. Não é necessária uma conta. Os dados só saem do dispositivo quando partilhas uma cópia local através do diálogo do sistema ou inicias conscientemente uma cópia no Google Drive. Os registos podem conter informações pessoais e relacionadas com a saúde das crianças."
+      "body": "ZahnTagebuch é uma aplicação offline para documentar os dentes de leite e a mudança da dentição. Nomes e datas de nascimento das crianças, fotografias de perfil, eventos dentários com data, notas, valores opcionais da fada dos dentes, fotografias dentárias e lembretes são inicialmente guardados localmente. Não é necessária uma conta. Estes dados só saem do dispositivo quando partilhas uma cópia local através do diálogo do sistema ou utilizas a cópia no Google Drive. Consoante a versão da aplicação, a cópia no Drive também pode ser executada automaticamente no arranque da aplicação (ver «Cópia local, partilha e Google Drive»). Os registos podem conter informações pessoais e relacionadas com a saúde das crianças."
     },
     {
       "number": 3,
@@ -29,37 +29,42 @@
     {
       "number": 5,
       "heading": "Cópia local, partilha e Google Drive",
-      "body": "Podes exportar e importar os teus dados, incluindo fotografias, como ficheiro de cópia local ou gerar o esquema dentário como imagem. A partilha ocorre apenas através do diálogo do sistema que abres ativamente. Quando inicias conscientemente uma cópia no Google Drive, os dados são transferidos para a área oculta appDataFolder da tua conta Google Drive. A aplicação não pode aceder a outros ficheiros do Drive. Podes eliminar a cópia do Drive na aplicação a qualquer momento."
+      "body": "Podes exportar e importar os teus dados, incluindo fotografias, como ficheiro de cópia local ou gerar o esquema dentário como imagem. A partilha ocorre apenas através do diálogo do sistema que abres ativamente.\nA cópia no Google Drive é uma função Pro. Transfere os teus dados, incluindo as informações sobre as tuas crianças e as fotografias, para a área oculta appDataFolder da tua conta Google Drive. A aplicação não pode aceder a outros ficheiros do Drive. Para a cópia, inicias sessão com a tua conta Google; mais tarde, a aplicação pode restabelecer essa sessão sem que tenhas de escolher novamente a conta. A Google trata neste contexto dados da conta e de ligação.\nAté à versão 1.0.3, inclusive, depois da tua primeira cópia manual no Drive a aplicação volta a carregar a cópia automaticamente e sem perguntar no arranque, assim que a última cópia atingir a idade do intervalo definido (30 dias por predefinição, ajustável de 1 a 90 dias). Não é possível desativar. Por isso, uma cópia do Drive eliminada também pode voltar a ser criada automaticamente.\nA partir da versão 1.0.4, a cópia automática no Drive é um interruptor desativado por predefinição. Se eliminares a cópia do Drive na aplicação, volta a ser desativada.\nPodes eliminar a cópia do Drive na aplicação."
     },
     {
       "number": 6,
       "heading": "Google Play: compra e avaliação",
-      "body": "ZahnTagebuch Pro é uma compra única na aplicação. O Google Play trata os dados de pagamento e da conta; a aplicação guarda apenas o estado da compra. Após o terceiro dente registado, a aplicação pode abrir uma vez a função de avaliação fornecida pelo Google Play. A aplicação não transmite dados dentários, de perfil ou de cópia através dessa função."
+      "body": "ZahnTagebuch Pro é uma compra única na aplicação. O Google Play trata os dados de pagamento e da conta; a aplicação guarda apenas o estado da compra. Quando estiverem registados pelo menos dois dentes, a aplicação pode abrir, após um registo, a função de avaliação fornecida pelo Google Play, no máximo uma vez a cada 120 dias. É o Google Play que decide se a janela aparece de facto. Para isso, é guardado localmente o momento do último pedido. Se tocares na opção para avaliar a aplicação nas definições, abre-se a página da aplicação no Google Play. A aplicação não transmite dados dentários, de perfil ou de cópia através dessa função."
     },
     {
       "number": 7,
       "heading": "Eliminação de dados",
-      "body": "Elimina registos individuais ou perfis de crianças na aplicação. Remove todos os dados locais desinstalando a aplicação ou usando a opção de limpar o armazenamento do Android. Elimina uma cópia do Drive na aplicação ou na tua conta Google."
+      "body": "Elimina registos individuais ou perfis de crianças na aplicação. Um perfil de criança eliminado fica primeiro guardado na íntegra no lixo durante 30 dias. Aí podes restaurá-lo ou eliminá-lo de imediato definitivamente; passados 30 dias, a aplicação elimina-o definitivamente no arranque seguinte. Os perfis no lixo não fazem parte das cópias de segurança. Remove todos os dados locais desinstalando a aplicação ou usando a opção de limpar o armazenamento do Android. Elimina uma cópia do Drive na aplicação ou na tua conta Google."
     },
     {
       "number": 8,
-      "heading": "Referências a outras aplicações",
-      "body": "Nas definições pode surgir uma secção «Mais aplicações». A lista utilizada é transferida juntamente com os textos legais a partir do mesmo repositório público, no máximo uma vez a cada 24 horas; aplica-se a mesma indicação sobre o teu endereço IP que na transferência dos textos legais. Não são transmitidos dados sobre ti, as tuas crianças nem os seus dentes e a lista não é personalizada. Ao abrires uma entrada, é iniciada a Google Play Store, pela qual a Google é responsável de forma independente. A base jurídica é o nosso interesse legítimo em informar sobre as nossas aplicações (art. 6.º, n.º 1, al. f), RGPD)."
+      "heading": "Bloqueio opcional da aplicação",
+      "body": "Podes ativar um bloqueio e desbloquear a aplicação com impressão digital, rosto ou PIN do dispositivo. A verificação é feita pelo Android; a aplicação recebe apenas o resultado, nem dados biométricos nem o PIN. Fica guardado localmente se o bloqueio está ativo."
     },
     {
       "number": 9,
-      "heading": "Consulta e atualização dos textos legais",
-      "body": "Para manter atualizados o aviso legal e a política de privacidade, a aplicação consulta os textos legais públicos do GitHub Pages ou raw.githubusercontent.com no máximo uma vez a cada 24 horas. Tecnicamente, isto transmite o teu endereço IP ao GitHub. Não nos são enviados conteúdos da aplicação nem um perfil de utilização. Sem ligação à Internet são apresentadas as versões incluídas na aplicação. A consulta baseia-se no nosso interesse legítimo em manter atualizada a informação obrigatória (art. 6.º, n.º 1, alínea f, do RGPD)."
+      "heading": "Referências a outras aplicações",
+      "body": "Nas definições pode surgir uma secção «Mais aplicações». A lista utilizada é transferida juntamente com os textos legais a partir do mesmo repositório público, normalmente no máximo uma vez a cada 24 horas (mais cedo após uma tentativa falhada); aplica-se a mesma indicação sobre o teu endereço IP que na transferência dos textos legais. Não são transmitidos dados sobre ti, as tuas crianças nem os seus dentes e a lista não é personalizada. Ao abrires uma entrada, é iniciada a Google Play Store, pela qual a Google é responsável de forma independente. A base jurídica é o nosso interesse legítimo em informar sobre as nossas aplicações (art. 6.º, n.º 1, al. f), RGPD)."
     },
     {
       "number": 10,
+      "heading": "Consulta e atualização dos textos legais",
+      "body": "Para manter atualizados o aviso legal e a política de privacidade, a aplicação transfere as versões JSON apenas de raw.githubusercontent.com, normalmente no máximo uma vez a cada 24 horas e guarda-as localmente. Após uma tentativa falhada ou numa atualização manual, a transferência pode ocorrer mais cedo. Tecnicamente, isto transmite o teu endereço IP ao GitHub. Não nos são enviados conteúdos da aplicação nem um perfil de utilização. Sem ligação à Internet são apresentadas as versões incluídas na aplicação. Se selecionares « Abrir no navegador », a versão HTML correspondente é aberta através do GitHub Pages numa aplicação externa. A consulta baseia-se no nosso interesse legítimo em manter atualizada a informação obrigatória (art. 6.º, n.º 1, alínea f, do RGPD)."
+    },
+    {
+      "number": 11,
       "heading": "Os teus direitos",
       "body": "Nos termos do RGPD tens, em particular, direito de acesso, retificação, apagamento, limitação do tratamento, portabilidade e oposição, bem como o direito de apresentar uma reclamação junto de uma autoridade de controlo. Os dados da aplicação são geralmente guardados localmente sob o teu controlo, pelo que podes consultá-los, alterá-los ou eliminá-los aí. Para os dados de uma conta Google utilizada voluntariamente, o contacto competente é o Google."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Alterações a esta política",
-      "body": "Esta política é atualizada quando mudam a aplicação, os serviços utilizados ou o tratamento de dados. A versão atual está disponível na aplicação e no endereço indicado."
+      "body": "Esta política é atualizada quando mudam a aplicação, os serviços utilizados ou o tratamento de dados. A versão atual está disponível no endereço indicado."
     }
   ]
 }

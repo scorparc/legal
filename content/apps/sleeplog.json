@@ -3,34 +3,34 @@
   "kind": "app",
   "documents": {
     "de": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Datenschutzerklärung",
-      "stand": "8. Oktober 2026"
+      "stand": "11. Dezember 2026"
     },
     "en": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Privacy Policy",
-      "stand": "8 October 2026"
+      "stand": "11 December 2026"
     },
     "es": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Política de privacidad",
-      "stand": "8 de octubre de 2026"
+      "stand": "11 de diciembre de 2026"
     },
     "fr": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Politique de confidentialité",
-      "stand": "8 octobre 2026"
+      "stand": "11 décembre 2026"
     },
     "it": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Informativa sulla privacy",
-      "stand": "8 ottobre 2026"
+      "stand": "11 dicembre 2026"
     },
     "pt": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Política de privacidade",
-      "stand": "8 de outubro de 2026"
+      "stand": "11 de dezembro de 2026"
     }
   },
   "sections": [
@@ -111,6 +111,32 @@
       "pt": {
         "heading": "SleepLog Pro e Google Play Billing",
         "body": "O SleepLog Pro é uma compra única na aplicação. A aplicação consulta o Google Play sobre a disponibilidade do produto e pode iniciar compras ou restauros através do Google Play Billing. A Google trata os dados de pagamento e conta necessários segundo as suas próprias regras de privacidade. A aplicação guarda localmente o estado de desbloqueio; nenhum servidor próprio trata dados de pagamento."
+      }
+    },
+    {
+      "de": {
+        "heading": "Bewertung in Google Play",
+        "body": "Nach dem 20. abgeschlossenen Eintrag kann die App einmalig die von Google Play bereitgestellte Bewertungsfunktion öffnen. Ob der Dialog erscheint, entscheidet Google Play. Die App übergibt dabei keine Protokoll- oder Kinderdaten. Lokal gespeichert wird nur, dass die Anfrage bereits erfolgt ist."
+      },
+      "en": {
+        "heading": "Reviews on Google Play",
+        "body": "After the 20th completed entry, the app may open the review feature provided by Google Play once. Google Play decides whether the dialog appears. The app passes no log or child data to it. Only the fact that the request has already been made is stored locally."
+      },
+      "es": {
+        "heading": "Valoración en Google Play",
+        "body": "Tras la vigésima entrada finalizada, la aplicación puede abrir una sola vez la función de valoración proporcionada por Google Play. Google Play decide si aparece el diálogo. La aplicación no le entrega datos del registro ni de los niños. Solo se guarda localmente que la solicitud ya se ha hecho."
+      },
+      "fr": {
+        "heading": "Évaluation sur Google Play",
+        "body": "Après la 20e saisie terminée, l'application peut ouvrir une seule fois la fonction d'évaluation fournie par Google Play. Google Play décide si la boîte de dialogue s'affiche. L'application ne lui transmet aucune donnée de suivi ni aucune donnée sur les enfants. Seul le fait que la demande a déjà eu lieu est enregistré localement."
+      },
+      "it": {
+        "heading": "Valutazione su Google Play",
+        "body": "Dopo la ventesima registrazione conclusa, l'app può aprire una sola volta la funzione di valutazione fornita da Google Play. È Google Play a decidere se la finestra compare. L'app non le trasmette dati del diario né dati sui bambini. Localmente viene salvato solo che la richiesta è già stata fatta."
+      },
+      "pt": {
+        "heading": "Avaliação no Google Play",
+        "body": "Após o 20.º registo concluído, a aplicação pode abrir uma única vez a função de avaliação fornecida pelo Google Play. É o Google Play que decide se a janela aparece. A aplicação não lhe entrega dados do diário nem das crianças. Apenas fica guardado localmente que o pedido já foi feito."
       }
     },
     {

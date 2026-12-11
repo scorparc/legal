@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-11.1",
   "language": "es",
   "title": "Política de privacidad",
   "app": "NameTrends",
-  "stand": "8 de octubre de 2026",
+  "stand": "11 de diciembre de 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Responsable del tratamiento",
-      "body": "Marc Neumann – dirección: véase el aviso legal: https://scorparc.github.io/legal/impressum_es.html\nCorreo electrónico: vardholt@gmail.com"
+      "body": "Marc Neumann – dirección: véase el aviso legal: https://legal.vardholt.com/impressum_es.html\nCorreo electrónico: vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -19,22 +19,27 @@
     {
       "number": 3,
       "heading": "Actualizaciones, compra y eliminación",
-      "body": "Los datos agregados de nombres y los textos legales pueden actualizarse desde GitHub como máximo una vez al día; GitHub recibe la IP. NameTrends Pro es una compra única en Google Play. Elimina favoritos y ajustes en la aplicación o desinstalándola."
+      "body": "Los datos agregados de nombres y los textos legales se actualizan desde GitHub, normalmente como máximo una vez cada 24 horas; antes tras un intento fallido o cuando actualizas manualmente. Al hacerlo, GitHub recibe la IP. NameTrends Pro es una compra única en Google Play. Elimina favoritos y ajustes en la aplicación o desinstalándola."
     },
     {
       "number": 4,
-      "heading": "Consulta y actualización de los textos legales",
-      "body": "Para mantener actualizado el aviso legal y la política de privacidad, la aplicación consulta los textos legales públicos de GitHub Pages o raw.githubusercontent.com como máximo una vez cada 24 horas. Esto transmite técnicamente tu dirección IP a GitHub. No nos envías contenido de la aplicación ni un perfil de uso. Sin conexión a Internet se muestran las versiones incluidas en la aplicación. La consulta se basa en nuestro interés legítimo por mantener actualizada la información obligatoria (art. 6, apdo. 1, letra f del RGPD)."
+      "heading": "Copia de seguridad de Android",
+      "body": "La aplicación no excluye la copia de seguridad de Android. Según los ajustes de tu dispositivo, los datos guardados localmente, como favoritos y ajustes, pueden guardarse en la copia de tu cuenta de Google y restaurarse tras una reinstalación. Esa copia la gestionas en tu cuenta de Google."
     },
     {
       "number": 5,
+      "heading": "Consulta y actualización de los textos legales",
+      "body": "Para mantener actualizado el aviso legal y la política de privacidad, la aplicación descarga las versiones JSON únicamente de raw.githubusercontent.com, normalmente como máximo una vez cada 24 horas y las guarda localmente. Tras un intento fallido o una actualización manual, la descarga puede producirse antes. Esto transmite técnicamente tu dirección IP a GitHub. No nos envías contenido de la aplicación ni un perfil de uso. Sin conexión a Internet se muestran las versiones incluidas en la aplicación. Si seleccionas «Abrir en el navegador», la versión HTML correspondiente se abre mediante GitHub Pages en una aplicación externa. La consulta se basa en nuestro interés legítimo por mantener actualizada la información obligatoria (art. 6, apdo. 1, letra f del RGPD)."
+    },
+    {
+      "number": 6,
       "heading": "Tus derechos",
       "body": "Conforme al RGPD tienes, en particular, derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición, así como derecho a presentar una reclamación ante una autoridad de control. Los datos de la aplicación se guardan normalmente de forma local bajo tu control, por lo que puedes consultarlos, modificarlos o eliminarlos allí. Para los datos de una cuenta de Google utilizada voluntariamente, el contacto competente es Google."
     },
     {
-      "number": 6,
+      "number": 7,
       "heading": "Cambios de esta política",
-      "body": "Esta política se actualizará cuando cambien la aplicación, los servicios utilizados o el tratamiento de datos. La versión actual está disponible en la aplicación y en la dirección enlazada."
+      "body": "Esta política se actualizará cuando cambien la aplicación, los servicios utilizados o el tratamiento de datos. La versión actual está disponible en la dirección enlazada."
     }
   ]
 }

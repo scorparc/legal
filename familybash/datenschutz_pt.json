@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-06.1",
+  "version": "2026-12-11.1",
   "language": "pt",
   "title": "Política de privacidade",
   "app": "FamilyBash",
-  "stand": "6 de dezembro de 2026",
+  "stand": "11 de dezembro de 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Responsável pelo tratamento",
-      "body": "Marc Neumann – morada: ver aviso legal: https://scorparc.github.io/legal/impressum_pt.html\nE-mail: vardholt@gmail.com"
+      "body": "Marc Neumann – morada: ver aviso legal: https://legal.vardholt.com/impressum_pt.html\nE-mail: vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -49,7 +49,7 @@
     {
       "number": 9,
       "heading": "Consulta e atualização dos textos legais",
-      "body": "Para manter atualizados o aviso legal e a política de privacidade, a aplicação consulta os textos legais públicos do raw.githubusercontent.com (GitHub) no máximo uma vez a cada 24 horas, sem que tenhas de fazer nada. Tecnicamente, isto transmite o teu endereço IP ao GitHub. Não nos são enviados conteúdos da aplicação nem um perfil de utilização. Sem ligação à Internet são apresentadas as versões incluídas na aplicação. A consulta baseia-se no nosso interesse legítimo em manter atualizada a informação obrigatória (art. 6.º, n.º 1, alínea f, do RGPD)."
+      "body": "Para manter atualizados o aviso legal e a política de privacidade, a aplicação consulta os textos legais públicos do raw.githubusercontent.com (GitHub) normalmente no máximo uma vez a cada 24 horas, sem que tenhas de fazer nada; mais cedo após uma tentativa falhada. Tecnicamente, isto transmite o teu endereço IP ao GitHub. Não nos são enviados conteúdos da aplicação nem um perfil de utilização. Sem ligação à Internet são apresentadas as versões incluídas na aplicação. A consulta baseia-se no nosso interesse legítimo em manter atualizada a informação obrigatória (art. 6.º, n.º 1, alínea f, do RGPD)."
     },
     {
       "number": 10,
@@ -59,7 +59,7 @@
     {
       "number": 11,
       "heading": "Alterações a esta política",
-      "body": "Esta política é atualizada quando mudam a aplicação, os serviços utilizados ou o tratamento de dados. A versão atual está disponível na aplicação e no endereço indicado."
+      "body": "Esta política é atualizada quando mudam a aplicação, os serviços utilizados ou o tratamento de dados. A versão atual está disponível no endereço indicado."
     }
   ]
 }

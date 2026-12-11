@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-08.1",
+  "version": "2026-12-11.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "BonSafe",
-  "stand": "8 December 2026",
+  "stand": "11 December 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Controller",
-      "body": "Marc Neumann – postal address: see legal notice: https://scorparc.github.io/legal/impressum_en.html\nEmail: vardholt@gmail.com"
+      "body": "Marc Neumann – postal address: see legal notice: https://legal.vardholt.com/impressum_en.html\nEmail: vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -59,12 +59,12 @@
     {
       "number": 11,
       "heading": "References to other apps",
-      "body": "Settings may show a \"More apps\" area. The list used for it is fetched together with the legal texts from the same public repository, at most once every 24 hours; the same note about your IP address applies as for fetching the legal texts. No information about you or your receipts is transmitted, and the list is not personalised. Opening an entry launches the Google Play Store, for which Google is independently responsible. The legal basis is our legitimate interest in informing you about our own apps (Art. 6(1)(f) GDPR)."
+      "body": "Settings may show a \"More apps\" area. The list used for it is fetched together with the legal texts from the same public repository, normally at most once every 24 hours (earlier after a failed attempt); the same note about your IP address applies as for fetching the legal texts. No information about you or your receipts is transmitted, and the list is not personalised. Opening an entry launches the Google Play Store, for which Google is independently responsible. The legal basis is our legitimate interest in informing you about our own apps (Art. 6(1)(f) GDPR)."
     },
     {
       "number": 12,
       "heading": "Fetching and updating the legal texts",
-      "body": "To keep the legal notice and privacy policy current, the app fetches the public legal texts from GitHub Pages or raw.githubusercontent.com at most once every 24 hours. This technically transmits your IP address to GitHub. No app content or usage profile is transmitted to us. Without an internet connection, the versions bundled with the app are shown. The fetch is based on our legitimate interest in keeping mandatory information current (Art. 6(1)(f) GDPR)."
+      "body": "To keep the legal notice and privacy policy current, the app fetches the JSON versions only from raw.githubusercontent.com, normally at most once every 24 hours and stores them locally. After a failed attempt or on a manual refresh, it may fetch them earlier. This technically transmits your IP address to GitHub. No app content or usage profile is transmitted to us. Without an internet connection, the versions bundled with the app are shown. If you select “Open in browser”, the matching HTML version is opened through GitHub Pages in an external application. The fetch is based on our legitimate interest in keeping mandatory information current (Art. 6(1)(f) GDPR)."
     },
     {
       "number": 13,
@@ -74,7 +74,7 @@
     {
       "number": 14,
       "heading": "Changes to this policy",
-      "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available in the app and at the linked address."
+      "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available at the linked address."
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-10.1",
+  "version": "2026-12-11.1",
   "language": "fr",
   "title": "Politique de confidentialité",
   "app": "PlakettenAlarm",
-  "stand": "10 décembre 2026",
+  "stand": "11 décembre 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Responsable du traitement",
-      "body": "Marc Neumann – adresse : voir les mentions légales : https://scorparc.github.io/legal/impressum_fr.html\nE-mail : vardholt@gmail.com"
+      "body": "Marc Neumann – adresse : voir les mentions légales : https://legal.vardholt.com/impressum_fr.html\nE-mail : vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -34,7 +34,7 @@
     {
       "number": 6,
       "heading": "Liens externes et identifiants partenaires",
-      "body": "Lorsque tu ouvres une offre, tu quittes l'application et la politique du fournisseur s'applique. Les liens peuvent contenir un identifiant partenaire pour attribuer la visite ; nous n'envoyons pas au fournisseur d'autres données de l'application."
+      "body": "Lorsque tu ouvres une offre, tu quittes l'application ; la page s'ouvre dans ton navigateur et la politique de confidentialité du fournisseur s'applique. L'adresse ouverte peut varier selon la catégorie de véhicule.\nLes offres signalées comme publicité contiennent un lien d'affiliation (actuellement vers le comparateur de Covomo). Si tu souscris une assurance par ce lien, nous pouvons recevoir une commission, sans surcoût pour toi. Un tel lien contient notre identifiant partenaire et un identifiant complémentaire (sub-ID) composé de trois informations : l'endroit de l'application où tu as appuyé (accueil « home », vue du véhicule « vehicle », comparaison « compare » ou liste de contrôle « checklist »), la catégorie de véhicule (trottinette électrique, cyclomoteur ou speed pedelec) et l'année d'assurance, par exemple « vehicle_escooter_2027 ». Il ne contient ni le nom du véhicule, ni numéros d'assurance, ni identifiants d'appareil ou d'utilisateur. Le fournisseur peut déposer des cookies dans ton navigateur pour attribuer une souscription."
     },
     {
       "number": 7,
@@ -44,7 +44,7 @@
     {
       "number": 8,
       "heading": "Aucun outil d'analyse ni traceur publicitaire",
-      "body": "L'application n'utilise aucun outil d'analyse, réseau publicitaire ou suivi et ne traite aucun identifiant publicitaire."
+      "body": "L'application n'intègre aucun outil d'analyse ni SDK publicitaire et ne traite aucun identifiant publicitaire. Pour les liens d'affiliation, voir « Liens externes et identifiants partenaires »."
     },
     {
       "number": 9,
@@ -59,7 +59,7 @@
     {
       "number": 11,
       "heading": "Modifications de cette politique",
-      "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible dans l'application et à l'adresse indiquée."
+      "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible à l'adresse indiquée."
     }
   ]
 }

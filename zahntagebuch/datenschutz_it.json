@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-11.1",
   "language": "it",
   "title": "Informativa sulla privacy",
   "app": "ZahnTagebuch",
-  "stand": "8 ottobre 2026",
+  "stand": "11 dicembre 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Titolare del trattamento",
-      "body": "Marc Neumann – indirizzo: vedi note legali: https://scorparc.github.io/legal/impressum_it.html\nE-mail: vardholt@gmail.com"
+      "body": "Marc Neumann – indirizzo: vedi note legali: https://legal.vardholt.com/impressum_it.html\nE-mail: vardholt@gmail.com"
     },
     {
       "number": 2,
       "heading": "Principio di base: archiviazione locale e trasferimenti facoltativi",
-      "body": "ZahnTagebuch è un'app offline per documentare i denti da latte e il cambio della dentizione. Nomi e date di nascita dei bambini, foto del profilo, eventi dentali datati, note, importi facoltativi della fatina dei denti, foto dentali e promemoria vengono inizialmente salvati in locale. Non è necessario alcun account. I dati lasciano il dispositivo solo quando condividi un backup locale tramite il dialogo di sistema o avvii consapevolmente un backup Google Drive. Le registrazioni possono contenere informazioni personali e relative alla salute dei bambini."
+      "body": "ZahnTagebuch è un'app offline per documentare i denti da latte e il cambio della dentizione. Nomi e date di nascita dei bambini, foto del profilo, eventi dentali datati, note, importi facoltativi della fatina dei denti, foto dentali e promemoria vengono inizialmente salvati in locale. Non è necessario alcun account. Questi dati lasciano il dispositivo solo quando condividi un backup locale tramite il dialogo di sistema o utilizzi il backup Google Drive. A seconda della versione dell'app, il backup Drive può essere eseguito anche automaticamente all'avvio dell'app (vedi «Backup locale, condivisione e Google Drive»). Le registrazioni possono contenere informazioni personali e relative alla salute dei bambini."
     },
     {
       "number": 3,
@@ -29,37 +29,42 @@
     {
       "number": 5,
       "heading": "Backup locale, condivisione e Google Drive",
-      "body": "Puoi esportare e importare i dati, comprese le foto, come file di backup locale o generare lo schema dentale come immagine. La condivisione avviene solo tramite il dialogo di sistema che apri attivamente. Quando avvii consapevolmente un backup Google Drive, i dati vengono trasferiti nell'area nascosta appDataFolder del tuo account Google Drive. L'app non può accedere ad altri file Drive. Puoi eliminare il backup Drive nell'app in qualsiasi momento."
+      "body": "Puoi esportare e importare i dati, comprese le foto, come file di backup locale o generare lo schema dentale come immagine. La condivisione avviene solo tramite il dialogo di sistema che apri attivamente.\nIl backup Google Drive è una funzione Pro. Trasferisce i tuoi dati, comprese le informazioni sui tuoi figli e le foto, nell'area nascosta appDataFolder del tuo account Google Drive. L'app non può accedere ad altri file Drive. Per il backup accedi con il tuo account Google; in seguito l'app può ripristinare l'accesso senza che tu scelga di nuovo l'account. In questo contesto Google tratta dati dell'account e di connessione.\nFino alla versione 1.0.3 compresa, dopo il tuo primo backup manuale su Drive l'app carica di nuovo il backup automaticamente e senza chiedere all'avvio, non appena l'ultimo backup ha raggiunto l'età dell'intervallo impostato (30 giorni per impostazione predefinita, regolabile da 1 a 90 giorni). Questa funzione non si può disattivare. Di conseguenza anche un backup Drive eliminato può essere ricreato automaticamente.\nDalla versione 1.0.4 il backup automatico su Drive è un interruttore disattivato per impostazione predefinita. Se elimini il backup Drive nell'app, viene disattivato di nuovo.\nPuoi eliminare il backup Drive nell'app."
     },
     {
       "number": 6,
       "heading": "Google Play: acquisto e valutazione",
-      "body": "ZahnTagebuch Pro è un acquisto in-app una tantum. Google Play tratta i dati di pagamento e dell'account; l'app memorizza solo lo stato dell'acquisto. Dopo il terzo dente registrato, l'app può aprire una volta la funzione di valutazione fornita da Google Play. L'app non trasmette dati dentali, di profilo o di backup tramite tale funzione."
+      "body": "ZahnTagebuch Pro è un acquisto in-app una tantum. Google Play tratta i dati di pagamento e dell'account; l'app memorizza solo lo stato dell'acquisto. Quando sono registrati almeno due denti, l'app può aprire dopo un inserimento la funzione di valutazione fornita da Google Play, al massimo una volta ogni 120 giorni. È Google Play a decidere se la finestra compare davvero. A tal fine viene salvato localmente il momento dell'ultima richiesta. Se tocchi la voce per valutare l'app nelle impostazioni, si apre la pagina dell'app su Google Play. L'app non trasmette dati dentali, di profilo o di backup tramite tale funzione."
     },
     {
       "number": 7,
       "heading": "Cancellazione dei dati",
-      "body": "Elimina singole registrazioni o profili dei bambini nell'app. Rimuovi tutti i dati locali disinstallando l'app o usando l'opzione per cancellare lo spazio di archiviazione di Android. Elimina un backup Drive nell'app o nel tuo account Google."
+      "body": "Elimina singole registrazioni o profili dei bambini nell'app. Un profilo bambino eliminato resta dapprima salvato per intero nel cestino per 30 giorni. Lì puoi ripristinarlo o eliminarlo subito in modo definitivo; trascorsi 30 giorni, l'app lo elimina definitivamente all'avvio successivo. I profili nel cestino non fanno parte dei backup. Rimuovi tutti i dati locali disinstallando l'app o usando l'opzione per cancellare lo spazio di archiviazione di Android. Elimina un backup Drive nell'app o nel tuo account Google."
     },
     {
       "number": 8,
-      "heading": "Riferimenti ad altre app",
-      "body": "Nelle impostazioni può comparire una sezione \"Altre app\". L'elenco utilizzato viene scaricato insieme ai testi legali dallo stesso repository pubblico, al massimo una volta ogni 24 ore; vale la stessa indicazione sull'indirizzo IP prevista per il recupero dei testi legali. Non vengono trasmessi dati su di te, sui tuoi figli o sui loro denti e l'elenco non è personalizzato. Aprendo una voce si avvia il Google Play Store, di cui Google è titolare autonomo. La base giuridica è il nostro legittimo interesse a informare sulle nostre app (art. 6, par. 1, lett. f, GDPR)."
+      "heading": "Blocco app facoltativo",
+      "body": "Puoi attivare un blocco e poi sbloccare l'app con impronta digitale, volto o PIN del dispositivo. La verifica è eseguita da Android; l'app riceve solo il risultato, né dati biometrici né il PIN. Viene salvato localmente se il blocco è attivo."
     },
     {
       "number": 9,
-      "heading": "Recupero e aggiornamento dei testi legali",
-      "body": "Per mantenere aggiornati le note legali e l'informativa sulla privacy, l'app recupera i testi legali pubblici da GitHub Pages o raw.githubusercontent.com al massimo una volta ogni 24 ore. Tecnicamente ciò trasmette il tuo indirizzo IP a GitHub. A noi non vengono trasmessi contenuti dell'app né profili di utilizzo. Senza connessione Internet vengono mostrate le versioni incluse nell'app. Il recupero si basa sul nostro legittimo interesse a mantenere aggiornate le informazioni obbligatorie (art. 6, par. 1, lett. f GDPR)."
+      "heading": "Riferimenti ad altre app",
+      "body": "Nelle impostazioni può comparire una sezione \"Altre app\". L'elenco utilizzato viene scaricato insieme ai testi legali dallo stesso repository pubblico, di norma al massimo una volta ogni 24 ore (prima, dopo un tentativo non riuscito); vale la stessa indicazione sull'indirizzo IP prevista per il recupero dei testi legali. Non vengono trasmessi dati su di te, sui tuoi figli o sui loro denti e l'elenco non è personalizzato. Aprendo una voce si avvia il Google Play Store, di cui Google è titolare autonomo. La base giuridica è il nostro legittimo interesse a informare sulle nostre app (art. 6, par. 1, lett. f, GDPR)."
     },
     {
       "number": 10,
+      "heading": "Recupero e aggiornamento dei testi legali",
+      "body": "Per mantenere aggiornati le note legali e l'informativa sulla privacy, l'app scarica le versioni JSON esclusivamente da raw.githubusercontent.com, di norma al massimo una volta ogni 24 ore e le conserva in locale. Dopo un tentativo non riuscito o un aggiornamento manuale, il recupero può avvenire prima. Tecnicamente ciò trasmette il tuo indirizzo IP a GitHub. A noi non vengono trasmessi contenuti dell'app né profili di utilizzo. Senza connessione Internet vengono mostrate le versioni incluse nell'app. Se selezioni « Apri nel browser », la corrispondente versione HTML viene aperta tramite GitHub Pages in un'applicazione esterna. Il recupero si basa sul nostro legittimo interesse a mantenere aggiornate le informazioni obbligatorie (art. 6, par. 1, lett. f GDPR)."
+    },
+    {
+      "number": 11,
       "heading": "I tuoi diritti",
       "body": "Ai sensi del GDPR hai in particolare diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità e opposizione, nonché il diritto di proporre reclamo a un'autorità di controllo. I dati dell'app sono generalmente conservati localmente sotto il tuo controllo, quindi puoi consultarli, modificarli o eliminarli lì. Per i dati di un account Google utilizzato volontariamente, il referente competente è Google."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Modifiche alla presente informativa",
-      "body": "La presente informativa viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione attuale è disponibile nell'app e all'indirizzo indicato."
+      "body": "La presente informativa viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione attuale è disponibile all'indirizzo indicato."
     }
   ]
 }

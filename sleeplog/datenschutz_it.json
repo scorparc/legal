@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-11.1",
   "language": "it",
   "title": "Informativa sulla privacy",
   "app": "SleepLog",
-  "stand": "8 ottobre 2026",
+  "stand": "11 dicembre 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Titolare del trattamento",
-      "body": "Marc Neumann – indirizzo: vedi note legali: https://scorparc.github.io/legal/impressum_it.html\nE-mail: vardholt@gmail.com"
+      "body": "Marc Neumann – indirizzo: vedi note legali: https://legal.vardholt.com/impressum_it.html\nE-mail: vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -28,16 +28,21 @@
     },
     {
       "number": 5,
+      "heading": "Valutazione su Google Play",
+      "body": "Dopo la ventesima registrazione conclusa, l'app può aprire una sola volta la funzione di valutazione fornita da Google Play. È Google Play a decidere se la finestra compare. L'app non le trasmette dati del diario né dati sui bambini. Localmente viene salvato solo che la richiesta è già stata fatta."
+    },
+    {
+      "number": 6,
       "heading": "Recuperi GitHub, link esterni e assenza di analisi",
       "body": "L'app carica i testi legali prima da una cache locale e poi dai file JSON inclusi. In background tenta di aggiornare note legali e informativa per tutte le lingue supportate da raw.githubusercontent.com/scorparc/legal. Un tentativo di sincronizzazione avviene al massimo ogni 24 ore, anche dopo un tentativo non riuscito; dopo errori di rete, HTTP o JSON, cache e fallback restano validi ed è possibile un tentativo successivo. L'indirizzo IP è trasmesso tecnicamente a GitHub, non i dati di registro, minori o utilizzo. Può esservi caricata anche una lista di altre app. Un tap può aprire GitHub Pages, il sito metodologico del Kinderspital Zürich o pagine dello store; si applicano le regole di ciascun servizio. Non sono configurati servizi di analisi, pubblicità, segnalazione crash o tracciamento. Non esiste un backup cloud automatico; backup e trasferimenti Android sono disabilitati. La base giuridica del recupero GitHub è il nostro legittimo interesse a informazioni obbligatorie aggiornate (art. 6, par. 1, lett. f GDPR)."
     },
     {
-      "number": 6,
+      "number": 7,
       "heading": "Cancellazione e diritti",
       "body": "Puoi cancellare voci o profili di bambini nell'app e rimuovere i dati locali nelle impostazioni del dispositivo. Il GDPR ti riconosce in particolare i diritti di accesso, rettifica, cancellazione, limitazione, portabilità e opposizione, nonché il diritto di reclamo a un'autorità di controllo. Se i dati sono solo sul dispositivo, puoi consultarli, modificarli o cancellarli. Google è il contatto competente per dati trattati nell'ambito di un acquisto. Questa informativa è aggiornata quando cambiano funzioni, servizi o trattamenti; la versione attuale è disponibile nell'app e, se vuoi, nel browser nella lingua scelta."
     },
     {
-      "number": 7,
+      "number": 8,
       "heading": "Blocco facoltativo dell'app",
       "body": "Il blocco gratuito su Android usa PIN, sequenza o password del dispositivo. Android verifica la credenziale; SleepLog riceve solo il risultato, non la credenziale. L'impostazione è salvata localmente. L'app si blocca quando viene lasciata e al riavvio. Quando attivo, il contenuto è protetto nelle acquisizioni dello schermo e nella panoramica delle app recenti. È un blocco di accesso, non una crittografia aggiuntiva del database o dei file esportati. È necessario un blocco schermo sicuro."
     }

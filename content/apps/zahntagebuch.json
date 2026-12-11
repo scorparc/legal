@@ -3,34 +3,34 @@
   "kind": "app",
   "documents": {
     "de": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Datenschutzerklärung",
-      "stand": "8. Oktober 2026"
+      "stand": "11. Dezember 2026"
     },
     "en": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Privacy Policy",
-      "stand": "8 October 2026"
+      "stand": "11 December 2026"
     },
     "es": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Política de privacidad",
-      "stand": "8 de octubre de 2026"
+      "stand": "11 de diciembre de 2026"
     },
     "fr": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Politique de confidentialité",
-      "stand": "8 octobre 2026"
+      "stand": "11 décembre 2026"
     },
     "it": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Informativa sulla privacy",
-      "stand": "8 ottobre 2026"
+      "stand": "11 dicembre 2026"
     },
     "pt": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Política de privacidade",
-      "stand": "8 de outubro de 2026"
+      "stand": "11 de dezembro de 2026"
     }
   },
   "sections": [
@@ -38,27 +38,27 @@
     {
       "de": {
         "heading": "Grundprinzip: lokale Speicherung und optionale Übertragungen",
-        "body": "ZahnTagebuch ist eine Offline-App zur Dokumentation von Milchzähnen und Zahnwechsel. Namen und Geburtsdaten der Kinder, Profilfotos, Zahnereignisse mit Datum, Notizen, optionale Zahnfee-Beträge, Zahnfotos und Erinnerungen werden zunächst lokal gespeichert. Es ist kein Nutzerkonto erforderlich. Nur wenn du eine lokale Sicherungsdatei über den System-Teilen-Dialog teilst oder ein Google-Drive-Backup bewusst auslöst, verlassen diese Daten das Gerät. Die Einträge können personenbezogene und gesundheitsnahe Informationen über Kinder enthalten."
+        "body": "ZahnTagebuch ist eine Offline-App zur Dokumentation von Milchzähnen und Zahnwechsel. Namen und Geburtsdaten der Kinder, Profilfotos, Zahnereignisse mit Datum, Notizen, optionale Zahnfee-Beträge, Zahnfotos und Erinnerungen werden zunächst lokal gespeichert. Es ist kein Nutzerkonto erforderlich. Diese Daten verlassen das Gerät nur, wenn du eine lokale Sicherungsdatei über den System-Teilen-Dialog teilst oder das Google-Drive-Backup nutzt. Das Drive-Backup kann je nach App-Version auch automatisch beim App-Start laufen (siehe „Lokale Sicherung, Teilen und Google Drive“). Die Einträge können personenbezogene und gesundheitsnahe Informationen über Kinder enthalten."
       },
       "en": {
         "heading": "Core principle: local storage and optional transfers",
-        "body": "ZahnTagebuch is an offline app for documenting baby teeth and the change of teeth. Children's names and birth dates, profile photos, dated tooth events, notes, optional tooth-fairy amounts, tooth photos and reminders are initially stored locally. No user account is required. Data leaves the device only when you share a local backup through the system share dialog or explicitly start a Google Drive backup. Entries may contain personal and health-related information about children."
+        "body": "ZahnTagebuch is an offline app for documenting baby teeth and the change of teeth. Children's names and birth dates, profile photos, dated tooth events, notes, optional tooth-fairy amounts, tooth photos and reminders are initially stored locally. No user account is required. This data leaves the device only when you share a local backup through the system share dialog or use the Google Drive backup. Depending on the app version, the Drive backup can also run automatically when the app starts (see “Local backup, sharing and Google Drive”). Entries may contain personal and health-related information about children."
       },
       "es": {
         "heading": "Principio básico: almacenamiento local y transferencias opcionales",
-        "body": "ZahnTagebuch es una aplicación sin conexión para documentar los dientes de leche y el cambio dental. Los nombres y fechas de nacimiento de los niños, fotos de perfil, eventos dentales con fecha, notas, cantidades opcionales del ratoncito Pérez, fotos dentales y recordatorios se guardan inicialmente de forma local. No se necesita una cuenta. Los datos solo salen del dispositivo cuando compartes una copia local mediante el diálogo del sistema o inicias conscientemente una copia en Google Drive. Las entradas pueden contener información personal y relacionada con la salud de los niños."
+        "body": "ZahnTagebuch es una aplicación sin conexión para documentar los dientes de leche y el cambio dental. Los nombres y fechas de nacimiento de los niños, fotos de perfil, eventos dentales con fecha, notas, cantidades opcionales del ratoncito Pérez, fotos dentales y recordatorios se guardan inicialmente de forma local. No se necesita una cuenta. Estos datos solo salen del dispositivo cuando compartes una copia local mediante el diálogo del sistema o utilizas la copia en Google Drive. Según la versión de la aplicación, la copia en Drive también puede ejecutarse automáticamente al iniciar la aplicación (véase «Copia local, uso compartido y Google Drive»). Las entradas pueden contener información personal y relacionada con la salud de los niños."
       },
       "fr": {
         "heading": "Principe de base : stockage local et transferts facultatifs",
-        "body": "ZahnTagebuch est une application hors ligne destinée à documenter les dents de lait et le changement de dentition. Les noms et dates de naissance des enfants, photos de profil, événements dentaires datés, notes, montants facultatifs de la petite souris, photos dentaires et rappels sont d'abord conservés en local. Aucun compte n'est nécessaire. Les données ne quittent l'appareil que lorsque tu partages une sauvegarde locale via la boîte de dialogue système ou que tu lances volontairement une sauvegarde Google Drive. Les saisies peuvent contenir des informations personnelles et liées à la santé des enfants."
+        "body": "ZahnTagebuch est une application hors ligne destinée à documenter les dents de lait et le changement de dentition. Les noms et dates de naissance des enfants, photos de profil, événements dentaires datés, notes, montants facultatifs de la petite souris, photos dentaires et rappels sont d'abord conservés en local. Aucun compte n'est nécessaire. Ces données ne quittent l'appareil que lorsque tu partages une sauvegarde locale via la boîte de dialogue système ou que tu utilises la sauvegarde Google Drive. Selon la version de l'application, la sauvegarde Drive peut aussi s'exécuter automatiquement au démarrage de l'application (voir « Sauvegarde locale, partage et Google Drive »). Les saisies peuvent contenir des informations personnelles et liées à la santé des enfants."
       },
       "it": {
         "heading": "Principio di base: archiviazione locale e trasferimenti facoltativi",
-        "body": "ZahnTagebuch è un'app offline per documentare i denti da latte e il cambio della dentizione. Nomi e date di nascita dei bambini, foto del profilo, eventi dentali datati, note, importi facoltativi della fatina dei denti, foto dentali e promemoria vengono inizialmente salvati in locale. Non è necessario alcun account. I dati lasciano il dispositivo solo quando condividi un backup locale tramite il dialogo di sistema o avvii consapevolmente un backup Google Drive. Le registrazioni possono contenere informazioni personali e relative alla salute dei bambini."
+        "body": "ZahnTagebuch è un'app offline per documentare i denti da latte e il cambio della dentizione. Nomi e date di nascita dei bambini, foto del profilo, eventi dentali datati, note, importi facoltativi della fatina dei denti, foto dentali e promemoria vengono inizialmente salvati in locale. Non è necessario alcun account. Questi dati lasciano il dispositivo solo quando condividi un backup locale tramite il dialogo di sistema o utilizzi il backup Google Drive. A seconda della versione dell'app, il backup Drive può essere eseguito anche automaticamente all'avvio dell'app (vedi «Backup locale, condivisione e Google Drive»). Le registrazioni possono contenere informazioni personali e relative alla salute dei bambini."
       },
       "pt": {
         "heading": "Princípio fundamental: armazenamento local e transferências opcionais",
-        "body": "ZahnTagebuch é uma aplicação offline para documentar os dentes de leite e a mudança da dentição. Nomes e datas de nascimento das crianças, fotografias de perfil, eventos dentários com data, notas, valores opcionais da fada dos dentes, fotografias dentárias e lembretes são inicialmente guardados localmente. Não é necessária uma conta. Os dados só saem do dispositivo quando partilhas uma cópia local através do diálogo do sistema ou inicias conscientemente uma cópia no Google Drive. Os registos podem conter informações pessoais e relacionadas com a saúde das crianças."
+        "body": "ZahnTagebuch é uma aplicação offline para documentar os dentes de leite e a mudança da dentição. Nomes e datas de nascimento das crianças, fotografias de perfil, eventos dentários com data, notas, valores opcionais da fada dos dentes, fotografias dentárias e lembretes são inicialmente guardados localmente. Não é necessária uma conta. Estes dados só saem do dispositivo quando partilhas uma cópia local através do diálogo do sistema ou utilizas a cópia no Google Drive. Consoante a versão da aplicação, a cópia no Drive também pode ser executada automaticamente no arranque da aplicação (ver «Cópia local, partilha e Google Drive»). Os registos podem conter informações pessoais e relacionadas com a saúde das crianças."
       }
     },
     "photos",
@@ -66,105 +66,131 @@
     {
       "de": {
         "heading": "Lokale Sicherung, Teilen und Google Drive",
-        "body": "Du kannst deine Daten einschließlich Fotos als lokale Sicherungsdatei exportieren und importieren oder das Zahnschema als Bild erzeugen. Eine Weitergabe erfolgt nur über den von dir aktiv geöffneten System-Teilen-Dialog. Wenn du ein Google-Drive-Backup bewusst auslöst, werden die Daten in den versteckten, app-eigenen Bereich (appDataFolder) deines Google-Drive-Kontos übertragen. Die App erhält keinen Zugriff auf andere Drive-Dateien. Das Drive-Backup kannst du jederzeit in der App löschen."
+        "body": "Du kannst deine Daten einschließlich Fotos als lokale Sicherungsdatei exportieren und importieren oder das Zahnschema als Bild erzeugen. Eine Weitergabe erfolgt nur über den von dir aktiv geöffneten System-Teilen-Dialog.\nDas Google-Drive-Backup ist eine Pro-Funktion. Dabei werden deine Daten, auch die Angaben zu deinen Kindern und die Fotos, in den versteckten, app-eigenen Bereich (appDataFolder) deines Google-Drive-Kontos übertragen. Die App erhält keinen Zugriff auf andere Drive-Dateien. Für das Backup meldest du dich mit deinem Google-Konto an; die App kann diese Anmeldung später ohne erneute Auswahl des Kontos wiederherstellen. Google verarbeitet dabei Konto- und Verbindungsdaten.\nBis einschließlich Version 1.0.3 lädt die App das Backup nach deiner ersten manuellen Drive-Sicherung beim App-Start automatisch und ohne Nachfrage erneut hoch, sobald die letzte Sicherung so alt wie das eingestellte Intervall ist (Standard 30 Tage, einstellbar von 1 bis 90 Tagen). Abschalten lässt sich das nicht. Auch ein gelöschtes Drive-Backup kann dadurch automatisch neu angelegt werden.\nAb Version 1.0.4 ist die automatische Drive-Sicherung ein Schalter, der standardmäßig ausgeschaltet ist. Löschst du das Drive-Backup in der App, wird sie wieder ausgeschaltet.\nDas Drive-Backup kannst du in der App löschen."
       },
       "en": {
         "heading": "Local backup, sharing and Google Drive",
-        "body": "You can export and import your data including photos as a local backup file or generate the tooth chart as an image. Sharing occurs only through the system share dialog that you actively open. When you explicitly start a Google Drive backup, the data is transferred to the hidden app-specific appDataFolder of your Google Drive account. The app cannot access other Drive files. You can delete the Drive backup in the app at any time."
+        "body": "You can export and import your data including photos as a local backup file or generate the tooth chart as an image. Sharing occurs only through the system share dialog that you actively open.\nThe Google Drive backup is a Pro feature. It transfers your data, including the information about your children and the photos, to the hidden app-specific appDataFolder of your Google Drive account. The app cannot access other Drive files. You sign in with your Google account for the backup; the app can later restore this sign-in without you selecting the account again. Google processes account and connection data in this context.\nUp to and including version 1.0.3, after your first manual Drive backup the app uploads the backup again automatically and without asking when it starts, as soon as the last backup is as old as the set interval (30 days by default, adjustable from 1 to 90 days). This cannot be switched off. As a result, a deleted Drive backup can also be created again automatically.\nFrom version 1.0.4, the automatic Drive backup is a switch that is off by default. If you delete the Drive backup in the app, it is switched off again.\nYou can delete the Drive backup in the app."
       },
       "es": {
         "heading": "Copia local, uso compartido y Google Drive",
-        "body": "Puedes exportar e importar tus datos, incluidas las fotos, como archivo de copia local o generar el esquema dental como imagen. Solo se comparte mediante el diálogo del sistema que abres activamente. Cuando inicias conscientemente una copia en Google Drive, los datos se transfieren al área oculta appDataFolder de tu cuenta de Google Drive. La aplicación no puede acceder a otros archivos de Drive. Puedes eliminar la copia de Drive en la aplicación en cualquier momento."
+        "body": "Puedes exportar e importar tus datos, incluidas las fotos, como archivo de copia local o generar el esquema dental como imagen. Solo se comparte mediante el diálogo del sistema que abres activamente.\nLa copia en Google Drive es una función Pro. Transfiere tus datos, incluida la información sobre tus hijos y las fotos, al área oculta appDataFolder de tu cuenta de Google Drive. La aplicación no puede acceder a otros archivos de Drive. Para la copia inicias sesión con tu cuenta de Google; la aplicación puede restablecer esa sesión más adelante sin que vuelvas a elegir la cuenta. Google trata en este proceso datos de la cuenta y de conexión.\nHasta la versión 1.0.3 inclusive, después de tu primera copia manual en Drive la aplicación vuelve a subir la copia automáticamente y sin preguntar al iniciarse, en cuanto la última copia alcanza la antigüedad del intervalo configurado (30 días por defecto, ajustable de 1 a 90 días). Esto no se puede desactivar. Por ello, una copia de Drive eliminada también puede volver a crearse automáticamente.\nA partir de la versión 1.0.4, la copia automática en Drive es un interruptor que está desactivado por defecto. Si eliminas la copia de Drive en la aplicación, vuelve a desactivarse.\nPuedes eliminar la copia de Drive en la aplicación."
       },
       "fr": {
         "heading": "Sauvegarde locale, partage et Google Drive",
-        "body": "Tu peux exporter et importer tes données, photos comprises, dans un fichier de sauvegarde local ou générer le schéma dentaire comme image. Le partage ne se fait que par la boîte de dialogue système que tu ouvres activement. Lorsque tu lances volontairement une sauvegarde Google Drive, les données sont transférées dans la zone masquée appDataFolder de ton compte Google Drive. L'application ne peut pas accéder aux autres fichiers Drive. Tu peux supprimer la sauvegarde Drive dans l'application à tout moment."
+        "body": "Tu peux exporter et importer tes données, photos comprises, dans un fichier de sauvegarde local ou générer le schéma dentaire comme image. Le partage ne se fait que par la boîte de dialogue système que tu ouvres activement.\nLa sauvegarde Google Drive est une fonction Pro. Elle transfère tes données, y compris les informations sur tes enfants et les photos, dans la zone masquée appDataFolder de ton compte Google Drive. L'application ne peut pas accéder aux autres fichiers Drive. Pour la sauvegarde, tu te connectes avec ton compte Google ; l'application peut ensuite rétablir cette connexion sans que tu choisisses à nouveau le compte. Google traite à cette occasion des données de compte et de connexion.\nJusqu'à la version 1.0.3 incluse, après ta première sauvegarde manuelle sur Drive, l'application envoie de nouveau la sauvegarde automatiquement et sans te le demander à son démarrage, dès que la dernière sauvegarde atteint l'âge de l'intervalle réglé (30 jours par défaut, réglable de 1 à 90 jours). Cela ne peut pas être désactivé. Une sauvegarde Drive supprimée peut ainsi aussi être recréée automatiquement.\nÀ partir de la version 1.0.4, la sauvegarde automatique sur Drive est un interrupteur désactivé par défaut. Si tu supprimes la sauvegarde Drive dans l'application, elle est de nouveau désactivée.\nTu peux supprimer la sauvegarde Drive dans l'application."
       },
       "it": {
         "heading": "Backup locale, condivisione e Google Drive",
-        "body": "Puoi esportare e importare i dati, comprese le foto, come file di backup locale o generare lo schema dentale come immagine. La condivisione avviene solo tramite il dialogo di sistema che apri attivamente. Quando avvii consapevolmente un backup Google Drive, i dati vengono trasferiti nell'area nascosta appDataFolder del tuo account Google Drive. L'app non può accedere ad altri file Drive. Puoi eliminare il backup Drive nell'app in qualsiasi momento."
+        "body": "Puoi esportare e importare i dati, comprese le foto, come file di backup locale o generare lo schema dentale come immagine. La condivisione avviene solo tramite il dialogo di sistema che apri attivamente.\nIl backup Google Drive è una funzione Pro. Trasferisce i tuoi dati, comprese le informazioni sui tuoi figli e le foto, nell'area nascosta appDataFolder del tuo account Google Drive. L'app non può accedere ad altri file Drive. Per il backup accedi con il tuo account Google; in seguito l'app può ripristinare l'accesso senza che tu scelga di nuovo l'account. In questo contesto Google tratta dati dell'account e di connessione.\nFino alla versione 1.0.3 compresa, dopo il tuo primo backup manuale su Drive l'app carica di nuovo il backup automaticamente e senza chiedere all'avvio, non appena l'ultimo backup ha raggiunto l'età dell'intervallo impostato (30 giorni per impostazione predefinita, regolabile da 1 a 90 giorni). Questa funzione non si può disattivare. Di conseguenza anche un backup Drive eliminato può essere ricreato automaticamente.\nDalla versione 1.0.4 il backup automatico su Drive è un interruttore disattivato per impostazione predefinita. Se elimini il backup Drive nell'app, viene disattivato di nuovo.\nPuoi eliminare il backup Drive nell'app."
       },
       "pt": {
         "heading": "Cópia local, partilha e Google Drive",
-        "body": "Podes exportar e importar os teus dados, incluindo fotografias, como ficheiro de cópia local ou gerar o esquema dentário como imagem. A partilha ocorre apenas através do diálogo do sistema que abres ativamente. Quando inicias conscientemente uma cópia no Google Drive, os dados são transferidos para a área oculta appDataFolder da tua conta Google Drive. A aplicação não pode aceder a outros ficheiros do Drive. Podes eliminar a cópia do Drive na aplicação a qualquer momento."
+        "body": "Podes exportar e importar os teus dados, incluindo fotografias, como ficheiro de cópia local ou gerar o esquema dentário como imagem. A partilha ocorre apenas através do diálogo do sistema que abres ativamente.\nA cópia no Google Drive é uma função Pro. Transfere os teus dados, incluindo as informações sobre as tuas crianças e as fotografias, para a área oculta appDataFolder da tua conta Google Drive. A aplicação não pode aceder a outros ficheiros do Drive. Para a cópia, inicias sessão com a tua conta Google; mais tarde, a aplicação pode restabelecer essa sessão sem que tenhas de escolher novamente a conta. A Google trata neste contexto dados da conta e de ligação.\nAté à versão 1.0.3, inclusive, depois da tua primeira cópia manual no Drive a aplicação volta a carregar a cópia automaticamente e sem perguntar no arranque, assim que a última cópia atingir a idade do intervalo definido (30 dias por predefinição, ajustável de 1 a 90 dias). Não é possível desativar. Por isso, uma cópia do Drive eliminada também pode voltar a ser criada automaticamente.\nA partir da versão 1.0.4, a cópia automática no Drive é um interruptor desativado por predefinição. Se eliminares a cópia do Drive na aplicação, volta a ser desativada.\nPodes eliminar a cópia do Drive na aplicação."
       }
     },
     {
       "de": {
         "heading": "Google Play: Kauf und Bewertung",
-        "body": "ZahnTagebuch Pro ist ein einmaliger In-App-Kauf. Google Play verarbeitet Zahlungs- und Kontodaten; die App speichert nur den Kaufstatus. Nach dem dritten erfassten Zahn kann die App einmalig die von Google Play bereitgestellte Bewertungsfunktion öffnen. Darüber übermittelt die App keine Zahn-, Profil- oder Backupdaten."
+        "body": "ZahnTagebuch Pro ist ein einmaliger In-App-Kauf. Google Play verarbeitet Zahlungs- und Kontodaten; die App speichert nur den Kaufstatus. Sind mindestens zwei Zähne erfasst, kann die App nach einer Eingabe die von Google Play bereitgestellte Bewertungsfunktion öffnen, höchstens alle 120 Tage. Ob der Dialog tatsächlich erscheint, entscheidet Google Play. Lokal gespeichert wird dafür der Zeitpunkt der letzten Anfrage. Tippst du in den Einstellungen auf „App bewerten“, öffnet sich die Seite der App in Google Play. Darüber übermittelt die App keine Zahn-, Profil- oder Backupdaten."
       },
       "en": {
         "heading": "Google Play: purchase and review",
-        "body": "ZahnTagebuch Pro is a one-time in-app purchase. Google Play processes payment and account data; the app stores only the purchase status. After the third recorded tooth, the app may open the review feature provided by Google Play once. The app does not transmit tooth, profile or backup data through it."
+        "body": "ZahnTagebuch Pro is a one-time in-app purchase. Google Play processes payment and account data; the app stores only the purchase status. Once at least two teeth are recorded, the app may open the review feature provided by Google Play after an entry, at most once every 120 days. Google Play decides whether the dialog actually appears. The time of the last request is stored locally for this. Tapping “Rate the app” in the settings opens the app's page on Google Play. The app does not transmit tooth, profile or backup data through it."
       },
       "es": {
         "heading": "Google Play: compra y valoración",
-        "body": "ZahnTagebuch Pro es una compra única dentro de la aplicación. Google Play trata los datos de pago y de la cuenta; la aplicación solo guarda el estado de la compra. Tras el tercer diente registrado, la aplicación puede abrir una vez la función de valoración proporcionada por Google Play. La aplicación no transmite datos dentales, de perfiles ni de copias mediante ella."
+        "body": "ZahnTagebuch Pro es una compra única dentro de la aplicación. Google Play trata los datos de pago y de la cuenta; la aplicación solo guarda el estado de la compra. Cuando hay al menos dos dientes registrados, la aplicación puede abrir tras una entrada la función de valoración proporcionada por Google Play, como máximo una vez cada 120 días. Google Play decide si el diálogo aparece realmente. Para ello se guarda localmente el momento de la última solicitud. Si tocas la opción de valorar la aplicación en los ajustes, se abre la página de la aplicación en Google Play. La aplicación no transmite datos dentales, de perfiles ni de copias mediante ella."
       },
       "fr": {
         "heading": "Google Play : achat et évaluation",
-        "body": "ZahnTagebuch Pro est un achat intégré unique. Google Play traite les données de paiement et du compte ; l'application ne conserve que le statut de l'achat. Après la troisième dent enregistrée, l'application peut ouvrir une fois la fonction d'évaluation fournie par Google Play. L'application ne transmet aucune donnée dentaire, de profil ou de sauvegarde par cette fonction."
+        "body": "ZahnTagebuch Pro est un achat intégré unique. Google Play traite les données de paiement et du compte ; l'application ne conserve que le statut de l'achat. Dès qu'au moins deux dents sont enregistrées, l'application peut ouvrir après une saisie la fonction d'évaluation fournie par Google Play, au maximum une fois tous les 120 jours. Google Play décide si la boîte de dialogue s'affiche réellement. La date de la dernière demande est enregistrée localement à cette fin. Si tu touches l'option d'évaluation de l'application dans les paramètres, la page de l'application s'ouvre sur Google Play. L'application ne transmet aucune donnée dentaire, de profil ou de sauvegarde par cette fonction."
       },
       "it": {
         "heading": "Google Play: acquisto e valutazione",
-        "body": "ZahnTagebuch Pro è un acquisto in-app una tantum. Google Play tratta i dati di pagamento e dell'account; l'app memorizza solo lo stato dell'acquisto. Dopo il terzo dente registrato, l'app può aprire una volta la funzione di valutazione fornita da Google Play. L'app non trasmette dati dentali, di profilo o di backup tramite tale funzione."
+        "body": "ZahnTagebuch Pro è un acquisto in-app una tantum. Google Play tratta i dati di pagamento e dell'account; l'app memorizza solo lo stato dell'acquisto. Quando sono registrati almeno due denti, l'app può aprire dopo un inserimento la funzione di valutazione fornita da Google Play, al massimo una volta ogni 120 giorni. È Google Play a decidere se la finestra compare davvero. A tal fine viene salvato localmente il momento dell'ultima richiesta. Se tocchi la voce per valutare l'app nelle impostazioni, si apre la pagina dell'app su Google Play. L'app non trasmette dati dentali, di profilo o di backup tramite tale funzione."
       },
       "pt": {
         "heading": "Google Play: compra e avaliação",
-        "body": "ZahnTagebuch Pro é uma compra única na aplicação. O Google Play trata os dados de pagamento e da conta; a aplicação guarda apenas o estado da compra. Após o terceiro dente registado, a aplicação pode abrir uma vez a função de avaliação fornecida pelo Google Play. A aplicação não transmite dados dentários, de perfil ou de cópia através dessa função."
+        "body": "ZahnTagebuch Pro é uma compra única na aplicação. O Google Play trata os dados de pagamento e da conta; a aplicação guarda apenas o estado da compra. Quando estiverem registados pelo menos dois dentes, a aplicação pode abrir, após um registo, a função de avaliação fornecida pelo Google Play, no máximo uma vez a cada 120 dias. É o Google Play que decide se a janela aparece de facto. Para isso, é guardado localmente o momento do último pedido. Se tocares na opção para avaliar a aplicação nas definições, abre-se a página da aplicação no Google Play. A aplicação não transmite dados dentários, de perfil ou de cópia através dessa função."
       }
     },
     {
       "de": {
         "heading": "Datenlöschung",
-        "body": "Lösche einzelne Einträge oder Kinderprofile in der App. Alle lokalen Daten entfernst du durch Deinstallation oder über \"Speicher löschen\" in Android. Ein Drive-Backup löschst du in der App oder in deinem Google-Konto."
+        "body": "Lösche einzelne Einträge oder Kinderprofile in der App. Ein gelöschtes Kinderprofil bleibt zunächst 30 Tage vollständig im Papierkorb gespeichert. Dort kannst du es wiederherstellen oder sofort endgültig löschen; nach 30 Tagen löscht die App es beim nächsten Start endgültig. Profile im Papierkorb sind nicht Teil eines Backups. Alle lokalen Daten entfernst du durch Deinstallation oder über \"Speicher löschen\" in Android. Ein Drive-Backup löschst du in der App oder in deinem Google-Konto."
       },
       "en": {
         "heading": "Deleting data",
-        "body": "Delete individual entries or child profiles in the app. Remove all local data by uninstalling the app or using Android's Clear storage option. Delete a Drive backup in the app or in your Google account."
+        "body": "Delete individual entries or child profiles in the app. A deleted child profile first remains stored in full in the trash for 30 days. There you can restore it or delete it permanently right away; after 30 days the app deletes it permanently at its next start. Profiles in the trash are not part of a backup. Remove all local data by uninstalling the app or using Android's Clear storage option. Delete a Drive backup in the app or in your Google account."
       },
       "es": {
         "heading": "Eliminación de datos",
-        "body": "Elimina entradas individuales o perfiles de niños en la aplicación. Elimina todos los datos locales desinstalando la aplicación o usando la opción de borrar almacenamiento de Android. Elimina una copia de Drive en la aplicación o en tu cuenta de Google."
+        "body": "Elimina entradas individuales o perfiles de niños en la aplicación. Un perfil de niño eliminado permanece primero guardado por completo en la papelera durante 30 días. Allí puedes restaurarlo o eliminarlo definitivamente de inmediato; pasados 30 días, la aplicación lo elimina definitivamente en el siguiente inicio. Los perfiles de la papelera no forman parte de las copias de seguridad. Elimina todos los datos locales desinstalando la aplicación o usando la opción de borrar almacenamiento de Android. Elimina una copia de Drive en la aplicación o en tu cuenta de Google."
       },
       "fr": {
         "heading": "Suppression des données",
-        "body": "Supprime les entrées ou profils d'enfants individuels dans l'application. Supprime toutes les données locales en désinstallant l'application ou via l'effacement du stockage Android. Supprime une sauvegarde Drive dans l'application ou dans ton compte Google."
+        "body": "Supprime les entrées ou profils d'enfants individuels dans l'application. Un profil d'enfant supprimé reste d'abord entièrement conservé dans la corbeille pendant 30 jours. Tu peux l'y restaurer ou le supprimer définitivement tout de suite ; après 30 jours, l'application le supprime définitivement au démarrage suivant. Les profils de la corbeille ne font pas partie des sauvegardes. Supprime toutes les données locales en désinstallant l'application ou via l'effacement du stockage Android. Supprime une sauvegarde Drive dans l'application ou dans ton compte Google."
       },
       "it": {
         "heading": "Cancellazione dei dati",
-        "body": "Elimina singole registrazioni o profili dei bambini nell'app. Rimuovi tutti i dati locali disinstallando l'app o usando l'opzione per cancellare lo spazio di archiviazione di Android. Elimina un backup Drive nell'app o nel tuo account Google."
+        "body": "Elimina singole registrazioni o profili dei bambini nell'app. Un profilo bambino eliminato resta dapprima salvato per intero nel cestino per 30 giorni. Lì puoi ripristinarlo o eliminarlo subito in modo definitivo; trascorsi 30 giorni, l'app lo elimina definitivamente all'avvio successivo. I profili nel cestino non fanno parte dei backup. Rimuovi tutti i dati locali disinstallando l'app o usando l'opzione per cancellare lo spazio di archiviazione di Android. Elimina un backup Drive nell'app o nel tuo account Google."
       },
       "pt": {
         "heading": "Eliminação de dados",
-        "body": "Elimina registos individuais ou perfis de crianças na aplicação. Remove todos os dados locais desinstalando a aplicação ou usando a opção de limpar o armazenamento do Android. Elimina uma cópia do Drive na aplicação ou na tua conta Google."
+        "body": "Elimina registos individuais ou perfis de crianças na aplicação. Um perfil de criança eliminado fica primeiro guardado na íntegra no lixo durante 30 dias. Aí podes restaurá-lo ou eliminá-lo de imediato definitivamente; passados 30 dias, a aplicação elimina-o definitivamente no arranque seguinte. Os perfis no lixo não fazem parte das cópias de segurança. Remove todos os dados locais desinstalando a aplicação ou usando a opção de limpar o armazenamento do Android. Elimina uma cópia do Drive na aplicação ou na tua conta Google."
+      }
+    },
+    {
+      "de": {
+        "heading": "Optionale App-Sperre",
+        "body": "Du kannst eine App-Sperre einschalten und die App dann per Fingerabdruck, Gesicht oder Geräte-PIN entsperren. Die Prüfung übernimmt Android; die App erhält nur das Ergebnis, keine biometrischen Daten und keine PIN. Lokal gespeichert wird, ob die Sperre eingeschaltet ist."
+      },
+      "en": {
+        "heading": "Optional app lock",
+        "body": "You can switch on an app lock and then unlock the app with your fingerprint, face or device PIN. Android performs the check; the app receives only the result, no biometric data and no PIN. Whether the lock is switched on is stored locally."
+      },
+      "es": {
+        "heading": "Bloqueo opcional de la aplicación",
+        "body": "Puedes activar un bloqueo y desbloquear la aplicación con huella dactilar, rostro o el PIN del dispositivo. Android realiza la comprobación; la aplicación solo recibe el resultado, ni datos biométricos ni el PIN. Se guarda localmente si el bloqueo está activado."
+      },
+      "fr": {
+        "heading": "Verrouillage facultatif de l'application",
+        "body": "Tu peux activer un verrouillage et déverrouiller ensuite l'application par empreinte digitale, reconnaissance faciale ou code de l'appareil. Android effectue la vérification ; l'application ne reçoit que le résultat, ni données biométriques ni code. Il est enregistré localement si le verrouillage est activé."
+      },
+      "it": {
+        "heading": "Blocco app facoltativo",
+        "body": "Puoi attivare un blocco e poi sbloccare l'app con impronta digitale, volto o PIN del dispositivo. La verifica è eseguita da Android; l'app riceve solo il risultato, né dati biometrici né il PIN. Viene salvato localmente se il blocco è attivo."
+      },
+      "pt": {
+        "heading": "Bloqueio opcional da aplicação",
+        "body": "Podes ativar um bloqueio e desbloquear a aplicação com impressão digital, rosto ou PIN do dispositivo. A verificação é feita pelo Android; a aplicação recebe apenas o resultado, nem dados biométricos nem o PIN. Fica guardado localmente se o bloqueio está ativo."
       }
     },
     {
       "de": {
         "heading": "Hinweise auf weitere Apps",
-        "body": "In den Einstellungen kann ein Bereich „Weitere Apps“ erscheinen. Die dafür verwendete Liste wird zusammen mit den Rechtstexten aus demselben öffentlichen Repository geladen, höchstens einmal alle 24 Stunden; es gilt derselbe Hinweis zur IP-Adresse wie beim Abruf der Rechtstexte. Es werden keine Angaben über dich, deine Kinder oder deren Zähne übertragen, und die Liste wird nicht personalisiert. Öffnest du einen Eintrag, wird der Google-Play-Store aufgerufen; dafür ist Google eigenständig verantwortlich. Rechtsgrundlage ist unser berechtigtes Interesse an der Information über eigene Apps (Art. 6 Abs. 1 lit. f DSGVO)."
+        "body": "In den Einstellungen kann ein Bereich „Weitere Apps“ erscheinen. Die dafür verwendete Liste wird zusammen mit den Rechtstexten aus demselben öffentlichen Repository geladen, normalerweise höchstens einmal alle 24 Stunden (nach einem fehlgeschlagenen Versuch auch früher); es gilt derselbe Hinweis zur IP-Adresse wie beim Abruf der Rechtstexte. Es werden keine Angaben über dich, deine Kinder oder deren Zähne übertragen, und die Liste wird nicht personalisiert. Öffnest du einen Eintrag, wird der Google-Play-Store aufgerufen; dafür ist Google eigenständig verantwortlich. Rechtsgrundlage ist unser berechtigtes Interesse an der Information über eigene Apps (Art. 6 Abs. 1 lit. f DSGVO)."
       },
       "en": {
         "heading": "References to other apps",
-        "body": "Settings may show a \"More apps\" area. The list used for it is fetched together with the legal texts from the same public repository, at most once every 24 hours; the same note about your IP address applies as for fetching the legal texts. No information about you, your children or their teeth is transmitted, and the list is not personalised. Opening an entry launches the Google Play Store, for which Google is independently responsible. The legal basis is our legitimate interest in informing you about our own apps (Art. 6(1)(f) GDPR)."
+        "body": "Settings may show a \"More apps\" area. The list used for it is fetched together with the legal texts from the same public repository, normally at most once every 24 hours (earlier after a failed attempt); the same note about your IP address applies as for fetching the legal texts. No information about you, your children or their teeth is transmitted, and the list is not personalised. Opening an entry launches the Google Play Store, for which Google is independently responsible. The legal basis is our legitimate interest in informing you about our own apps (Art. 6(1)(f) GDPR)."
       },
       "es": {
         "heading": "Referencias a otras aplicaciones",
-        "body": "En los ajustes puede aparecer una sección «Más aplicaciones». La lista utilizada se descarga junto con los textos legales desde el mismo repositorio público, como máximo una vez cada 24 horas; se aplica la misma indicación sobre tu dirección IP que en la descarga de los textos legales. No se transmite ningún dato sobre ti, tus hijos ni sus dientes, y la lista no está personalizada. Si abres una entrada, se inicia Google Play Store, del que Google es responsable de forma independiente. La base jurídica es nuestro interés legítimo en informar sobre nuestras propias aplicaciones (art. 6(1)(f) RGPD)."
+        "body": "En los ajustes puede aparecer una sección «Más aplicaciones». La lista utilizada se descarga junto con los textos legales desde el mismo repositorio público, normalmente como máximo una vez cada 24 horas (antes, tras un intento fallido); se aplica la misma indicación sobre tu dirección IP que en la descarga de los textos legales. No se transmite ningún dato sobre ti, tus hijos ni sus dientes, y la lista no está personalizada. Si abres una entrada, se inicia Google Play Store, del que Google es responsable de forma independiente. La base jurídica es nuestro interés legítimo en informar sobre nuestras propias aplicaciones (art. 6(1)(f) RGPD)."
       },
       "fr": {
         "heading": "Références à d'autres applications",
-        "body": "Les paramètres peuvent afficher une rubrique « Autres applications ». La liste utilisée est téléchargée avec les textes juridiques depuis le même dépôt public, au maximum une fois toutes les 24 heures ; la même remarque concernant ton adresse IP s'applique que pour le téléchargement des textes juridiques. Aucune information te concernant, concernant tes enfants ou leurs dents n'est transmise, et la liste n'est pas personnalisée. L'ouverture d'une entrée lance le Google Play Store, dont Google est responsable de manière indépendante. La base légale est notre intérêt légitime à informer sur nos propres applications (art. 6, § 1, point f, RGPD)."
+        "body": "Les paramètres peuvent afficher une rubrique « Autres applications ». La liste utilisée est téléchargée avec les textes juridiques depuis le même dépôt public, normalement au maximum une fois toutes les 24 heures (plus tôt après une tentative échouée) ; la même remarque concernant ton adresse IP s'applique que pour le téléchargement des textes juridiques. Aucune information te concernant, concernant tes enfants ou leurs dents n'est transmise, et la liste n'est pas personnalisée. L'ouverture d'une entrée lance le Google Play Store, dont Google est responsable de manière indépendante. La base légale est notre intérêt légitime à informer sur nos propres applications (art. 6, § 1, point f, RGPD)."
       },
       "it": {
         "heading": "Riferimenti ad altre app",
-        "body": "Nelle impostazioni può comparire una sezione \"Altre app\". L'elenco utilizzato viene scaricato insieme ai testi legali dallo stesso repository pubblico, al massimo una volta ogni 24 ore; vale la stessa indicazione sull'indirizzo IP prevista per il recupero dei testi legali. Non vengono trasmessi dati su di te, sui tuoi figli o sui loro denti e l'elenco non è personalizzato. Aprendo una voce si avvia il Google Play Store, di cui Google è titolare autonomo. La base giuridica è il nostro legittimo interesse a informare sulle nostre app (art. 6, par. 1, lett. f, GDPR)."
+        "body": "Nelle impostazioni può comparire una sezione \"Altre app\". L'elenco utilizzato viene scaricato insieme ai testi legali dallo stesso repository pubblico, di norma al massimo una volta ogni 24 ore (prima, dopo un tentativo non riuscito); vale la stessa indicazione sull'indirizzo IP prevista per il recupero dei testi legali. Non vengono trasmessi dati su di te, sui tuoi figli o sui loro denti e l'elenco non è personalizzato. Aprendo una voce si avvia il Google Play Store, di cui Google è titolare autonomo. La base giuridica è il nostro legittimo interesse a informare sulle nostre app (art. 6, par. 1, lett. f, GDPR)."
       },
       "pt": {
         "heading": "Referências a outras aplicações",
-        "body": "Nas definições pode surgir uma secção «Mais aplicações». A lista utilizada é transferida juntamente com os textos legais a partir do mesmo repositório público, no máximo uma vez a cada 24 horas; aplica-se a mesma indicação sobre o teu endereço IP que na transferência dos textos legais. Não são transmitidos dados sobre ti, as tuas crianças nem os seus dentes e a lista não é personalizada. Ao abrires uma entrada, é iniciada a Google Play Store, pela qual a Google é responsável de forma independente. A base jurídica é o nosso interesse legítimo em informar sobre as nossas aplicações (art. 6.º, n.º 1, al. f), RGPD)."
+        "body": "Nas definições pode surgir uma secção «Mais aplicações». A lista utilizada é transferida juntamente com os textos legais a partir do mesmo repositório público, normalmente no máximo uma vez a cada 24 horas (mais cedo após uma tentativa falhada); aplica-se a mesma indicação sobre o teu endereço IP que na transferência dos textos legais. Não são transmitidos dados sobre ti, as tuas crianças nem os seus dentes e a lista não é personalizada. Ao abrires uma entrada, é iniciada a Google Play Store, pela qual a Google é responsável de forma independente. A base jurídica é o nosso interesse legítimo em informar sobre as nossas aplicações (art. 6.º, n.º 1, al. f), RGPD)."
       }
     },
     "legal-sync",

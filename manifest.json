@@ -1,13 +1,24 @@
 {
   "schemaVersion": 1,
   "appVersions": {
-    "sleeplog": "2026-09-16.1",
-    "switchrush": "2026-10-03.1",
-    "arrowescape": "2026-10-03.2",
-    "levelcamp": "2026-10-30.1"
+    "bonsafe": "2026-12-11.1",
+    "scootkeeper": "2026-12-11.1",
+    "plakettenalarm": "2026-12-11.1",
+    "zahntagebuch": "2026-12-11.1",
+    "babylog": "2026-12-11.1",
+    "familybash": "2026-12-11.1",
+    "nametrends": "2026-12-11.1",
+    "scootrules": "2026-12-11.1",
+    "sleeplog": "2026-12-11.1",
+    "switchrush": "2026-12-11.1",
+    "arrowescape": "2026-12-11.1",
+    "levelcamp": "2026-12-11.1",
+    "concretecalc": "2026-12-11.1",
+    "papersnap": "2026-12-11.1",
+    "baupilot": "2026-12-11.1"
   },
-  "version": "2026-08-08.3",
-  "effective": "2026-08-08",
+  "version": "2026-12-11.1",
+  "effective": "2026-12-11",
   "languages": [
     "de",
     "en",
@@ -27,15 +38,18 @@
     "nametrends": "nametrends/datenschutz.json",
     "scootrules": "scootrules/datenschutz.json",
     "sleeplog": "sleeplog/datenschutz.json",
-    "snackblocker": "snackblocker/datenschutz.json",
     "switchrush": "switchrush/datenschutz.json",
     "arrowescape": "arrowescape/datenschutz.json",
-    "levelcamp": "levelcamp/datenschutz.json"
+    "levelcamp": "levelcamp/datenschutz.json",
+    "concretecalc": "concretecalc/datenschutz.json",
+    "papersnap": "papersnap/datenschutz.json",
+    "baupilot": "baupilot/datenschutz.json",
+    "kidcento": "kidcento/de/privacy.json"
   },
   "sync": {
     "intervalHours": 24,
     "source": "https://raw.githubusercontent.com/scorparc/legal/main",
-    "publicBase": "https://scorparc.github.io/legal"
+    "publicBase": "https://legal.vardholt.com"
   },
   "notes": [
     "JSON is the canonical in-app representation; HTML is generated from the same data.",

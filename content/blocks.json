@@ -2,53 +2,53 @@
   "controller": {
     "de": {
       "heading": "Verantwortlicher",
-      "body": "Marc Neumann – Anschrift siehe Impressum: https://scorparc.github.io/legal/impressum.html\nE-Mail: vardholt@gmail.com"
+      "body": "Marc Neumann – Anschrift siehe Impressum: https://legal.vardholt.com/impressum.html\nE-Mail: vardholt@gmail.com"
     },
     "en": {
       "heading": "Controller",
-      "body": "Marc Neumann – postal address: see legal notice: https://scorparc.github.io/legal/impressum_en.html\nEmail: vardholt@gmail.com"
+      "body": "Marc Neumann – postal address: see legal notice: https://legal.vardholt.com/impressum_en.html\nEmail: vardholt@gmail.com"
     },
     "es": {
       "heading": "Responsable del tratamiento",
-      "body": "Marc Neumann – dirección: véase el aviso legal: https://scorparc.github.io/legal/impressum_es.html\nCorreo electrónico: vardholt@gmail.com"
+      "body": "Marc Neumann – dirección: véase el aviso legal: https://legal.vardholt.com/impressum_es.html\nCorreo electrónico: vardholt@gmail.com"
     },
     "fr": {
       "heading": "Responsable du traitement",
-      "body": "Marc Neumann – adresse : voir les mentions légales : https://scorparc.github.io/legal/impressum_fr.html\nE-mail : vardholt@gmail.com"
+      "body": "Marc Neumann – adresse : voir les mentions légales : https://legal.vardholt.com/impressum_fr.html\nE-mail : vardholt@gmail.com"
     },
     "it": {
       "heading": "Titolare del trattamento",
-      "body": "Marc Neumann – indirizzo: vedi note legali: https://scorparc.github.io/legal/impressum_it.html\nE-mail: vardholt@gmail.com"
+      "body": "Marc Neumann – indirizzo: vedi note legali: https://legal.vardholt.com/impressum_it.html\nE-mail: vardholt@gmail.com"
     },
     "pt": {
       "heading": "Responsável pelo tratamento",
-      "body": "Marc Neumann – morada: ver aviso legal: https://scorparc.github.io/legal/impressum_pt.html\nE-mail: vardholt@gmail.com"
+      "body": "Marc Neumann – morada: ver aviso legal: https://legal.vardholt.com/impressum_pt.html\nE-mail: vardholt@gmail.com"
     }
   },
   "changes": {
     "de": {
       "heading": "Änderungen dieser Erklärung",
-      "body": "Diese Datenschutzerklärung wird bei Änderungen der App, der eingesetzten Dienste oder der Datenverarbeitung angepasst. Die jeweils aktuelle Fassung ist in der App und unter der verlinkten Adresse abrufbar."
+      "body": "Diese Datenschutzerklärung wird bei Änderungen der App, der eingesetzten Dienste oder der Datenverarbeitung angepasst. Die jeweils aktuelle Fassung ist unter der verlinkten Adresse abrufbar."
     },
     "en": {
       "heading": "Changes to this policy",
-      "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available in the app and at the linked address."
+      "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available at the linked address."
     },
     "es": {
       "heading": "Cambios de esta política",
-      "body": "Esta política se actualizará cuando cambien la aplicación, los servicios utilizados o el tratamiento de datos. La versión actual está disponible en la aplicación y en la dirección enlazada."
+      "body": "Esta política se actualizará cuando cambien la aplicación, los servicios utilizados o el tratamiento de datos. La versión actual está disponible en la dirección enlazada."
     },
     "fr": {
       "heading": "Modifications de cette politique",
-      "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible dans l'application et à l'adresse indiquée."
+      "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible à l'adresse indiquée."
     },
     "it": {
       "heading": "Modifiche alla presente informativa",
-      "body": "La presente informativa viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione attuale è disponibile nell'app e all'indirizzo indicato."
+      "body": "La presente informativa viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione attuale è disponibile all'indirizzo indicato."
     },
     "pt": {
       "heading": "Alterações a esta política",
-      "body": "Esta política é atualizada quando mudam a aplicação, os serviços utilizados ou o tratamento de dados. A versão atual está disponível na aplicação e no endereço indicado."
+      "body": "Esta política é atualizada quando mudam a aplicação, os serviços utilizados ou o tratamento de dados. A versão atual está disponível no endereço indicado."
     }
   },
   "rights": {
@@ -80,27 +80,27 @@
   "legal-sync": {
     "de": {
       "heading": "Abruf und Aktualisierung der Rechtstexte",
-      "body": "Damit Impressum und Datenschutzerklärung aktuell bleiben, ruft die App die öffentlichen Rechtstexte von GitHub Pages beziehungsweise raw.githubusercontent.com höchstens einmal alle 24 Stunden ab. Dabei wird technisch bedingt deine IP-Adresse an GitHub übertragen. Es werden keine App-Inhalte oder Nutzungsprofile an uns übermittelt. Ohne Internetverbindung werden die mit der App ausgelieferten Fassungen angezeigt. Der Abruf erfolgt in unserem berechtigten Interesse an aktuellen Pflichtinformationen (Art. 6 Abs. 1 lit. f DSGVO)."
+      "body": "Damit Impressum und Datenschutzerklärung aktuell bleiben, lädt die App die JSON-Fassungen ausschließlich von raw.githubusercontent.com, normalerweise höchstens einmal alle 24 Stunden und speichert sie lokal. Nach einem fehlgeschlagenen Versuch oder bei einer manuellen Aktualisierung kann der Abruf auch früher erfolgen. Dabei wird technisch bedingt deine IP-Adresse an GitHub übertragen. Es werden keine App-Inhalte oder Nutzungsprofile an uns übermittelt. Ohne Internetverbindung zeigt die App die mitgelieferten Fassungen. Wenn du „Im Browser öffnen“ auswählst, wird die entsprechende HTML-Fassung über GitHub Pages in einer externen Anwendung geöffnet. Der Abruf erfolgt in unserem berechtigten Interesse an aktuellen Pflichtinformationen (Art. 6 Abs. 1 lit. f DSGVO)."
     },
     "en": {
       "heading": "Fetching and updating the legal texts",
-      "body": "To keep the legal notice and privacy policy current, the app fetches the public legal texts from GitHub Pages or raw.githubusercontent.com at most once every 24 hours. This technically transmits your IP address to GitHub. No app content or usage profile is transmitted to us. Without an internet connection, the versions bundled with the app are shown. The fetch is based on our legitimate interest in keeping mandatory information current (Art. 6(1)(f) GDPR)."
+      "body": "To keep the legal notice and privacy policy current, the app fetches the JSON versions only from raw.githubusercontent.com, normally at most once every 24 hours and stores them locally. After a failed attempt or on a manual refresh, it may fetch them earlier. This technically transmits your IP address to GitHub. No app content or usage profile is transmitted to us. Without an internet connection, the versions bundled with the app are shown. If you select “Open in browser”, the matching HTML version is opened through GitHub Pages in an external application. The fetch is based on our legitimate interest in keeping mandatory information current (Art. 6(1)(f) GDPR)."
     },
     "es": {
       "heading": "Consulta y actualización de los textos legales",
-      "body": "Para mantener actualizado el aviso legal y la política de privacidad, la aplicación consulta los textos legales públicos de GitHub Pages o raw.githubusercontent.com como máximo una vez cada 24 horas. Esto transmite técnicamente tu dirección IP a GitHub. No nos envías contenido de la aplicación ni un perfil de uso. Sin conexión a Internet se muestran las versiones incluidas en la aplicación. La consulta se basa en nuestro interés legítimo por mantener actualizada la información obligatoria (art. 6, apdo. 1, letra f del RGPD)."
+      "body": "Para mantener actualizado el aviso legal y la política de privacidad, la aplicación descarga las versiones JSON únicamente de raw.githubusercontent.com, normalmente como máximo una vez cada 24 horas y las guarda localmente. Tras un intento fallido o una actualización manual, la descarga puede producirse antes. Esto transmite técnicamente tu dirección IP a GitHub. No nos envías contenido de la aplicación ni un perfil de uso. Sin conexión a Internet se muestran las versiones incluidas en la aplicación. Si seleccionas «Abrir en el navegador», la versión HTML correspondiente se abre mediante GitHub Pages en una aplicación externa. La consulta se basa en nuestro interés legítimo por mantener actualizada la información obligatoria (art. 6, apdo. 1, letra f del RGPD)."
     },
     "fr": {
       "heading": "Consultation et mise à jour des textes légaux",
-      "body": "Pour maintenir à jour les mentions légales et la politique de confidentialité, l'application consulte les textes légaux publics de GitHub Pages ou raw.githubusercontent.com au maximum une fois toutes les 24 heures. Cette opération transmet techniquement ton adresse IP à GitHub. Aucun contenu de l'application ni profil d'utilisation ne nous est transmis. Sans connexion Internet, les versions intégrées à l'application sont affichées. La consultation repose sur notre intérêt légitime à maintenir à jour les informations obligatoires (art. 6, par. 1, point f du RGPD)."
+      "body": "Pour maintenir à jour les mentions légales et la politique de confidentialité, l'application télécharge les versions JSON uniquement depuis raw.githubusercontent.com, normalement au maximum une fois toutes les 24 heures et les conserve localement. Après une tentative échouée ou lors d'une actualisation manuelle, le téléchargement peut avoir lieu plus tôt. Cette opération transmet techniquement ton adresse IP à GitHub. Aucun contenu de l'application ni profil d'utilisation ne nous est transmis. Sans connexion Internet, les versions intégrées à l'application sont affichées. Si tu sélectionnes « Ouvrir dans le navigateur », la version HTML correspondante est ouverte via GitHub Pages dans une application externe. La consultation repose sur notre intérêt légitime à maintenir à jour les informations obligatoires (art. 6, par. 1, point f du RGPD)."
     },
     "it": {
       "heading": "Recupero e aggiornamento dei testi legali",
-      "body": "Per mantenere aggiornati le note legali e l'informativa sulla privacy, l'app recupera i testi legali pubblici da GitHub Pages o raw.githubusercontent.com al massimo una volta ogni 24 ore. Tecnicamente ciò trasmette il tuo indirizzo IP a GitHub. A noi non vengono trasmessi contenuti dell'app né profili di utilizzo. Senza connessione Internet vengono mostrate le versioni incluse nell'app. Il recupero si basa sul nostro legittimo interesse a mantenere aggiornate le informazioni obbligatorie (art. 6, par. 1, lett. f GDPR)."
+      "body": "Per mantenere aggiornati le note legali e l'informativa sulla privacy, l'app scarica le versioni JSON esclusivamente da raw.githubusercontent.com, di norma al massimo una volta ogni 24 ore e le conserva in locale. Dopo un tentativo non riuscito o un aggiornamento manuale, il recupero può avvenire prima. Tecnicamente ciò trasmette il tuo indirizzo IP a GitHub. A noi non vengono trasmessi contenuti dell'app né profili di utilizzo. Senza connessione Internet vengono mostrate le versioni incluse nell'app. Se selezioni « Apri nel browser », la corrispondente versione HTML viene aperta tramite GitHub Pages in un'applicazione esterna. Il recupero si basa sul nostro legittimo interesse a mantenere aggiornate le informazioni obbligatorie (art. 6, par. 1, lett. f GDPR)."
     },
     "pt": {
       "heading": "Consulta e atualização dos textos legais",
-      "body": "Para manter atualizados o aviso legal e a política de privacidade, a aplicação consulta os textos legais públicos do GitHub Pages ou raw.githubusercontent.com no máximo uma vez a cada 24 horas. Tecnicamente, isto transmite o teu endereço IP ao GitHub. Não nos são enviados conteúdos da aplicação nem um perfil de utilização. Sem ligação à Internet são apresentadas as versões incluídas na aplicação. A consulta baseia-se no nosso interesse legítimo em manter atualizada a informação obrigatória (art. 6.º, n.º 1, alínea f, do RGPD)."
+      "body": "Para manter atualizados o aviso legal e a política de privacidade, a aplicação transfere as versões JSON apenas de raw.githubusercontent.com, normalmente no máximo uma vez a cada 24 horas e guarda-as localmente. Após uma tentativa falhada ou numa atualização manual, a transferência pode ocorrer mais cedo. Tecnicamente, isto transmite o teu endereço IP ao GitHub. Não nos são enviados conteúdos da aplicação nem um perfil de utilização. Sem ligação à Internet são apresentadas as versões incluídas na aplicação. Se selecionares « Abrir no navegador », a versão HTML correspondente é aberta através do GitHub Pages numa aplicação externa. A consulta baseia-se no nosso interesse legítimo em manter atualizada a informação obrigatória (art. 6.º, n.º 1, alínea f, do RGPD)."
     }
   },
   "notifications": {
@@ -153,58 +153,6 @@
     "pt": {
       "heading": "Fotografias",
       "body": "As fotografias só são tratadas quando selecionas ativamente a função. São guardadas na área de armazenamento própria da aplicação no teu dispositivo. A aplicação utiliza o seletor de fotografias ou o diálogo da câmara do sistema Android e não acede ao resto da tua biblioteca multimédia."
-    }
-  },
-  "changes-short": {
-    "de": {
-      "heading": "Änderungen dieser Erklärung",
-      "body": "Diese Datenschutzerklärung wird bei Änderungen der App, der eingesetzten Dienste oder der Datenverarbeitung angepasst. Die jeweils aktuelle Fassung ist unter der verlinkten Adresse abrufbar."
-    },
-    "en": {
-      "heading": "Changes to this policy",
-      "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available at the linked address."
-    },
-    "es": {
-      "heading": "Cambios de esta política",
-      "body": "Esta política se actualizará cuando cambien la aplicación, los servicios utilizados o el tratamiento de datos. La versión actual está disponible en la dirección enlazada."
-    },
-    "fr": {
-      "heading": "Modifications de cette politique",
-      "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible à l'adresse indiquée."
-    },
-    "it": {
-      "heading": "Modifiche alla presente informativa",
-      "body": "La presente informativa viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione attuale è disponibile all'indirizzo indicato."
-    },
-    "pt": {
-      "heading": "Alterações a esta política",
-      "body": "Esta política é atualizada quando mudam a aplicação, os serviços utilizados ou o tratamento de dados. A versão atual está disponível no endereço indicado."
-    }
-  },
-  "legal-sync-github": {
-    "de": {
-      "heading": "Abruf und Aktualisierung der Rechtstexte",
-      "body": "Damit Impressum und Datenschutzerklärung aktuell bleiben, lädt die App die JSON-Fassungen ausschließlich von raw.githubusercontent.com höchstens einmal alle 24 Stunden und speichert sie lokal. Dabei wird technisch bedingt deine IP-Adresse an GitHub übertragen. Ohne Internetverbindung zeigt die App die mitgelieferten Fassungen. Wenn du „Im Browser öffnen“ auswählst, wird die entsprechende HTML-Fassung über GitHub Pages in einer externen Anwendung geöffnet. Der Abruf erfolgt in unserem berechtigten Interesse an aktuellen Pflichtinformationen (Art. 6 Abs. 1 lit. f DSGVO)."
-    },
-    "en": {
-      "heading": "Fetching and updating the legal texts",
-      "body": "To keep the legal notice and privacy policy current, the app fetches the JSON versions only from raw.githubusercontent.com at most once every 24 hours and stores them locally. This technically transmits your IP address to GitHub. Without an internet connection, the versions bundled with the app are shown. If you select “Open in browser”, the matching HTML version is opened through GitHub Pages in an external application. The fetch is based on our legitimate interest in keeping mandatory information current (Art. 6(1)(f) GDPR)."
-    },
-    "es": {
-      "heading": "Consulta y actualización de los textos legales",
-      "body": "Para mantener actualizado el aviso legal y la política de privacidad, la aplicación descarga las versiones JSON únicamente de raw.githubusercontent.com como máximo una vez cada 24 horas y las guarda localmente. Esto transmite técnicamente tu dirección IP a GitHub. Sin conexión a Internet se muestran las versiones incluidas en la aplicación. Si seleccionas «Abrir en el navegador», la versión HTML correspondiente se abre mediante GitHub Pages en una aplicación externa. La consulta se basa en nuestro interés legítimo por mantener actualizada la información obligatoria (art. 6, apdo. 1, letra f del RGPD)."
-    },
-    "fr": {
-      "heading": "Consultation et mise à jour des textes légaux",
-      "body": "Pour maintenir à jour les mentions légales et la politique de confidentialité, l'application télécharge les versions JSON uniquement depuis raw.githubusercontent.com au maximum une fois toutes les 24 heures et les conserve localement. Cette opération transmet techniquement ton adresse IP à GitHub. Sans connexion Internet, les versions intégrées à l'application sont affichées. Si tu sélectionnes « Ouvrir dans le navigateur », la version HTML correspondante est ouverte via GitHub Pages dans une application externe. La consultation repose sur notre intérêt légitime à maintenir à jour les informations obligatoires (art. 6, par. 1, point f du RGPD)."
-    },
-    "it": {
-      "heading": "Recupero e aggiornamento dei testi legali",
-      "body": "Per mantenere aggiornati le note legali e l'informativa sulla privacy, l'app scarica le versioni JSON esclusivamente da raw.githubusercontent.com al massimo una volta ogni 24 ore e le conserva in locale. Tecnicamente ciò trasmette il tuo indirizzo IP a GitHub. Senza connessione Internet vengono mostrate le versioni incluse nell'app. Se selezioni « Apri nel browser », la corrispondente versione HTML viene aperta tramite GitHub Pages in un'applicazione esterna. Il recupero si basa sul nostro legittimo interesse a mantenere aggiornate le informazioni obbligatorie (art. 6, par. 1, lett. f GDPR)."
-    },
-    "pt": {
-      "heading": "Consulta e atualização dos textos legais",
-      "body": "Para manter atualizados o aviso legal e a política de privacidade, a aplicação transfere as versões JSON apenas de raw.githubusercontent.com no máximo uma vez a cada 24 horas e guarda-as localmente. Tecnicamente, isto transmite o teu endereço IP ao GitHub. Sem ligação à Internet são apresentadas as versões incluídas na aplicação. Se selecionares « Abrir no navegador », a versão HTML correspondente é aberta através do GitHub Pages numa aplicação externa. A consulta baseia-se no nosso interesse legítimo em manter atualizada a informação obrigatória (art. 6.º, n.º 1, alínea f, do RGPD)."
     }
   },
   "rights-short": {

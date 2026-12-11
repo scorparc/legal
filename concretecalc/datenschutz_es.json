@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-03.1",
+  "version": "2026-12-11.1",
   "language": "es",
   "title": "Política de privacidad",
   "app": "ConcreteCalc",
-  "stand": "3 de diciembre de 2026",
+  "stand": "11 de diciembre de 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Responsable del tratamiento",
-      "body": "Marc Neumann – dirección: véase el aviso legal: https://scorparc.github.io/legal/impressum_es.html\nCorreo electrónico: vardholt@gmail.com"
+      "body": "Marc Neumann – dirección: véase el aviso legal: https://legal.vardholt.com/impressum_es.html\nCorreo electrónico: vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -19,32 +19,42 @@
     {
       "number": 3,
       "heading": "Compras a través de Google Play",
-      "body": "ConcreteCalc Pro desbloquea los proyectos y la exportación a PDF y es una compra única dentro de la aplicación, sin suscripción. Además, puedes dejar voluntariamente una propina en tres niveles; no desbloquea nada y se puede comprar varias veces. Google gestiona el pago y los datos de la cuenta como responsable independiente. La aplicación solo recibe el identificador del producto, el estado de la compra, el estado de confirmación y un token de compra con el que confirma la compra de Pro o marca la propina como consumida, nunca datos de pago. El estado Pro desbloqueado se guarda localmente y se vuelve a consultar en Google Play con regularidad para que también surtan efecto los reembolsos. La aplicación no guarda las propinas."
+      "body": "ConcreteCalc Pro desbloquea los proyectos y la exportación a PDF y es una compra única dentro de la aplicación, sin suscripción. Además, puedes dejar voluntariamente una propina en tres niveles; no desbloquea nada y se puede comprar varias veces. Google gestiona el pago y los datos de la cuenta como responsable independiente. La aplicación solo recibe el identificador del producto, el estado de la compra, el estado de confirmación y un token de compra con el que confirma la compra de Pro o marca la propina como consumida, nunca datos de pago. El estado Pro desbloqueado se guarda localmente y se vuelve a consultar en Google Play con regularidad para que también surtan efecto los reembolsos. La aplicación no guarda las propinas. La biblioteca Google Play Billing incluida en la aplicación puede transmitir a Google datos de funcionamiento y diagnóstico."
     },
     {
       "number": 4,
       "heading": "Compartir resultados y exportar a PDF",
-      "body": "Solo cuando eliges «Compartir resultado» la aplicación entrega el texto del resultado junto con tus datos al diálogo de compartir de Android. Tú eliges la aplicación receptora; a su tratamiento se aplica su propia política de privacidad. Con Pro también puedes compartir un resultado o un proyecto completo como PDF. El archivo se crea en la caché de la aplicación y solo se entrega a la aplicación que elijas; se sustituye en la siguiente exportación."
+      "body": "Solo cuando eliges «Compartir resultado» la aplicación entrega el texto del resultado junto con tus datos al diálogo de compartir de Android. Tú eliges la aplicación receptora; a su tratamiento se aplica su propia política de privacidad. Con Pro también puedes compartir un resultado o un proyecto completo como PDF. El archivo se crea en la caché de la aplicación y solo se entrega a la aplicación que elijas. La aplicación elimina en la siguiente exportación los archivos PDF de más de 24 horas."
     },
     {
       "number": 5,
+      "heading": "Valoración en Google Play",
+      "body": "La aplicación puede abrir la función de valoración proporcionada por Google Play, como máximo una vez cada 120 días: después de compartir, guardar o exportar a PDF un resultado, o tras varios cálculos. Google Play decide si aparece el diálogo. La aplicación no le entrega datos introducidos ni resultados. Para ello se guardan localmente un contador y el momento de la última solicitud. «Valorar la app» en los ajustes abre la página de la aplicación en Google Play."
+    },
+    {
+      "number": 6,
+      "heading": "Contacto por correo electrónico",
+      "body": "Si tocas «Contacto de privacidad» en la pantalla de privacidad, la aplicación abre tu programa de correo. Solo se envía si tú mandas el correo; entonces recibimos tu dirección y el contenido de tu mensaje para responderlo."
+    },
+    {
+      "number": 7,
       "heading": "Eliminación de datos",
       "body": "El historial «Calculado recientemente» se borra con «Borrar» en la pantalla de inicio; los cálculos y proyectos guardados se eliminan en la aplicación, en Proyectos. Elimina los ajustes guardados, los precios, el historial, los proyectos y el estado Pro local en Android → Aplicaciones → ConcreteCalc → Borrar almacenamiento, o desinstalando la aplicación. El derecho Pro adquirido permanece en tu cuenta de Google Play y puede restaurarse en la aplicación."
     },
     {
-      "number": 6,
+      "number": 8,
       "heading": "Referencias a otras aplicaciones",
-      "body": "En los ajustes aparece una sección «Más aplicaciones» con otras aplicaciones del mismo proveedor. La lista está incluida en la aplicación y, al abrir los ajustes, se actualiza como máximo una vez cada 24 horas desde un repositorio público de GitHub. Técnicamente, esto transmite tu dirección IP a GitHub. No se envían datos introducidos, resultados ni otra información sobre ti, y la lista no está personalizada. Al abrir una entrada se inicia Google Play Store, del que Google es responsable de forma independiente. La base jurídica es nuestro interés legítimo en informar sobre nuestras propias aplicaciones (art. 6.1.f del RGPD)."
+      "body": "En los ajustes aparece una sección «Más aplicaciones» con otras aplicaciones del mismo proveedor. La lista está incluida en la aplicación y, al abrir los ajustes, se actualiza desde un repositorio público de GitHub, normalmente como máximo una vez cada 24 horas (antes, tras un intento fallido). Técnicamente, esto transmite tu dirección IP a GitHub. No se envían datos introducidos, resultados ni otra información sobre ti, y la lista no está personalizada. Al abrir una entrada se inicia Google Play Store, del que Google es responsable de forma independiente. La base jurídica es nuestro interés legítimo en informar sobre nuestras propias aplicaciones (art. 6.1.f del RGPD)."
     },
     {
-      "number": 7,
+      "number": 9,
       "heading": "Tus derechos",
       "body": "Conforme al RGPD tienes, en particular, derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición, así como derecho a presentar una reclamación ante una autoridad de control. Los datos de la aplicación se guardan normalmente de forma local bajo tu control, por lo que puedes consultarlos, modificarlos o eliminarlos allí. Para los datos de una cuenta de Google utilizada voluntariamente, el contacto competente es Google."
     },
     {
-      "number": 8,
+      "number": 10,
       "heading": "Cambios de esta política",
-      "body": "Esta política se actualizará cuando cambien la aplicación, los servicios utilizados o el tratamiento de datos. La versión actual está disponible en la aplicación y en la dirección enlazada."
+      "body": "Esta política se actualizará cuando cambien la aplicación, los servicios utilizados o el tratamiento de datos. La versión actual está disponible en la dirección enlazada."
     }
   ]
 }

@@ -3,34 +3,34 @@
   "kind": "app",
   "documents": {
     "de": {
-      "version": "2026-12-03.1",
+      "version": "2026-12-11.1",
       "title": "Datenschutzerklärung",
-      "stand": "3. Dezember 2026"
+      "stand": "11. Dezember 2026"
     },
     "en": {
-      "version": "2026-12-03.1",
+      "version": "2026-12-11.1",
       "title": "Privacy Policy",
-      "stand": "3 December 2026"
+      "stand": "11 December 2026"
     },
     "es": {
-      "version": "2026-12-03.1",
+      "version": "2026-12-11.1",
       "title": "Política de privacidad",
-      "stand": "3 de diciembre de 2026"
+      "stand": "11 de diciembre de 2026"
     },
     "fr": {
-      "version": "2026-12-03.1",
+      "version": "2026-12-11.1",
       "title": "Politique de confidentialité",
-      "stand": "3 décembre 2026"
+      "stand": "11 décembre 2026"
     },
     "it": {
-      "version": "2026-12-03.1",
+      "version": "2026-12-11.1",
       "title": "Informativa sulla privacy",
-      "stand": "3 dicembre 2026"
+      "stand": "11 dicembre 2026"
     },
     "pt": {
-      "version": "2026-12-03.1",
+      "version": "2026-12-11.1",
       "title": "Política de privacidade",
-      "stand": "3 de dezembro de 2026"
+      "stand": "11 de dezembro de 2026"
     }
   },
   "sections": [
@@ -64,53 +64,105 @@
     {
       "de": {
         "heading": "Käufe über Google Play",
-        "body": "ConcreteCalc Pro schaltet Projekte und den PDF-Export frei und ist ein einmaliger In-App-Kauf ohne Abo. Zusätzlich kannst du freiwillig ein Trinkgeld in drei Stufen geben; es schaltet nichts frei und lässt sich mehrfach kaufen. Google wickelt Zahlung und Kontodaten als eigenständiger Verantwortlicher ab. Die App erhält nur Produkt-ID, Kaufstatus, Bestätigungsstatus und einen Kauf-Token, mit dem sie den Pro-Kauf bestätigt bzw. das Trinkgeld als verbraucht meldet, keine Zahlungsdaten. Der freigeschaltete Pro-Status wird lokal gespeichert und regelmäßig erneut bei Google Play abgefragt, damit auch Erstattungen wirksam werden. Trinkgelder speichert die App nicht."
+        "body": "ConcreteCalc Pro schaltet Projekte und den PDF-Export frei und ist ein einmaliger In-App-Kauf ohne Abo. Zusätzlich kannst du freiwillig ein Trinkgeld in drei Stufen geben; es schaltet nichts frei und lässt sich mehrfach kaufen. Google wickelt Zahlung und Kontodaten als eigenständiger Verantwortlicher ab. Die App erhält nur Produkt-ID, Kaufstatus, Bestätigungsstatus und einen Kauf-Token, mit dem sie den Pro-Kauf bestätigt bzw. das Trinkgeld als verbraucht meldet, keine Zahlungsdaten. Der freigeschaltete Pro-Status wird lokal gespeichert und regelmäßig erneut bei Google Play abgefragt, damit auch Erstattungen wirksam werden. Trinkgelder speichert die App nicht. Die in der App enthaltene Google-Play-Billing-Bibliothek kann Betriebs- und Diagnosedaten an Google übermitteln."
       },
       "en": {
         "heading": "Purchases via Google Play",
-        "body": "ConcreteCalc Pro unlocks projects and PDF export and is a one-time in-app purchase, not a subscription. You can also leave an optional tip in three tiers; it unlocks nothing and can be bought more than once. Google handles payment and account data as an independent controller. The app receives only the product ID, purchase state, acknowledgement state and a purchase token, which it uses to acknowledge the Pro purchase or to mark a tip as consumed, never payment details. The unlocked Pro status is stored locally and queried again at Google Play regularly so that refunds take effect. The app does not store tips."
+        "body": "ConcreteCalc Pro unlocks projects and PDF export and is a one-time in-app purchase, not a subscription. You can also leave an optional tip in three tiers; it unlocks nothing and can be bought more than once. Google handles payment and account data as an independent controller. The app receives only the product ID, purchase state, acknowledgement state and a purchase token, which it uses to acknowledge the Pro purchase or to mark a tip as consumed, never payment details. The unlocked Pro status is stored locally and queried again at Google Play regularly so that refunds take effect. The app does not store tips. The Google Play Billing library included in the app may transmit operational and diagnostic data to Google."
       },
       "es": {
         "heading": "Compras a través de Google Play",
-        "body": "ConcreteCalc Pro desbloquea los proyectos y la exportación a PDF y es una compra única dentro de la aplicación, sin suscripción. Además, puedes dejar voluntariamente una propina en tres niveles; no desbloquea nada y se puede comprar varias veces. Google gestiona el pago y los datos de la cuenta como responsable independiente. La aplicación solo recibe el identificador del producto, el estado de la compra, el estado de confirmación y un token de compra con el que confirma la compra de Pro o marca la propina como consumida, nunca datos de pago. El estado Pro desbloqueado se guarda localmente y se vuelve a consultar en Google Play con regularidad para que también surtan efecto los reembolsos. La aplicación no guarda las propinas."
+        "body": "ConcreteCalc Pro desbloquea los proyectos y la exportación a PDF y es una compra única dentro de la aplicación, sin suscripción. Además, puedes dejar voluntariamente una propina en tres niveles; no desbloquea nada y se puede comprar varias veces. Google gestiona el pago y los datos de la cuenta como responsable independiente. La aplicación solo recibe el identificador del producto, el estado de la compra, el estado de confirmación y un token de compra con el que confirma la compra de Pro o marca la propina como consumida, nunca datos de pago. El estado Pro desbloqueado se guarda localmente y se vuelve a consultar en Google Play con regularidad para que también surtan efecto los reembolsos. La aplicación no guarda las propinas. La biblioteca Google Play Billing incluida en la aplicación puede transmitir a Google datos de funcionamiento y diagnóstico."
       },
       "fr": {
         "heading": "Achats via Google Play",
-        "body": "ConcreteCalc Pro débloque les projets et l'export PDF et constitue un achat unique dans l'application, sans abonnement. Tu peux en outre laisser un pourboire facultatif à trois niveaux ; il ne débloque rien et peut être acheté plusieurs fois. Google gère le paiement et les données de compte en tant que responsable indépendant. L'application ne reçoit que l'identifiant du produit, l'état de l'achat, l'état de confirmation et un jeton d'achat servant à confirmer l'achat Pro ou à marquer le pourboire comme consommé, jamais de données de paiement. Le statut Pro débloqué est conservé localement et réinterrogé régulièrement auprès de Google Play afin que les remboursements prennent effet. L'application ne conserve pas les pourboires."
+        "body": "ConcreteCalc Pro débloque les projets et l'export PDF et constitue un achat unique dans l'application, sans abonnement. Tu peux en outre laisser un pourboire facultatif à trois niveaux ; il ne débloque rien et peut être acheté plusieurs fois. Google gère le paiement et les données de compte en tant que responsable indépendant. L'application ne reçoit que l'identifiant du produit, l'état de l'achat, l'état de confirmation et un jeton d'achat servant à confirmer l'achat Pro ou à marquer le pourboire comme consommé, jamais de données de paiement. Le statut Pro débloqué est conservé localement et réinterrogé régulièrement auprès de Google Play afin que les remboursements prennent effet. L'application ne conserve pas les pourboires. La bibliothèque Google Play Billing intégrée à l'application peut transmettre à Google des données de fonctionnement et de diagnostic."
       },
       "it": {
         "heading": "Acquisti tramite Google Play",
-        "body": "ConcreteCalc Pro sblocca i progetti e l'esportazione PDF ed è un acquisto in-app una tantum, senza abbonamento. Inoltre puoi lasciare volontariamente una mancia in tre livelli; non sblocca nulla e può essere acquistata più volte. Google gestisce pagamento e dati dell'account come titolare autonomo. L'app riceve solo l'ID prodotto, lo stato dell'acquisto, lo stato di conferma e un token di acquisto con cui conferma l'acquisto Pro o segna la mancia come consumata, mai dati di pagamento. Lo stato Pro sbloccato viene salvato in locale e interrogato regolarmente presso Google Play, così che anche i rimborsi abbiano effetto. L'app non salva le mance."
+        "body": "ConcreteCalc Pro sblocca i progetti e l'esportazione PDF ed è un acquisto in-app una tantum, senza abbonamento. Inoltre puoi lasciare volontariamente una mancia in tre livelli; non sblocca nulla e può essere acquistata più volte. Google gestisce pagamento e dati dell'account come titolare autonomo. L'app riceve solo l'ID prodotto, lo stato dell'acquisto, lo stato di conferma e un token di acquisto con cui conferma l'acquisto Pro o segna la mancia come consumata, mai dati di pagamento. Lo stato Pro sbloccato viene salvato in locale e interrogato regolarmente presso Google Play, così che anche i rimborsi abbiano effetto. L'app non salva le mance. La libreria Google Play Billing inclusa nell'app può trasmettere a Google dati operativi e diagnostici."
       },
       "pt": {
         "heading": "Compras através do Google Play",
-        "body": "O ConcreteCalc Pro desbloqueia os projetos e a exportação PDF e é uma compra única na aplicação, sem subscrição. Além disso, podes deixar voluntariamente uma gorjeta em três níveis; não desbloqueia nada e pode ser comprada várias vezes. A Google trata o pagamento e os dados da conta como responsável autónomo. A aplicação recebe apenas o ID do produto, o estado da compra, o estado de confirmação e um token de compra com o qual confirma a compra Pro ou marca a gorjeta como consumida, nunca dados de pagamento. O estado Pro desbloqueado é guardado localmente e consultado regularmente no Google Play, para que os reembolsos também produzam efeito. A aplicação não guarda as gorjetas."
+        "body": "O ConcreteCalc Pro desbloqueia os projetos e a exportação PDF e é uma compra única na aplicação, sem subscrição. Além disso, podes deixar voluntariamente uma gorjeta em três níveis; não desbloqueia nada e pode ser comprada várias vezes. A Google trata o pagamento e os dados da conta como responsável autónomo. A aplicação recebe apenas o ID do produto, o estado da compra, o estado de confirmação e um token de compra com o qual confirma a compra Pro ou marca a gorjeta como consumida, nunca dados de pagamento. O estado Pro desbloqueado é guardado localmente e consultado regularmente no Google Play, para que os reembolsos também produzam efeito. A aplicação não guarda as gorjetas. A biblioteca Google Play Billing incluída na aplicação pode transmitir à Google dados operacionais e de diagnóstico."
       }
     },
     {
       "de": {
         "heading": "Ergebnisse teilen und PDF-Export",
-        "body": "Erst wenn du „Ergebnis teilen“ auswählst, übergibt die App den angezeigten Ergebnistext samt deinen Eingaben an den Android-Teilen-Dialog. Du bestimmst die Empfänger-App; für deren Verarbeitung gilt deren Datenschutzerklärung. Mit Pro kannst du ein Ergebnis oder ein ganzes Projekt auch als PDF teilen. Die Datei wird dafür im Cache der App erzeugt und nur an die von dir gewählte App übergeben; beim nächsten Export wird sie ersetzt."
+        "body": "Erst wenn du „Ergebnis teilen“ auswählst, übergibt die App den angezeigten Ergebnistext samt deinen Eingaben an den Android-Teilen-Dialog. Du bestimmst die Empfänger-App; für deren Verarbeitung gilt deren Datenschutzerklärung. Mit Pro kannst du ein Ergebnis oder ein ganzes Projekt auch als PDF teilen. Die Datei wird dafür im Cache der App erzeugt und nur an die von dir gewählte App übergeben. PDF-Dateien, die älter als 24 Stunden sind, löscht die App beim nächsten Export."
       },
       "en": {
         "heading": "Sharing results and PDF export",
-        "body": "Only when you choose Share result does the app hand the displayed result text including your entries to the Android share dialog. You choose the receiving app; its own privacy policy applies to what it does with the text. With Pro you can also share a result or an entire project as a PDF. The file is created in the app's cache and handed only to the app you choose; it is replaced by the next export."
+        "body": "Only when you choose Share result does the app hand the displayed result text including your entries to the Android share dialog. You choose the receiving app; its own privacy policy applies to what it does with the text. With Pro you can also share a result or an entire project as a PDF. The file is created in the app's cache and handed only to the app you choose. PDF files older than 24 hours are deleted by the app at the next export."
       },
       "es": {
         "heading": "Compartir resultados y exportar a PDF",
-        "body": "Solo cuando eliges «Compartir resultado» la aplicación entrega el texto del resultado junto con tus datos al diálogo de compartir de Android. Tú eliges la aplicación receptora; a su tratamiento se aplica su propia política de privacidad. Con Pro también puedes compartir un resultado o un proyecto completo como PDF. El archivo se crea en la caché de la aplicación y solo se entrega a la aplicación que elijas; se sustituye en la siguiente exportación."
+        "body": "Solo cuando eliges «Compartir resultado» la aplicación entrega el texto del resultado junto con tus datos al diálogo de compartir de Android. Tú eliges la aplicación receptora; a su tratamiento se aplica su propia política de privacidad. Con Pro también puedes compartir un resultado o un proyecto completo como PDF. El archivo se crea en la caché de la aplicación y solo se entrega a la aplicación que elijas. La aplicación elimina en la siguiente exportación los archivos PDF de más de 24 horas."
       },
       "fr": {
         "heading": "Partager des résultats et export PDF",
-        "body": "Ce n'est que lorsque tu choisis « Partager le résultat » que l'application transmet le texte affiché et tes saisies à la boîte de dialogue de partage d'Android. Tu choisis l'application destinataire ; sa propre politique de confidentialité s'applique. Avec Pro, tu peux aussi partager un résultat ou un projet complet en PDF. Le fichier est créé dans le cache de l'application et transmis uniquement à l'application que tu choisis ; il est remplacé lors de l'export suivant."
+        "body": "Ce n'est que lorsque tu choisis « Partager le résultat » que l'application transmet le texte affiché et tes saisies à la boîte de dialogue de partage d'Android. Tu choisis l'application destinataire ; sa propre politique de confidentialité s'applique. Avec Pro, tu peux aussi partager un résultat ou un projet complet en PDF. Le fichier est créé dans le cache de l'application et transmis uniquement à l'application que tu choisis. L'application supprime lors de l'export suivant les fichiers PDF datant de plus de 24 heures."
       },
       "it": {
         "heading": "Condividere risultati ed esportazione PDF",
-        "body": "Solo quando scegli «Condividi risultato» l'app trasmette il testo del risultato con i tuoi dati alla finestra di condivisione di Android. Scegli tu l'app destinataria; al suo trattamento si applica la sua informativa sulla privacy. Con Pro puoi anche condividere un risultato o un intero progetto come PDF. Il file viene creato nella cache dell'app e trasmesso solo all'app che scegli; viene sostituito all'esportazione successiva."
+        "body": "Solo quando scegli «Condividi risultato» l'app trasmette il testo del risultato con i tuoi dati alla finestra di condivisione di Android. Scegli tu l'app destinataria; al suo trattamento si applica la sua informativa sulla privacy. Con Pro puoi anche condividere un risultato o un intero progetto come PDF. Il file viene creato nella cache dell'app e trasmesso solo all'app che scegli. All'esportazione successiva l'app elimina i file PDF più vecchi di 24 ore."
       },
       "pt": {
         "heading": "Partilhar resultados e exportar PDF",
-        "body": "Só quando escolhes «Partilhar resultado» é que a aplicação entrega o texto do resultado com os teus dados à caixa de partilha do Android. És tu que escolhes a aplicação destinatária; ao tratamento dela aplica-se a respetiva política de privacidade. Com o Pro podes também partilhar um resultado ou um projeto inteiro como PDF. O ficheiro é criado na cache da aplicação e entregue apenas à aplicação que escolheres; é substituído na exportação seguinte."
+        "body": "Só quando escolhes «Partilhar resultado» é que a aplicação entrega o texto do resultado com os teus dados à caixa de partilha do Android. És tu que escolhes a aplicação destinatária; ao tratamento dela aplica-se a respetiva política de privacidade. Com o Pro podes também partilhar um resultado ou um projeto inteiro como PDF. O ficheiro é criado na cache da aplicação e entregue apenas à aplicação que escolheres. Na exportação seguinte, a aplicação elimina os ficheiros PDF com mais de 24 horas."
+      }
+    },
+    {
+      "de": {
+        "heading": "Bewertung in Google Play",
+        "body": "Die App kann die von Google Play bereitgestellte Bewertungsfunktion öffnen, höchstens alle 120 Tage: nach dem Teilen, Speichern oder PDF-Export eines Ergebnisses oder nach mehreren Berechnungen. Ob der Dialog erscheint, entscheidet Google Play. Die App übergibt dabei keine Eingaben oder Ergebnisse. Lokal gespeichert werden dafür ein Zähler und der Zeitpunkt der letzten Anfrage. „App bewerten“ in den Einstellungen öffnet die Seite der App in Google Play."
+      },
+      "en": {
+        "heading": "Reviews on Google Play",
+        "body": "The app may open the review feature provided by Google Play, at most once every 120 days: after you share, save or export a result as PDF, or after several calculations. Google Play decides whether the dialog appears. The app passes no entries or results to it. A counter and the time of the last request are stored locally for this. “Rate the app” in Settings opens the app's page on Google Play."
+      },
+      "es": {
+        "heading": "Valoración en Google Play",
+        "body": "La aplicación puede abrir la función de valoración proporcionada por Google Play, como máximo una vez cada 120 días: después de compartir, guardar o exportar a PDF un resultado, o tras varios cálculos. Google Play decide si aparece el diálogo. La aplicación no le entrega datos introducidos ni resultados. Para ello se guardan localmente un contador y el momento de la última solicitud. «Valorar la app» en los ajustes abre la página de la aplicación en Google Play."
+      },
+      "fr": {
+        "heading": "Évaluation sur Google Play",
+        "body": "L'application peut ouvrir la fonction d'évaluation fournie par Google Play, au maximum une fois tous les 120 jours : après le partage, l'enregistrement ou l'export PDF d'un résultat, ou après plusieurs calculs. Google Play décide si la boîte de dialogue s'affiche. L'application ne lui transmet ni saisies ni résultats. Un compteur et la date de la dernière demande sont enregistrés localement à cette fin. « Noter l'application » dans les paramètres ouvre la page de l'application sur Google Play."
+      },
+      "it": {
+        "heading": "Valutazione su Google Play",
+        "body": "L'app può aprire la funzione di valutazione fornita da Google Play, al massimo una volta ogni 120 giorni: dopo la condivisione, il salvataggio o l'esportazione PDF di un risultato, oppure dopo diversi calcoli. È Google Play a decidere se la finestra compare. L'app non le trasmette dati inseriti né risultati. A tal fine vengono salvati localmente un contatore e il momento dell'ultima richiesta. «Valuta l'app» nelle impostazioni apre la pagina dell'app su Google Play."
+      },
+      "pt": {
+        "heading": "Avaliação no Google Play",
+        "body": "A aplicação pode abrir a função de avaliação fornecida pelo Google Play, no máximo uma vez a cada 120 dias: depois de partilhares, guardares ou exportares um resultado em PDF, ou após vários cálculos. É o Google Play que decide se a janela aparece. A aplicação não lhe entrega dados introduzidos nem resultados. Para isso, são guardados localmente um contador e o momento do último pedido. «Avaliar a app» nas definições abre a página da aplicação no Google Play."
+      }
+    },
+    {
+      "de": {
+        "heading": "Kontakt per E-Mail",
+        "body": "Tippst du im Datenschutz-Bildschirm auf „Datenschutzkontakt“, öffnet die App dein E-Mail-Programm. Gesendet wird nur, wenn du die E-Mail selbst abschickst; dann erhalten wir deine E-Mail-Adresse und den Inhalt deiner Nachricht, um sie zu beantworten."
+      },
+      "en": {
+        "heading": "Contact by email",
+        "body": "If you tap “Privacy contact” on the privacy screen, the app opens your email program. Nothing is sent unless you send the email yourself; we then receive your email address and the content of your message in order to answer it."
+      },
+      "es": {
+        "heading": "Contacto por correo electrónico",
+        "body": "Si tocas «Contacto de privacidad» en la pantalla de privacidad, la aplicación abre tu programa de correo. Solo se envía si tú mandas el correo; entonces recibimos tu dirección y el contenido de tu mensaje para responderlo."
+      },
+      "fr": {
+        "heading": "Contact par e-mail",
+        "body": "Si tu touches « Contact pour la confidentialité » sur l'écran de confidentialité, l'application ouvre ton programme de messagerie. Rien n'est envoyé tant que tu n'envoies pas l'e-mail toi-même ; nous recevons alors ton adresse et le contenu de ton message pour y répondre."
+      },
+      "it": {
+        "heading": "Contatto via e-mail",
+        "body": "Se tocchi «Contatto privacy» nella schermata sulla privacy, l'app apre il tuo programma di posta. L'invio avviene solo se spedisci tu l'e-mail; in tal caso riceviamo il tuo indirizzo e il contenuto del messaggio per risponderti."
+      },
+      "pt": {
+        "heading": "Contacto por e-mail",
+        "body": "Se tocares em «Contacto de privacidade» no ecrã de privacidade, a aplicação abre o teu programa de e-mail. Só é enviado se fores tu a enviar o e-mail; nesse caso, recebemos o teu endereço e o conteúdo da mensagem para te respondermos."
       }
     },
     {
@@ -142,27 +194,27 @@
     {
       "de": {
         "heading": "Hinweise auf weitere Apps",
-        "body": "In den Einstellungen erscheint ein Bereich „Weitere Apps“ mit anderen Apps desselben Anbieters. Die dafür verwendete Liste ist in der App enthalten und wird beim Öffnen der Einstellungen höchstens einmal alle 24 Stunden aus einem öffentlichen GitHub-Repository aktualisiert. Technisch wird dabei deine IP-Adresse an GitHub übermittelt. Es werden keine Eingaben, Ergebnisse oder sonstigen Angaben über dich übertragen, und die Liste ist nicht personalisiert. Öffnest du einen Eintrag, wird der Google-Play-Store aufgerufen; dafür ist Google eigenständig verantwortlich. Rechtsgrundlage ist unser berechtigtes Interesse an der Information über eigene Apps (Art. 6 Abs. 1 lit. f DSGVO)."
+        "body": "In den Einstellungen erscheint ein Bereich „Weitere Apps“ mit anderen Apps desselben Anbieters. Die dafür verwendete Liste ist in der App enthalten und wird beim Öffnen der Einstellungen aus einem öffentlichen GitHub-Repository aktualisiert, normalerweise höchstens einmal alle 24 Stunden (nach einem fehlgeschlagenen Versuch auch früher). Technisch wird dabei deine IP-Adresse an GitHub übermittelt. Es werden keine Eingaben, Ergebnisse oder sonstigen Angaben über dich übertragen, und die Liste ist nicht personalisiert. Öffnest du einen Eintrag, wird der Google-Play-Store aufgerufen; dafür ist Google eigenständig verantwortlich. Rechtsgrundlage ist unser berechtigtes Interesse an der Information über eigene Apps (Art. 6 Abs. 1 lit. f DSGVO)."
       },
       "en": {
         "heading": "References to other apps",
-        "body": "Settings show a \"More apps\" area with other apps by the same provider. The list is included in the app and, when you open Settings, refreshed at most once every 24 hours from a public GitHub repository. Technically, this transmits your IP address to GitHub. No entries, results or other information about you are sent, and the list is not personalised. Opening an entry launches the Google Play Store, for which Google is independently responsible. The legal basis is our legitimate interest in informing you about our own apps (Art. 6(1)(f) GDPR)."
+        "body": "Settings show a \"More apps\" area with other apps by the same provider. The list is included in the app and, when you open Settings, refreshed from a public GitHub repository, normally at most once every 24 hours (earlier after a failed attempt). Technically, this transmits your IP address to GitHub. No entries, results or other information about you are sent, and the list is not personalised. Opening an entry launches the Google Play Store, for which Google is independently responsible. The legal basis is our legitimate interest in informing you about our own apps (Art. 6(1)(f) GDPR)."
       },
       "es": {
         "heading": "Referencias a otras aplicaciones",
-        "body": "En los ajustes aparece una sección «Más aplicaciones» con otras aplicaciones del mismo proveedor. La lista está incluida en la aplicación y, al abrir los ajustes, se actualiza como máximo una vez cada 24 horas desde un repositorio público de GitHub. Técnicamente, esto transmite tu dirección IP a GitHub. No se envían datos introducidos, resultados ni otra información sobre ti, y la lista no está personalizada. Al abrir una entrada se inicia Google Play Store, del que Google es responsable de forma independiente. La base jurídica es nuestro interés legítimo en informar sobre nuestras propias aplicaciones (art. 6.1.f del RGPD)."
+        "body": "En los ajustes aparece una sección «Más aplicaciones» con otras aplicaciones del mismo proveedor. La lista está incluida en la aplicación y, al abrir los ajustes, se actualiza desde un repositorio público de GitHub, normalmente como máximo una vez cada 24 horas (antes, tras un intento fallido). Técnicamente, esto transmite tu dirección IP a GitHub. No se envían datos introducidos, resultados ni otra información sobre ti, y la lista no está personalizada. Al abrir una entrada se inicia Google Play Store, del que Google es responsable de forma independiente. La base jurídica es nuestro interés legítimo en informar sobre nuestras propias aplicaciones (art. 6.1.f del RGPD)."
       },
       "fr": {
         "heading": "Références à d'autres applications",
-        "body": "Les paramètres affichent une rubrique « Autres applications » avec d'autres applications du même éditeur. La liste est incluse dans l'application et, à l'ouverture des paramètres, mise à jour au maximum une fois toutes les 24 heures depuis un dépôt public GitHub. Techniquement, ton adresse IP est alors transmise à GitHub. Aucune saisie, aucun résultat ni aucune autre information te concernant n'est transmis, et la liste n'est pas personnalisée. L'ouverture d'une entrée lance le Google Play Store, dont Google est responsable de manière indépendante. La base légale est notre intérêt légitime à informer sur nos propres applications (art. 6, § 1, point f, RGPD)."
+        "body": "Les paramètres affichent une rubrique « Autres applications » avec d'autres applications du même éditeur. La liste est incluse dans l'application et, à l'ouverture des paramètres, mise à jour depuis un dépôt public GitHub, normalement au maximum une fois toutes les 24 heures (plus tôt après une tentative échouée). Techniquement, ton adresse IP est alors transmise à GitHub. Aucune saisie, aucun résultat ni aucune autre information te concernant n'est transmis, et la liste n'est pas personnalisée. L'ouverture d'une entrée lance le Google Play Store, dont Google est responsable de manière indépendante. La base légale est notre intérêt légitime à informer sur nos propres applications (art. 6, § 1, point f, RGPD)."
       },
       "it": {
         "heading": "Riferimenti ad altre app",
-        "body": "Nelle impostazioni compare una sezione \"Altre app\" con altre app dello stesso fornitore. L'elenco è incluso nell'app e, all'apertura delle impostazioni, viene aggiornato al massimo una volta ogni 24 ore da un repository pubblico di GitHub. Tecnicamente, ciò trasmette il tuo indirizzo IP a GitHub. Non vengono trasmessi dati inseriti, risultati o altre informazioni su di te e l'elenco non è personalizzato. Aprendo una voce si avvia il Google Play Store, di cui Google è titolare autonomo. La base giuridica è il nostro legittimo interesse a informare sulle nostre app (art. 6, par. 1, lett. f, GDPR)."
+        "body": "Nelle impostazioni compare una sezione \"Altre app\" con altre app dello stesso fornitore. L'elenco è incluso nell'app e, all'apertura delle impostazioni, viene aggiornato da un repository pubblico di GitHub, di norma al massimo una volta ogni 24 ore (prima, dopo un tentativo non riuscito). Tecnicamente, ciò trasmette il tuo indirizzo IP a GitHub. Non vengono trasmessi dati inseriti, risultati o altre informazioni su di te e l'elenco non è personalizzato. Aprendo una voce si avvia il Google Play Store, di cui Google è titolare autonomo. La base giuridica è il nostro legittimo interesse a informare sulle nostre app (art. 6, par. 1, lett. f, GDPR)."
       },
       "pt": {
         "heading": "Referências a outras aplicações",
-        "body": "Nas definições aparece uma secção «Mais aplicações» com outras aplicações do mesmo fornecedor. A lista está incluída na aplicação e, ao abrir as definições, é atualizada no máximo uma vez a cada 24 horas a partir de um repositório público do GitHub. Tecnicamente, isto transmite o teu endereço IP ao GitHub. Não são enviados dados introduzidos, resultados nem outras informações sobre ti, e a lista não é personalizada. Ao abrir uma entrada, é iniciada a Google Play Store, pela qual a Google é responsável de forma independente. A base jurídica é o nosso interesse legítimo em informar sobre as nossas próprias aplicações (art. 6.º, n.º 1, alínea f, do RGPD)."
+        "body": "Nas definições aparece uma secção «Mais aplicações» com outras aplicações do mesmo fornecedor. A lista está incluída na aplicação e, ao abrir as definições, é atualizada a partir de um repositório público do GitHub, normalmente no máximo uma vez a cada 24 horas (mais cedo após uma tentativa falhada). Tecnicamente, isto transmite o teu endereço IP ao GitHub. Não são enviados dados introduzidos, resultados nem outras informações sobre ti, e a lista não é personalizada. Ao abrir uma entrada, é iniciada a Google Play Store, pela qual a Google é responsável de forma independente. A base jurídica é o nosso interesse legítimo em informar sobre as nossas próprias aplicações (art. 6.º, n.º 1, alínea f, do RGPD)."
       }
     },
     "rights",

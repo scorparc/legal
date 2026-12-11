@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-05.2",
+  "version": "2026-12-11.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "PaperSnap",
-  "stand": "5 November 2026",
+  "stand": "11 December 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Controller",
-      "body": "Marc Neumann – postal address: see legal notice: https://scorparc.github.io/legal/impressum_en.html\nEmail: vardholt@gmail.com"
+      "body": "Marc Neumann – postal address: see legal notice: https://legal.vardholt.com/impressum_en.html\nEmail: vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -44,7 +44,7 @@
     {
       "number": 8,
       "heading": "Legal texts and app recommendations",
-      "body": "At most once a day, the app downloads the current privacy policy, the legal notice and the list of our other apps from GitHub (raw.githubusercontent.com, provided by GitHub, Inc.). For technical reasons, this transfers your IP address as well as your Android version and device model. Documents are not included."
+      "body": "Normally at most once every 24 hours (earlier after a failed attempt), the app downloads the current privacy policy, the legal notice and the list of our other apps from GitHub (raw.githubusercontent.com, provided by GitHub, Inc.). For technical reasons, this transfers your IP address as well as your Android version and device model. Documents are not included."
     },
     {
       "number": 9,
@@ -53,16 +53,21 @@
     },
     {
       "number": 10,
+      "heading": "Support by email",
+      "body": "If you tap “Support & feedback” in Settings, the app opens your email program with a message to vardholt@gmail.com; the subject contains the app version. Nothing is sent unless you send the email yourself; we then receive your email address and the content of your message in order to answer it."
+    },
+    {
+      "number": 11,
       "heading": "Deleting your data",
       "body": "You delete individual documents in the app, which removes the PDF and its thumbnail from the device. All local data, including settings and the cached Pro state, is removed via Android → Apps → PaperSnap → Clear storage, or by uninstalling the app. Preview PDFs created for sharing are cleared from the cache automatically."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Your rights",
       "body": "Under the GDPR you have in particular the right to information, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection authority. Because the app's data generally stays with you locally, you can view, change or delete it there yourself. For data that Google processes for the scanner, text recognition, ratings, advertising or purchases, Google is the responsible contact."
     },
     {
-      "number": 12,
+      "number": 13,
       "heading": "Changes to this policy",
       "body": "This privacy policy is updated when the app, the services it uses or the data processing change. The current version is always available at the linked address."
     }

@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-30.1",
+  "version": "2026-12-11.1",
   "language": "it",
   "title": "Informativa sulla privacy",
   "app": "LevelCamp",
-  "stand": "30 ottobre 2026",
+  "stand": "11 dicembre 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Titolare del trattamento",
-      "body": "Marc Neumann – indirizzo nelle note legali: https://scorparc.github.io/legal/impressum_it.html\nE-mail: vardholt@gmail.com"
+      "body": "Marc Neumann – indirizzo nelle note legali: https://legal.vardholt.com/impressum_it.html\nE-mail: vardholt@gmail.com"
     },
     {
       "number": 2,

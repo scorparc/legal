@@ -3,34 +3,34 @@
   "kind": "app",
   "documents": {
     "de": {
-      "version": "2026-12-08.1",
+      "version": "2026-12-11.1",
       "title": "Datenschutzerklärung",
-      "stand": "8. Dezember 2026"
+      "stand": "11. Dezember 2026"
     },
     "en": {
-      "version": "2026-12-08.1",
+      "version": "2026-12-11.1",
       "title": "Privacy Policy",
-      "stand": "8 December 2026"
+      "stand": "11 December 2026"
     },
     "es": {
-      "version": "2026-12-08.1",
+      "version": "2026-12-11.1",
       "title": "Política de privacidad",
-      "stand": "8 de diciembre de 2026"
+      "stand": "11 de diciembre de 2026"
     },
     "fr": {
-      "version": "2026-12-08.1",
+      "version": "2026-12-11.1",
       "title": "Politique de confidentialité",
-      "stand": "8 décembre 2026"
+      "stand": "11 décembre 2026"
     },
     "it": {
-      "version": "2026-12-08.1",
+      "version": "2026-12-11.1",
       "title": "Informativa sulla privacy",
-      "stand": "8 dicembre 2026"
+      "stand": "11 dicembre 2026"
     },
     "pt": {
-      "version": "2026-12-08.1",
+      "version": "2026-12-11.1",
       "title": "Política de privacidade",
-      "stand": "8 de dezembro de 2026"
+      "stand": "11 de dezembro de 2026"
     }
   },
   "sections": [
@@ -222,27 +222,27 @@
     {
       "de": {
         "heading": "Hinweise auf weitere Apps",
-        "body": "In den Einstellungen kann ein Bereich \"Weitere Apps\" erscheinen. Die dafür verwendete Liste wird zusammen mit den Rechtstexten aus demselben öffentlichen Repository geladen, höchstens einmal alle 24 Stunden; es gilt derselbe Hinweis zur IP-Adresse wie beim Abruf der Rechtstexte. Es werden keine Angaben über dich oder deine Belege übertragen, und die Liste wird nicht personalisiert. Öffnest du einen Eintrag, wird der Google-Play-Store aufgerufen; dafür ist Google eigenständig verantwortlich. Rechtsgrundlage ist unser berechtigtes Interesse an der Information über eigene Apps (Art. 6 Abs. 1 lit. f DSGVO)."
+        "body": "In den Einstellungen kann ein Bereich \"Weitere Apps\" erscheinen. Die dafür verwendete Liste wird zusammen mit den Rechtstexten aus demselben öffentlichen Repository geladen, normalerweise höchstens einmal alle 24 Stunden (nach einem fehlgeschlagenen Versuch auch früher); es gilt derselbe Hinweis zur IP-Adresse wie beim Abruf der Rechtstexte. Es werden keine Angaben über dich oder deine Belege übertragen, und die Liste wird nicht personalisiert. Öffnest du einen Eintrag, wird der Google-Play-Store aufgerufen; dafür ist Google eigenständig verantwortlich. Rechtsgrundlage ist unser berechtigtes Interesse an der Information über eigene Apps (Art. 6 Abs. 1 lit. f DSGVO)."
       },
       "en": {
         "heading": "References to other apps",
-        "body": "Settings may show a \"More apps\" area. The list used for it is fetched together with the legal texts from the same public repository, at most once every 24 hours; the same note about your IP address applies as for fetching the legal texts. No information about you or your receipts is transmitted, and the list is not personalised. Opening an entry launches the Google Play Store, for which Google is independently responsible. The legal basis is our legitimate interest in informing you about our own apps (Art. 6(1)(f) GDPR)."
+        "body": "Settings may show a \"More apps\" area. The list used for it is fetched together with the legal texts from the same public repository, normally at most once every 24 hours (earlier after a failed attempt); the same note about your IP address applies as for fetching the legal texts. No information about you or your receipts is transmitted, and the list is not personalised. Opening an entry launches the Google Play Store, for which Google is independently responsible. The legal basis is our legitimate interest in informing you about our own apps (Art. 6(1)(f) GDPR)."
       },
       "es": {
         "heading": "Referencias a otras aplicaciones",
-        "body": "En los ajustes puede aparecer una sección \"Más aplicaciones\". La lista utilizada se descarga junto con los textos legales desde el mismo repositorio público, como máximo una vez cada 24 horas; se aplica la misma indicación sobre tu dirección IP que en la descarga de los textos legales. No se transmite ningún dato sobre ti ni sobre tus recibos, y la lista no está personalizada. Si abres una entrada, se inicia Google Play Store, del que Google es responsable de forma independiente. La base jurídica es nuestro interés legítimo en informar sobre nuestras propias aplicaciones (art. 6(1)(f) RGPD)."
+        "body": "En los ajustes puede aparecer una sección \"Más aplicaciones\". La lista utilizada se descarga junto con los textos legales desde el mismo repositorio público, normalmente como máximo una vez cada 24 horas (antes, tras un intento fallido); se aplica la misma indicación sobre tu dirección IP que en la descarga de los textos legales. No se transmite ningún dato sobre ti ni sobre tus recibos, y la lista no está personalizada. Si abres una entrada, se inicia Google Play Store, del que Google es responsable de forma independiente. La base jurídica es nuestro interés legítimo en informar sobre nuestras propias aplicaciones (art. 6(1)(f) RGPD)."
       },
       "fr": {
         "heading": "Références à d'autres applications",
-        "body": "Les paramètres peuvent afficher une rubrique \"Autres applications\". La liste utilisée est téléchargée avec les textes juridiques depuis le même dépôt public, au maximum une fois toutes les 24 heures ; la même remarque concernant ton adresse IP s'applique que pour le téléchargement des textes juridiques. Aucune information te concernant ou concernant tes tickets n'est transmise, et la liste n'est pas personnalisée. L'ouverture d'une entrée lance le Google Play Store, dont Google est responsable de manière indépendante. La base légale est notre intérêt légitime à informer sur nos propres applications (art. 6, § 1, point f, RGPD)."
+        "body": "Les paramètres peuvent afficher une rubrique \"Autres applications\". La liste utilisée est téléchargée avec les textes juridiques depuis le même dépôt public, normalement au maximum une fois toutes les 24 heures (plus tôt après une tentative échouée) ; la même remarque concernant ton adresse IP s'applique que pour le téléchargement des textes juridiques. Aucune information te concernant ou concernant tes tickets n'est transmise, et la liste n'est pas personnalisée. L'ouverture d'une entrée lance le Google Play Store, dont Google est responsable de manière indépendante. La base légale est notre intérêt légitime à informer sur nos propres applications (art. 6, § 1, point f, RGPD)."
       },
       "it": {
         "heading": "Riferimenti ad altre app",
-        "body": "Nelle impostazioni può comparire una sezione \"Altre app\". L'elenco utilizzato viene scaricato insieme ai testi legali dallo stesso repository pubblico, al massimo una volta ogni 24 ore; vale la stessa indicazione sull'indirizzo IP prevista per il recupero dei testi legali. Non vengono trasmessi dati su di te o sulle tue ricevute e l'elenco non è personalizzato. Aprendo una voce si avvia il Google Play Store, di cui Google è titolare autonomo. La base giuridica è il nostro legittimo interesse a informare sulle nostre app (art. 6, par. 1, lett. f, GDPR)."
+        "body": "Nelle impostazioni può comparire una sezione \"Altre app\". L'elenco utilizzato viene scaricato insieme ai testi legali dallo stesso repository pubblico, di norma al massimo una volta ogni 24 ore (prima, dopo un tentativo non riuscito); vale la stessa indicazione sull'indirizzo IP prevista per il recupero dei testi legali. Non vengono trasmessi dati su di te o sulle tue ricevute e l'elenco non è personalizzato. Aprendo una voce si avvia il Google Play Store, di cui Google è titolare autonomo. La base giuridica è il nostro legittimo interesse a informare sulle nostre app (art. 6, par. 1, lett. f, GDPR)."
       },
       "pt": {
         "heading": "Referências a outras aplicações",
-        "body": "Nas definições pode surgir uma secção \"Mais aplicações\". A lista utilizada é transferida juntamente com os textos legais a partir do mesmo repositório público, no máximo uma vez a cada 24 horas; aplica-se a mesma indicação sobre o teu endereço IP que na transferência dos textos legais. Não são transmitidos dados sobre ti nem sobre os teus recibos e a lista não é personalizada. Ao abrires uma entrada, é iniciada a Google Play Store, pela qual a Google é responsável de forma independente. A base jurídica é o nosso interesse legítimo em informar sobre as nossas aplicações (art. 6.º, n.º 1, al. f), RGPD)."
+        "body": "Nas definições pode surgir uma secção \"Mais aplicações\". A lista utilizada é transferida juntamente com os textos legais a partir do mesmo repositório público, normalmente no máximo uma vez a cada 24 horas (mais cedo após uma tentativa falhada); aplica-se a mesma indicação sobre o teu endereço IP que na transferência dos textos legais. Não são transmitidos dados sobre ti nem sobre os teus recibos e a lista não é personalizada. Ao abrires uma entrada, é iniciada a Google Play Store, pela qual a Google é responsável de forma independente. A base jurídica é o nosso interesse legítimo em informar sobre as nossas aplicações (art. 6.º, n.º 1, al. f), RGPD)."
       }
     },
     "legal-sync",

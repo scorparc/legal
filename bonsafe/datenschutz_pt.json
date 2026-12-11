@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-08.1",
+  "version": "2026-12-11.1",
   "language": "pt",
   "title": "Política de privacidade",
   "app": "BonSafe",
-  "stand": "8 de dezembro de 2026",
+  "stand": "11 de dezembro de 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Responsável pelo tratamento",
-      "body": "Marc Neumann – morada: ver aviso legal: https://scorparc.github.io/legal/impressum_pt.html\nE-mail: vardholt@gmail.com"
+      "body": "Marc Neumann – morada: ver aviso legal: https://legal.vardholt.com/impressum_pt.html\nE-mail: vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -59,12 +59,12 @@
     {
       "number": 11,
       "heading": "Referências a outras aplicações",
-      "body": "Nas definições pode surgir uma secção \"Mais aplicações\". A lista utilizada é transferida juntamente com os textos legais a partir do mesmo repositório público, no máximo uma vez a cada 24 horas; aplica-se a mesma indicação sobre o teu endereço IP que na transferência dos textos legais. Não são transmitidos dados sobre ti nem sobre os teus recibos e a lista não é personalizada. Ao abrires uma entrada, é iniciada a Google Play Store, pela qual a Google é responsável de forma independente. A base jurídica é o nosso interesse legítimo em informar sobre as nossas aplicações (art. 6.º, n.º 1, al. f), RGPD)."
+      "body": "Nas definições pode surgir uma secção \"Mais aplicações\". A lista utilizada é transferida juntamente com os textos legais a partir do mesmo repositório público, normalmente no máximo uma vez a cada 24 horas (mais cedo após uma tentativa falhada); aplica-se a mesma indicação sobre o teu endereço IP que na transferência dos textos legais. Não são transmitidos dados sobre ti nem sobre os teus recibos e a lista não é personalizada. Ao abrires uma entrada, é iniciada a Google Play Store, pela qual a Google é responsável de forma independente. A base jurídica é o nosso interesse legítimo em informar sobre as nossas aplicações (art. 6.º, n.º 1, al. f), RGPD)."
     },
     {
       "number": 12,
       "heading": "Consulta e atualização dos textos legais",
-      "body": "Para manter atualizados o aviso legal e a política de privacidade, a aplicação consulta os textos legais públicos do GitHub Pages ou raw.githubusercontent.com no máximo uma vez a cada 24 horas. Tecnicamente, isto transmite o teu endereço IP ao GitHub. Não nos são enviados conteúdos da aplicação nem um perfil de utilização. Sem ligação à Internet são apresentadas as versões incluídas na aplicação. A consulta baseia-se no nosso interesse legítimo em manter atualizada a informação obrigatória (art. 6.º, n.º 1, alínea f, do RGPD)."
+      "body": "Para manter atualizados o aviso legal e a política de privacidade, a aplicação transfere as versões JSON apenas de raw.githubusercontent.com, normalmente no máximo uma vez a cada 24 horas e guarda-as localmente. Após uma tentativa falhada ou numa atualização manual, a transferência pode ocorrer mais cedo. Tecnicamente, isto transmite o teu endereço IP ao GitHub. Não nos são enviados conteúdos da aplicação nem um perfil de utilização. Sem ligação à Internet são apresentadas as versões incluídas na aplicação. Se selecionares « Abrir no navegador », a versão HTML correspondente é aberta através do GitHub Pages numa aplicação externa. A consulta baseia-se no nosso interesse legítimo em manter atualizada a informação obrigatória (art. 6.º, n.º 1, alínea f, do RGPD)."
     },
     {
       "number": 13,
@@ -74,7 +74,7 @@
     {
       "number": 14,
       "heading": "Alterações a esta política",
-      "body": "Esta política é atualizada quando mudam a aplicação, os serviços utilizados ou o tratamento de dados. A versão atual está disponível na aplicação e no endereço indicado."
+      "body": "Esta política é atualizada quando mudam a aplicação, os serviços utilizados ou o tratamento de dados. A versão atual está disponível no endereço indicado."
     }
   ]
 }

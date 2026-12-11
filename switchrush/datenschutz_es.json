@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-11.1",
   "language": "es",
   "title": "Política de privacidad",
   "app": "Switch Rush",
-  "stand": "8 de octubre de 2026",
+  "stand": "11 de diciembre de 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Responsable del tratamiento",
-      "body": "Marc Neumann – dirección: véase el aviso legal: https://scorparc.github.io/legal/impressum_es.html\nCorreo electrónico: vardholt@gmail.com"
+      "body": "Marc Neumann – dirección: véase el aviso legal: https://legal.vardholt.com/impressum_es.html\nCorreo electrónico: vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -29,20 +29,25 @@
     {
       "number": 5,
       "heading": "Consulta y actualización de los textos legales",
-      "body": "Para mantener actualizado el aviso legal y la política de privacidad, la aplicación descarga las versiones JSON únicamente de raw.githubusercontent.com como máximo una vez cada 24 horas y las guarda localmente. Esto transmite técnicamente tu dirección IP a GitHub. Sin conexión a Internet se muestran las versiones incluidas en la aplicación. Si seleccionas «Abrir en el navegador», la versión HTML correspondiente se abre mediante GitHub Pages en una aplicación externa. La consulta se basa en nuestro interés legítimo por mantener actualizada la información obligatoria (art. 6, apdo. 1, letra f del RGPD)."
+      "body": "Para mantener actualizado el aviso legal y la política de privacidad, la aplicación descarga las versiones JSON únicamente de raw.githubusercontent.com, normalmente como máximo una vez cada 24 horas y las guarda localmente. Tras un intento fallido o una actualización manual, la descarga puede producirse antes. Esto transmite técnicamente tu dirección IP a GitHub. No nos envías contenido de la aplicación ni un perfil de uso. Sin conexión a Internet se muestran las versiones incluidas en la aplicación. Si seleccionas «Abrir en el navegador», la versión HTML correspondiente se abre mediante GitHub Pages en una aplicación externa. La consulta se basa en nuestro interés legítimo por mantener actualizada la información obligatoria (art. 6, apdo. 1, letra f del RGPD)."
     },
     {
       "number": 6,
+      "heading": "Valoración en Google Play",
+      "body": "A partir del segundo inicio de la aplicación y tras al menos cinco partidas, la aplicación puede abrir al volver al menú la función de valoración proporcionada por Google Play, como máximo una vez por versión. Google Play decide si aparece el diálogo. La aplicación no le entrega tu progreso. Se guardan localmente si la aplicación ya se ha iniciado alguna vez y la versión de la última solicitud."
+    },
+    {
+      "number": 7,
       "heading": "Eliminación de datos",
       "body": "Elimina todos los datos locales en Android → Aplicaciones → Switch Rush → Borrar almacenamiento, o desinstalando la aplicación. Una copia de seguridad de Android se elimina en tu cuenta de Google."
     },
     {
-      "number": 7,
+      "number": 8,
       "heading": "Tus derechos",
       "body": "Conforme al RGPD tienes, en particular, derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición, así como derecho a presentar una reclamación ante una autoridad de control. Los datos de la aplicación se guardan normalmente de forma local bajo tu control, por lo que puedes consultarlos, modificarlos o eliminarlos allí. Para los datos que Google trata en relación con la publicidad o las copias de seguridad, el contacto competente es Google."
     },
     {
-      "number": 8,
+      "number": 9,
       "heading": "Cambios de esta política",
       "body": "Esta política se actualizará cuando cambien la aplicación, los servicios utilizados o el tratamiento de datos. La versión actual está disponible en la dirección enlazada."
     }

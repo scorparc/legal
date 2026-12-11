@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-11.1",
   "language": "de",
   "title": "Datenschutzerklärung",
   "app": "BabyLog",
-  "stand": "8. Oktober 2026",
+  "stand": "11. Dezember 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Verantwortlicher",
-      "body": "Marc Neumann – Anschrift siehe Impressum: https://scorparc.github.io/legal/impressum.html\nE-Mail: vardholt@gmail.com"
+      "body": "Marc Neumann – Anschrift siehe Impressum: https://legal.vardholt.com/impressum.html\nE-Mail: vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -19,27 +19,42 @@
     {
       "number": 3,
       "heading": "Pro, Sicherung und Löschung",
-      "body": "BabyLog Pro wird einmalig über Google Play gekauft; Google verarbeitet Zahlungs- und Kontodaten. CSV/PDF-Exporte, lokale Sicherungen und das Teilen erfolgen nur auf deine aktive Auswahl. Lösche Einträge in der App oder alle lokalen Daten über Android."
+      "body": "BabyLog Pro wird einmalig über Google Play gekauft; Google verarbeitet Zahlungs- und Kontodaten. CSV/PDF-Exporte, lokale Sicherungen und das Teilen erfolgen nur auf deine aktive Auswahl. Lösche Einträge in der App oder alle lokalen Daten über Android.\nDie Sicherungsdatei enthält die Kinderprofile, Einträge, Erinnerungen und Fotos. Die Partner-Datei zum Abgleich mit einem zweiten Handy enthält Namen und Geburtsdaten aller Kinder sowie alle abgeschlossenen Einträge einschließlich der Gesundheitsangaben. Beide Dateien sind nicht verschlüsselt (JSON); gib sie nur an Personen und Dienste weiter, denen du vertraust. Zum Teilen legt die App Exportdateien in ihrem Cache ab. Bis einschließlich Version 1.9.2 bleiben sie dort, bis sie überschrieben werden oder Android oder du den Cache leert; neuere Versionen entfernen sie beim App-Start, wenn sie älter als einen Tag sind.\nLöschst du ein Kinderprofil, werden das Profil, sein Foto und seine Einträge entfernt. Zugehörige Erinnerungen bleiben ohne Zuordnung bestehen, bis du sie löschst. Versionen nach 1.9.2 speichern außerdem eine zufällige Kennung des gelöschten Profils, damit eine Partner-Datei es nicht wiederherstellt."
     },
     {
       "number": 4,
-      "heading": "Hinweise auf weitere Apps",
-      "body": "Im Bereich „Mehr“ kann ein Abschnitt „Weitere Apps“ erscheinen. Die dafür verwendete Liste wird zusammen mit den Rechtstexten aus demselben öffentlichen Repository geladen, höchstens einmal alle 24 Stunden; es gilt derselbe Hinweis zur IP-Adresse wie beim Abruf der Rechtstexte. Es werden keine Angaben über dich oder die Einträge zu deinem Kind übertragen, und die Liste wird nicht personalisiert. Öffnest du einen Eintrag, wird der Google-Play-Store aufgerufen; dafür ist Google eigenständig verantwortlich. Rechtsgrundlage ist unser berechtigtes Interesse an der Information über eigene Apps (Art. 6 Abs. 1 lit. f DSGVO)."
+      "heading": "Erinnerungen und Benachrichtigungen",
+      "body": "Erinnerungen werden lokal auf deinem Gerät geplant; ein Benachrichtigungsserver wird nicht genutzt. Dafür fragt die App die Android-Benachrichtigungsberechtigung ab, liest die Zeitzone des Geräts (keinen Standort) und plant offene Erinnerungen nach einem Neustart oder App-Update erneut. Die Berechtigung kannst du jederzeit in den Android-Einstellungen widerrufen."
     },
     {
       "number": 5,
-      "heading": "Abruf und Aktualisierung der Rechtstexte",
-      "body": "Damit Impressum und Datenschutzerklärung aktuell bleiben, ruft die App die öffentlichen Rechtstexte von GitHub Pages beziehungsweise raw.githubusercontent.com höchstens einmal alle 24 Stunden ab. Dabei wird technisch bedingt deine IP-Adresse an GitHub übertragen. Es werden keine App-Inhalte oder Nutzungsprofile an uns übermittelt. Ohne Internetverbindung werden die mit der App ausgelieferten Fassungen angezeigt. Der Abruf erfolgt in unserem berechtigten Interesse an aktuellen Pflichtinformationen (Art. 6 Abs. 1 lit. f DSGVO)."
+      "heading": "Widget auf dem Startbildschirm",
+      "body": "Wenn du das BabyLog-Widget auf deinen Startbildschirm legst, zeigt es den Namen des Kindes und das letzte Ereignis außerhalb der App an. Jeder, der deinen Bildschirm sieht, kann das lesen."
     },
     {
       "number": 6,
+      "heading": "Bewertung in Google Play",
+      "body": "Nach dem Speichern eines Eintrags kann die App die von Google Play bereitgestellte Bewertungsfunktion öffnen: frühestens ab fünf Einträgen und ab dem zweiten Nutzungstag, nicht nachts und nicht während ein Timer läuft, und höchstens alle 120 Tage. Ob der Dialog erscheint, entscheidet Google Play. Die App übergibt dabei keine Einträge. Lokal gespeichert wird der Zeitpunkt der letzten Anfrage. „BabyLog bewerten“ im Bereich „Mehr“ öffnet die Seite der App in Google Play."
+    },
+    {
+      "number": 7,
+      "heading": "Hinweise auf weitere Apps",
+      "body": "Im Bereich „Mehr“ kann ein Abschnitt „Weitere Apps“ erscheinen. Die dafür verwendete Liste wird zusammen mit den Rechtstexten aus demselben öffentlichen Repository geladen, normalerweise höchstens einmal alle 24 Stunden (nach einem fehlgeschlagenen Versuch auch früher); es gilt derselbe Hinweis zur IP-Adresse wie beim Abruf der Rechtstexte. Es werden keine Angaben über dich oder die Einträge zu deinem Kind übertragen, und die Liste wird nicht personalisiert. Öffnest du einen Eintrag, wird der Google-Play-Store aufgerufen; dafür ist Google eigenständig verantwortlich. Rechtsgrundlage ist unser berechtigtes Interesse an der Information über eigene Apps (Art. 6 Abs. 1 lit. f DSGVO)."
+    },
+    {
+      "number": 8,
+      "heading": "Abruf und Aktualisierung der Rechtstexte",
+      "body": "Damit Impressum und Datenschutzerklärung aktuell bleiben, lädt die App die JSON-Fassungen ausschließlich von raw.githubusercontent.com, normalerweise höchstens einmal alle 24 Stunden und speichert sie lokal. Nach einem fehlgeschlagenen Versuch oder bei einer manuellen Aktualisierung kann der Abruf auch früher erfolgen. Dabei wird technisch bedingt deine IP-Adresse an GitHub übertragen. Es werden keine App-Inhalte oder Nutzungsprofile an uns übermittelt. Ohne Internetverbindung zeigt die App die mitgelieferten Fassungen. Wenn du „Im Browser öffnen“ auswählst, wird die entsprechende HTML-Fassung über GitHub Pages in einer externen Anwendung geöffnet. Der Abruf erfolgt in unserem berechtigten Interesse an aktuellen Pflichtinformationen (Art. 6 Abs. 1 lit. f DSGVO)."
+    },
+    {
+      "number": 9,
       "heading": "Deine Rechte",
       "body": "Du hast nach der DSGVO insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde. Da die App-Daten grundsätzlich lokal bei dir liegen, kannst du sie dort selbst einsehen, ändern oder löschen. Für Daten in einem freiwillig genutzten Google-Konto ist Google der zuständige Ansprechpartner."
     },
     {
-      "number": 7,
+      "number": 10,
       "heading": "Änderungen dieser Erklärung",
-      "body": "Diese Datenschutzerklärung wird bei Änderungen der App, der eingesetzten Dienste oder der Datenverarbeitung angepasst. Die jeweils aktuelle Fassung ist in der App und unter der verlinkten Adresse abrufbar."
+      "body": "Diese Datenschutzerklärung wird bei Änderungen der App, der eingesetzten Dienste oder der Datenverarbeitung angepasst. Die jeweils aktuelle Fassung ist unter der verlinkten Adresse abrufbar."
     }
   ]
 }

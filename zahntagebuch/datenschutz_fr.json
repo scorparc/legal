@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-11.1",
   "language": "fr",
   "title": "Politique de confidentialité",
   "app": "ZahnTagebuch",
-  "stand": "8 octobre 2026",
+  "stand": "11 décembre 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Responsable du traitement",
-      "body": "Marc Neumann – adresse : voir les mentions légales : https://scorparc.github.io/legal/impressum_fr.html\nE-mail : vardholt@gmail.com"
+      "body": "Marc Neumann – adresse : voir les mentions légales : https://legal.vardholt.com/impressum_fr.html\nE-mail : vardholt@gmail.com"
     },
     {
       "number": 2,
       "heading": "Principe de base : stockage local et transferts facultatifs",
-      "body": "ZahnTagebuch est une application hors ligne destinée à documenter les dents de lait et le changement de dentition. Les noms et dates de naissance des enfants, photos de profil, événements dentaires datés, notes, montants facultatifs de la petite souris, photos dentaires et rappels sont d'abord conservés en local. Aucun compte n'est nécessaire. Les données ne quittent l'appareil que lorsque tu partages une sauvegarde locale via la boîte de dialogue système ou que tu lances volontairement une sauvegarde Google Drive. Les saisies peuvent contenir des informations personnelles et liées à la santé des enfants."
+      "body": "ZahnTagebuch est une application hors ligne destinée à documenter les dents de lait et le changement de dentition. Les noms et dates de naissance des enfants, photos de profil, événements dentaires datés, notes, montants facultatifs de la petite souris, photos dentaires et rappels sont d'abord conservés en local. Aucun compte n'est nécessaire. Ces données ne quittent l'appareil que lorsque tu partages une sauvegarde locale via la boîte de dialogue système ou que tu utilises la sauvegarde Google Drive. Selon la version de l'application, la sauvegarde Drive peut aussi s'exécuter automatiquement au démarrage de l'application (voir « Sauvegarde locale, partage et Google Drive »). Les saisies peuvent contenir des informations personnelles et liées à la santé des enfants."
     },
     {
       "number": 3,
@@ -29,37 +29,42 @@
     {
       "number": 5,
       "heading": "Sauvegarde locale, partage et Google Drive",
-      "body": "Tu peux exporter et importer tes données, photos comprises, dans un fichier de sauvegarde local ou générer le schéma dentaire comme image. Le partage ne se fait que par la boîte de dialogue système que tu ouvres activement. Lorsque tu lances volontairement une sauvegarde Google Drive, les données sont transférées dans la zone masquée appDataFolder de ton compte Google Drive. L'application ne peut pas accéder aux autres fichiers Drive. Tu peux supprimer la sauvegarde Drive dans l'application à tout moment."
+      "body": "Tu peux exporter et importer tes données, photos comprises, dans un fichier de sauvegarde local ou générer le schéma dentaire comme image. Le partage ne se fait que par la boîte de dialogue système que tu ouvres activement.\nLa sauvegarde Google Drive est une fonction Pro. Elle transfère tes données, y compris les informations sur tes enfants et les photos, dans la zone masquée appDataFolder de ton compte Google Drive. L'application ne peut pas accéder aux autres fichiers Drive. Pour la sauvegarde, tu te connectes avec ton compte Google ; l'application peut ensuite rétablir cette connexion sans que tu choisisses à nouveau le compte. Google traite à cette occasion des données de compte et de connexion.\nJusqu'à la version 1.0.3 incluse, après ta première sauvegarde manuelle sur Drive, l'application envoie de nouveau la sauvegarde automatiquement et sans te le demander à son démarrage, dès que la dernière sauvegarde atteint l'âge de l'intervalle réglé (30 jours par défaut, réglable de 1 à 90 jours). Cela ne peut pas être désactivé. Une sauvegarde Drive supprimée peut ainsi aussi être recréée automatiquement.\nÀ partir de la version 1.0.4, la sauvegarde automatique sur Drive est un interrupteur désactivé par défaut. Si tu supprimes la sauvegarde Drive dans l'application, elle est de nouveau désactivée.\nTu peux supprimer la sauvegarde Drive dans l'application."
     },
     {
       "number": 6,
       "heading": "Google Play : achat et évaluation",
-      "body": "ZahnTagebuch Pro est un achat intégré unique. Google Play traite les données de paiement et du compte ; l'application ne conserve que le statut de l'achat. Après la troisième dent enregistrée, l'application peut ouvrir une fois la fonction d'évaluation fournie par Google Play. L'application ne transmet aucune donnée dentaire, de profil ou de sauvegarde par cette fonction."
+      "body": "ZahnTagebuch Pro est un achat intégré unique. Google Play traite les données de paiement et du compte ; l'application ne conserve que le statut de l'achat. Dès qu'au moins deux dents sont enregistrées, l'application peut ouvrir après une saisie la fonction d'évaluation fournie par Google Play, au maximum une fois tous les 120 jours. Google Play décide si la boîte de dialogue s'affiche réellement. La date de la dernière demande est enregistrée localement à cette fin. Si tu touches l'option d'évaluation de l'application dans les paramètres, la page de l'application s'ouvre sur Google Play. L'application ne transmet aucune donnée dentaire, de profil ou de sauvegarde par cette fonction."
     },
     {
       "number": 7,
       "heading": "Suppression des données",
-      "body": "Supprime les entrées ou profils d'enfants individuels dans l'application. Supprime toutes les données locales en désinstallant l'application ou via l'effacement du stockage Android. Supprime une sauvegarde Drive dans l'application ou dans ton compte Google."
+      "body": "Supprime les entrées ou profils d'enfants individuels dans l'application. Un profil d'enfant supprimé reste d'abord entièrement conservé dans la corbeille pendant 30 jours. Tu peux l'y restaurer ou le supprimer définitivement tout de suite ; après 30 jours, l'application le supprime définitivement au démarrage suivant. Les profils de la corbeille ne font pas partie des sauvegardes. Supprime toutes les données locales en désinstallant l'application ou via l'effacement du stockage Android. Supprime une sauvegarde Drive dans l'application ou dans ton compte Google."
     },
     {
       "number": 8,
-      "heading": "Références à d'autres applications",
-      "body": "Les paramètres peuvent afficher une rubrique « Autres applications ». La liste utilisée est téléchargée avec les textes juridiques depuis le même dépôt public, au maximum une fois toutes les 24 heures ; la même remarque concernant ton adresse IP s'applique que pour le téléchargement des textes juridiques. Aucune information te concernant, concernant tes enfants ou leurs dents n'est transmise, et la liste n'est pas personnalisée. L'ouverture d'une entrée lance le Google Play Store, dont Google est responsable de manière indépendante. La base légale est notre intérêt légitime à informer sur nos propres applications (art. 6, § 1, point f, RGPD)."
+      "heading": "Verrouillage facultatif de l'application",
+      "body": "Tu peux activer un verrouillage et déverrouiller ensuite l'application par empreinte digitale, reconnaissance faciale ou code de l'appareil. Android effectue la vérification ; l'application ne reçoit que le résultat, ni données biométriques ni code. Il est enregistré localement si le verrouillage est activé."
     },
     {
       "number": 9,
-      "heading": "Consultation et mise à jour des textes légaux",
-      "body": "Pour maintenir à jour les mentions légales et la politique de confidentialité, l'application consulte les textes légaux publics de GitHub Pages ou raw.githubusercontent.com au maximum une fois toutes les 24 heures. Cette opération transmet techniquement ton adresse IP à GitHub. Aucun contenu de l'application ni profil d'utilisation ne nous est transmis. Sans connexion Internet, les versions intégrées à l'application sont affichées. La consultation repose sur notre intérêt légitime à maintenir à jour les informations obligatoires (art. 6, par. 1, point f du RGPD)."
+      "heading": "Références à d'autres applications",
+      "body": "Les paramètres peuvent afficher une rubrique « Autres applications ». La liste utilisée est téléchargée avec les textes juridiques depuis le même dépôt public, normalement au maximum une fois toutes les 24 heures (plus tôt après une tentative échouée) ; la même remarque concernant ton adresse IP s'applique que pour le téléchargement des textes juridiques. Aucune information te concernant, concernant tes enfants ou leurs dents n'est transmise, et la liste n'est pas personnalisée. L'ouverture d'une entrée lance le Google Play Store, dont Google est responsable de manière indépendante. La base légale est notre intérêt légitime à informer sur nos propres applications (art. 6, § 1, point f, RGPD)."
     },
     {
       "number": 10,
+      "heading": "Consultation et mise à jour des textes légaux",
+      "body": "Pour maintenir à jour les mentions légales et la politique de confidentialité, l'application télécharge les versions JSON uniquement depuis raw.githubusercontent.com, normalement au maximum une fois toutes les 24 heures et les conserve localement. Après une tentative échouée ou lors d'une actualisation manuelle, le téléchargement peut avoir lieu plus tôt. Cette opération transmet techniquement ton adresse IP à GitHub. Aucun contenu de l'application ni profil d'utilisation ne nous est transmis. Sans connexion Internet, les versions intégrées à l'application sont affichées. Si tu sélectionnes « Ouvrir dans le navigateur », la version HTML correspondante est ouverte via GitHub Pages dans une application externe. La consultation repose sur notre intérêt légitime à maintenir à jour les informations obligatoires (art. 6, par. 1, point f du RGPD)."
+    },
+    {
+      "number": 11,
       "heading": "Tes droits",
       "body": "En vertu du RGPD, tu disposes notamment des droits d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition, ainsi que du droit d'introduire une réclamation auprès d'une autorité de contrôle. Les données de l'application sont généralement conservées localement sous ton contrôle ; tu peux donc les consulter, les modifier ou les supprimer. Pour les données d'un compte Google utilisé volontairement, Google est l'interlocuteur compétent."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Modifications de cette politique",
-      "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible dans l'application et à l'adresse indiquée."
+      "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible à l'adresse indiquée."
     }
   ]
 }

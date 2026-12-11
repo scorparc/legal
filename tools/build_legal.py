@@ -4,10 +4,12 @@ Sources (edit these, never the generated files):
     content/imprint.json            one imprint for all apps and websites
     content/blocks.json             standard privacy sections shared by many
     content/apps/<slug>.json        one privacy policy per app or website
+    content/kidcento.json           KidCento privacy policy (own format and layout)
 
 Generated (do not edit):
     impressum[_<lang>].json/.html
-    <slug>/datenschutz[_<lang>].json/.html
+    <slug>/datenschutz[_<lang>].json/.html    (only slugs listed in manifest.json)
+    kidcento/<lang>/privacy|imprint.json/.html
 
 Usage:
     python tools/build_legal.py                  # build everything
@@ -29,8 +31,12 @@ from pathlib import Path
 LEGAL = Path(__file__).resolve().parents[1]
 CONTENT = LEGAL / "content"
 LANGUAGES = ("de", "en", "es", "fr", "it", "pt")
-# Hand-designed copies of the central imprint; --check keeps their text in step.
-IMPRINT_COPIES = {"de": "kidcento/de/imprint.json", "en": "kidcento/en/imprint.json"}
+KIDCENTO_STYLE = (
+    "body{max-width:760px;margin:40px auto;padding:0 24px;background:#fff;color:#17212f;"
+    "font:17px/1.65 system-ui,sans-serif}h1{line-height:1.2}h2{font-size:21px;margin-top:32px}"
+    "p{overflow-wrap:anywhere}a{color:#174db6}nav{display:flex;gap:20px;flex-wrap:wrap}"
+    "small{color:#4b5563}"
+)
 
 
 def load(path: Path) -> dict:
@@ -42,7 +48,11 @@ def suffix(language: str) -> str:
 
 
 def app_slugs() -> list[str]:
-    return sorted(p.stem for p in (CONTENT / "apps").glob("*.json") if not p.stem.startswith("_"))
+    """Slugs listed in manifest.json; unlisted sources are drafts and are not built."""
+    return sorted(
+        slug for slug in load(LEGAL / "manifest.json")["apps"]
+        if (CONTENT / "apps" / f"{slug}.json").is_file()
+    )
 
 
 def make_privacy(slug: str, language: str, blocks: dict) -> dict:
@@ -97,15 +107,51 @@ def render_html(document: dict, stylesheet: str, note: str) -> str:
     )
 
 
+def render_kidcento(document: dict, language: str, page: str, source: dict) -> str:
+    """One-line page in the KidCento layout."""
+    other = "en" if language == "de" else "de"
+    nav = source["nav"]
+    title = html.escape(document["title"])
+    sections = "".join(
+        f"<section><h2>{html.escape(item['heading'])}</h2><p>"
+        + html.escape(item["body"]).replace("\n", "<br>")
+        + "</p></section>"
+        for item in document["sections"]
+    )
+    if page == "privacy":
+        hosting = source["webHosting"]
+        sections += (
+            f"<section><h2>{html.escape(hosting['heading'], quote=False)}</h2>"
+            f"<p>{html.escape(hosting['body'], quote=False)}</p>"
+            f'<p><a href="{hosting["linkUrl"]}">{html.escape(hosting["linkText"])}</a></p></section>'
+        )
+    return (
+        f'<!doctype html><html lang="{language}"><head><meta charset="utf-8">'
+        '<meta name="viewport" content="width=device-width,initial-scale=1">'
+        f"<title>KidCento – {title}</title><style>{KIDCENTO_STYLE}</style></head><body>"
+        f'<nav><a href="../{other}/{page}.html">{other.upper()}</a>'
+        f'<a href="privacy.html">{nav["privacy"]}</a>'
+        f'<a href="imprint.html">{nav["imprint"]}</a></nav>'
+        f"<main><p>KidCento · Vardholt</p><h1>{title}</h1><small>{document['updated']}</small>"
+        f"{sections}</main></body></html>"
+    )
+
+
 def outputs(slugs: list[str], with_imprint: bool):
     """Yields (path, text, parsed document or None) for every generated file."""
     blocks = load(CONTENT / "blocks.json")
     notes = load(CONTENT / "translation-notes.json")
     if with_imprint:
-        for language, document in load(CONTENT / "imprint.json").items():
+        imprint = load(CONTENT / "imprint.json")
+        for language, document in imprint.items():
             name = f"impressum{suffix(language)}"
             yield LEGAL / f"{name}.json", render_json(document), document
             yield LEGAL / f"{name}.html", render_html(document, "style.css", notes[language]), None
+        for language, source in load(CONTENT / "kidcento.json").items():
+            folder = LEGAL / "kidcento" / language
+            for page, document in (("privacy", source["privacy"]), ("imprint", imprint[language])):
+                yield folder / f"{page}.json", render_json(document), document
+                yield folder / f"{page}.html", render_kidcento(document, language, page, source), None
     for slug in slugs:
         for language in load(CONTENT / "apps" / f"{slug}.json")["documents"]:
             document = make_privacy(slug, language, blocks)
@@ -139,12 +185,6 @@ def main() -> None:
             path.write_text(text, encoding="utf-8", newline="\n")
 
     if args.check:
-        if not args.app:
-            imprint = load(CONTENT / "imprint.json")
-            differing += [
-                copy for language, copy in IMPRINT_COPIES.items()
-                if load(LEGAL / copy)["sections"] != imprint[language]["sections"]
-            ]
         print("\n".join(differing) if differing else "all generated files match content/")
         sys.exit(1 if differing else 0)
 

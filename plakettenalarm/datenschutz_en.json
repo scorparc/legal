@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-10.1",
+  "version": "2026-12-11.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "PlakettenAlarm",
-  "stand": "10 December 2026",
+  "stand": "11 December 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Controller",
-      "body": "Marc Neumann – postal address: see legal notice: https://scorparc.github.io/legal/impressum_en.html\nEmail: vardholt@gmail.com"
+      "body": "Marc Neumann – postal address: see legal notice: https://legal.vardholt.com/impressum_en.html\nEmail: vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -34,7 +34,7 @@
     {
       "number": 6,
       "heading": "External links and partner identifiers",
-      "body": "When you open an offer, you leave the app and the provider's privacy policy applies. Links may contain a partner identifier used to attribute the visit; we do not send the provider additional app data."
+      "body": "When you open an offer, you leave the app; the page opens in your browser and the provider's privacy policy applies. The address opened may differ depending on the vehicle class.\nOffers marked as advertising contain an affiliate link (currently to the comparison calculator of Covomo). If you take out an insurance policy through it, we may receive a commission, at no extra cost to you. Such a link contains our partner identifier and an additional identifier (sub-ID) made up of three items: the place in the app where you tapped (start page “home”, vehicle view “vehicle”, comparison “compare” or checklist “checklist”), the vehicle class (e-scooter, moped or S-pedelec) and the insurance year, for example “vehicle_escooter_2027”. It does not contain the vehicle name, insurance numbers or any device or user identifiers. The provider may set cookies in your browser to attribute a purchase."
     },
     {
       "number": 7,
@@ -44,7 +44,7 @@
     {
       "number": 8,
       "heading": "No analytics or advertising trackers",
-      "body": "The app uses no analytics tools, advertising networks or tracking and processes no advertising IDs."
+      "body": "The app contains no analytics tools and no advertising SDKs and processes no advertising IDs. For affiliate links, see “External links and partner identifiers”."
     },
     {
       "number": 9,
@@ -59,7 +59,7 @@
     {
       "number": 11,
       "heading": "Changes to this policy",
-      "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available in the app and at the linked address."
+      "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available at the linked address."
     }
   ]
 }

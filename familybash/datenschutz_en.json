@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-06.1",
+  "version": "2026-12-11.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "FamilyBash",
-  "stand": "6 December 2026",
+  "stand": "11 December 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Controller",
-      "body": "Marc Neumann – postal address: see legal notice: https://scorparc.github.io/legal/impressum_en.html\nEmail: vardholt@gmail.com"
+      "body": "Marc Neumann – postal address: see legal notice: https://legal.vardholt.com/impressum_en.html\nEmail: vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -49,7 +49,7 @@
     {
       "number": 9,
       "heading": "Fetching and updating the legal texts",
-      "body": "To keep the legal notice and privacy policy current, the app fetches the public legal texts from raw.githubusercontent.com (GitHub) at most once every 24 hours, without you having to do anything. This technically transmits your IP address to GitHub. No app content or usage profile is transmitted to us. Without an internet connection, the versions bundled with the app are shown. The fetch is based on our legitimate interest in keeping mandatory information current (Art. 6(1)(f) GDPR)."
+      "body": "To keep the legal notice and privacy policy current, the app fetches the public legal texts from raw.githubusercontent.com (GitHub) normally at most once every 24 hours, without you having to do anything; earlier after a failed attempt. This technically transmits your IP address to GitHub. No app content or usage profile is transmitted to us. Without an internet connection, the versions bundled with the app are shown. The fetch is based on our legitimate interest in keeping mandatory information current (Art. 6(1)(f) GDPR)."
     },
     {
       "number": 10,
@@ -59,7 +59,7 @@
     {
       "number": 11,
       "heading": "Changes to this policy",
-      "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available in the app and at the linked address."
+      "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available at the linked address."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Datenschutzerklärung",
-  "updated": "2026-10-29",
+  "updated": "2026-12-11",
   "sections": [
     {
       "heading": "1. App und Verantwortlicher",
@@ -9,7 +9,7 @@
     },
     {
       "heading": "2. Daten auf deinem Gerät",
-      "body": "Die App speichert von dir eingegebene Kindernamen und Avatarfarben, Taschengeldpläne, Beträge, Währung, Buchungsarten, Kategorien, Beschreibungen, Buchungs- und Plandaten sowie Sparziele. Hinzu kommen Einstellungen wie Sprache, Darstellung und Einrichtungsstatus. Diese Daten liegen in der lokalen App-Datenbank bzw. im App-Speicher. Es gibt kein Benutzerkonto, keinen eigenen App-Server, keine automatische Cloud-Synchronisierung und keine Werbe-, Analyse- oder Crash-Reporting-Dienste. Wir als Anbieter erhalten die Namen und Buchungsdaten nicht über die App. Die App richtet sich an Erwachsene; Kinder benötigen kein eigenes Konto. Zusätzlich bleiben Aufgaben, Wiederholungen, Erledigungsdaten und zugehörige Belohnungsbuchungen sowie Sparbonus-Einstellungen und Bonusbuchungen lokal gespeichert. Statistiken werden aus diesen lokalen Buchungen berechnet. Für die optionale Eltern-PIN werden ein zufälliger Salt und ein PBKDF2-Hash gespeichert, nicht die PIN im Klartext. Fehlversuchszähler, Sperrzeit und die aktive Kindansicht bleiben lokal erhalten. Die PIN schützt App-Navigation, ersetzt aber keine Android-Gerätesperre."
+      "body": "Die App speichert von dir eingegebene Kindernamen und ausgewählte Avatare, Taschengeldpläne, Beträge, Währung, Buchungsarten, Kategorien, Beschreibungen, Buchungs- und Plandaten sowie Sparziele. Hinzu kommen Einstellungen wie Sprache, Darstellung und Einrichtungsstatus. Diese Daten liegen in der lokalen App-Datenbank bzw. im App-Speicher. Es gibt kein Benutzerkonto, keinen eigenen App-Server, keine automatische Cloud-Synchronisierung und keine Werbe-, Analyse- oder Crash-Reporting-Dienste. Wir als Anbieter erhalten die Namen und Buchungsdaten nicht über die App. Die App richtet sich an Erwachsene; Kinder benötigen kein eigenes Konto. Zusätzlich bleiben Aufgaben, Wiederholungen, Erledigungsdaten und zugehörige Belohnungsbuchungen sowie Sparbonus-Einstellungen und Bonusbuchungen lokal gespeichert. Statistiken werden aus diesen lokalen Buchungen berechnet. Für die optionale Eltern-PIN werden ein zufälliger Salt und ein PBKDF2-Hash gespeichert, nicht die PIN im Klartext. Fehlversuchszähler, Sperrzeit und die aktive Kindansicht bleiben lokal erhalten. Die PIN schützt App-Navigation, ersetzt aber keine Android-Gerätesperre."
     },
     {
       "heading": "3. Premium und Google Play",

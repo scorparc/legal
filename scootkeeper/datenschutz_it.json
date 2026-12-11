@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-21.1",
+  "version": "2026-12-11.1",
   "language": "it",
   "title": "Informativa sulla privacy",
   "app": "ScootKeeper",
-  "stand": "21 novembre 2026",
+  "stand": "11 dicembre 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Titolare del trattamento",
-      "body": "Marc Neumann – indirizzo: vedi note legali: https://scorparc.github.io/legal/impressum_it.html\nE-mail: vardholt@gmail.com"
+      "body": "Marc Neumann – indirizzo: vedi note legali: https://legal.vardholt.com/impressum_it.html\nE-mail: vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -34,7 +34,7 @@
     {
       "number": 6,
       "heading": "Esportazioni e condivisione",
-      "body": "Le esportazioni PDF, CSV e calendario vengono create localmente e condivise solo quando apri attivamente il dialogo di condivisione del sistema. Scegli tu il destinatario."
+      "body": "Le esportazioni PDF, CSV e calendario vengono create localmente e condivise solo quando apri attivamente il dialogo di condivisione del sistema. Scegli tu il destinatario. Puoi inoltre creare un backup locale come file ZIP, salvarlo o inoltrarlo tramite il dialogo di condivisione e reimportarlo con il selettore di file. Contiene tutti i dati dell'app, compresi numeri di telaio e foto, e non è cifrato."
     },
     {
       "number": 7,
@@ -43,23 +43,33 @@
     },
     {
       "number": 8,
-      "heading": "Cancellazione dei dati",
-      "body": "Rimuovi tutti i dati locali disinstallando l'app o usando l'opzione per cancellare lo spazio di archiviazione di Android. Elimina un backup Drive nel tuo account Google, in Google Drive → Impostazioni → Gestisci app → ScootKeeper."
+      "heading": "Blocco app facoltativo",
+      "body": "Puoi attivare un blocco e poi sbloccare l'app con la biometria o con PIN o sequenza del dispositivo. La verifica è eseguita da Android; l'app riceve solo il risultato, né dati biometrici né il PIN. Viene salvato localmente se il blocco è attivo."
     },
     {
       "number": 9,
-      "heading": "Recupero e aggiornamento dei testi legali",
-      "body": "Per mantenere aggiornati le note legali e l'informativa sulla privacy, l'app recupera i testi legali pubblici da GitHub Pages o raw.githubusercontent.com al massimo una volta ogni 24 ore. Tecnicamente ciò trasmette il tuo indirizzo IP a GitHub. A noi non vengono trasmessi contenuti dell'app né profili di utilizzo. Senza connessione Internet vengono mostrate le versioni incluse nell'app. Il recupero si basa sul nostro legittimo interesse a mantenere aggiornate le informazioni obbligatorie (art. 6, par. 1, lett. f GDPR)."
+      "heading": "Cancellazione dei dati",
+      "body": "Rimuovi tutti i dati locali disinstallando l'app o usando l'opzione per cancellare lo spazio di archiviazione di Android. Elimina un backup Drive nel tuo account Google, in Google Drive → Impostazioni → Gestisci app → ScootKeeper.\nI monopattini eliminati, con le relative registrazioni e foto, restano dapprima 30 giorni nel cestino. Lì puoi ripristinarli o eliminarli definitivamente; in seguito l'app li elimina definitivamente all'avvio successivo."
     },
     {
       "number": 10,
+      "heading": "Riferimenti ad altre app",
+      "body": "Nelle impostazioni può comparire una sezione «Altre app». L'elenco utilizzato viene scaricato insieme ai testi legali dallo stesso repository pubblico; per motivi tecnici GitHub riceve il tuo indirizzo IP. Non vengono trasmessi dati sul veicolo, sulla manutenzione o sull'uso e l'elenco non è personalizzato. Aprendo una voce si avvia il Google Play Store, di cui Google è titolare autonomo."
+    },
+    {
+      "number": 11,
+      "heading": "Recupero e aggiornamento dei testi legali",
+      "body": "Per mantenere aggiornati le note legali e l'informativa sulla privacy, l'app scarica le versioni JSON esclusivamente da raw.githubusercontent.com, di norma al massimo una volta ogni 24 ore e le conserva in locale. Dopo un tentativo non riuscito o un aggiornamento manuale, il recupero può avvenire prima. Tecnicamente ciò trasmette il tuo indirizzo IP a GitHub. A noi non vengono trasmessi contenuti dell'app né profili di utilizzo. Senza connessione Internet vengono mostrate le versioni incluse nell'app. Se selezioni « Apri nel browser », la corrispondente versione HTML viene aperta tramite GitHub Pages in un'applicazione esterna. Il recupero si basa sul nostro legittimo interesse a mantenere aggiornate le informazioni obbligatorie (art. 6, par. 1, lett. f GDPR)."
+    },
+    {
+      "number": 12,
       "heading": "I tuoi diritti",
       "body": "Ai sensi del GDPR hai in particolare diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità e opposizione, nonché il diritto di proporre reclamo a un'autorità di controllo. I dati dell'app sono generalmente conservati localmente sotto il tuo controllo, quindi puoi consultarli, modificarli o eliminarli lì. Per i dati di un account Google utilizzato volontariamente, il referente competente è Google."
     },
     {
-      "number": 11,
+      "number": 13,
       "heading": "Modifiche alla presente informativa",
-      "body": "La presente informativa viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione attuale è disponibile nell'app e all'indirizzo indicato."
+      "body": "La presente informativa viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione attuale è disponibile all'indirizzo indicato."
     }
   ]
 }

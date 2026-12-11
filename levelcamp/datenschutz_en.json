@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-30.1",
+  "version": "2026-12-11.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "LevelCamp",
-  "stand": "30 October 2026",
+  "stand": "11 December 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Controller",
-      "body": "Marc Neumann – address see legal notice: https://scorparc.github.io/legal/impressum_en.html\nEmail: vardholt@gmail.com"
+      "body": "Marc Neumann – address see legal notice: https://legal.vardholt.com/impressum_en.html\nEmail: vardholt@gmail.com"
     },
     {
       "number": 2,

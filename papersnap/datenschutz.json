@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-05.2",
+  "version": "2026-12-11.1",
   "language": "de",
   "title": "Datenschutzerklärung",
   "app": "PaperSnap",
-  "stand": "5. November 2026",
+  "stand": "11. Dezember 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Verantwortlicher",
-      "body": "Marc Neumann – Anschrift siehe Impressum: https://scorparc.github.io/legal/impressum.html\nE-Mail: vardholt@gmail.com"
+      "body": "Marc Neumann – Anschrift siehe Impressum: https://legal.vardholt.com/impressum.html\nE-Mail: vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -44,7 +44,7 @@
     {
       "number": 8,
       "heading": "Rechtstexte und App-Empfehlungen",
-      "body": "Höchstens einmal täglich lädt die App die aktuelle Datenschutzerklärung, das Impressum und die Liste unserer weiteren Apps von GitHub (raw.githubusercontent.com, Anbieter GitHub, Inc.). Dabei werden technisch bedingt deine IP-Adresse sowie Android-Version und Gerätemodell übertragen. Dokumente werden nicht mitgesendet."
+      "body": "Normalerweise höchstens einmal in 24 Stunden (nach einem fehlgeschlagenen Versuch auch früher) lädt die App die aktuelle Datenschutzerklärung, das Impressum und die Liste unserer weiteren Apps von GitHub (raw.githubusercontent.com, Anbieter GitHub, Inc.). Dabei werden technisch bedingt deine IP-Adresse sowie Android-Version und Gerätemodell übertragen. Dokumente werden nicht mitgesendet."
     },
     {
       "number": 9,
@@ -53,16 +53,21 @@
     },
     {
       "number": 10,
+      "heading": "Support per E-Mail",
+      "body": "Tippst du in den Einstellungen auf „Support & Feedback“, öffnet die App dein E-Mail-Programm mit einer Nachricht an vardholt@gmail.com; im Betreff steht die App-Version. Gesendet wird nur, wenn du die E-Mail selbst abschickst; dann erhalten wir deine E-Mail-Adresse und den Inhalt deiner Nachricht, um sie zu beantworten."
+    },
+    {
+      "number": 11,
       "heading": "Datenlöschung",
       "body": "Einzelne Dokumente löschst du in der App; PDF und Vorschaubild werden dabei vom Gerät entfernt. Sämtliche lokalen Daten einschließlich Einstellungen und zwischengespeichertem Pro-Status entfernst du über Android → Apps → PaperSnap → Speicher löschen oder durch Deinstallation. Vorschau-PDFs, die beim Teilen entstehen, werden automatisch aus dem Zwischenspeicher entfernt."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Deine Rechte",
       "body": "Du hast nach der DSGVO insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde. Da die App-Daten grundsätzlich lokal bei dir liegen, kannst du sie dort selbst einsehen, ändern oder löschen. Für Daten, die Google im Rahmen von Scanner, Texterkennung, Bewertungen, Werbung oder Käufen verarbeitet, ist Google der zuständige Ansprechpartner."
     },
     {
-      "number": 12,
+      "number": 13,
       "heading": "Änderungen dieser Erklärung",
       "body": "Diese Datenschutzerklärung wird bei Änderungen der App, der eingesetzten Dienste oder der Datenverarbeitung angepasst. Die jeweils aktuelle Fassung ist unter der verlinkten Adresse abrufbar."
     }

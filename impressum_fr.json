@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-11.1",
   "language": "fr",
   "title": "Mentions légales",
-  "updated": "2026-10-08",
+  "updated": "2026-12-11",
   "sections": [
     {
       "heading": "Informations conformément à l'article 5 DDG",
@@ -12,6 +12,10 @@
     {
       "heading": "Contact",
       "body": "E-mail : vardholt@gmail.com"
+    },
+    {
+      "heading": "TVA",
+      "body": "Petite entreprise au sens de l'article 19, paragraphe 1, de la loi allemande sur la TVA (UStG) ; la TVA n'est pas mentionnée."
     },
     {
       "heading": "Responsable du contenu conformément à l'article 18, paragraphe 2, MStV",
@@ -23,7 +27,7 @@
     },
     {
       "heading": "Clause de non-responsabilité",
-      "body": "Le contenu des applications est préparé avec soin, mais fourni sans garantie et ne constitue pas un conseil juridique ou professionnel."
+      "body": "Le contenu des applications et des sites web est préparé avec soin, mais fourni sans garantie et ne constitue pas un conseil juridique ou professionnel."
     }
   ]
 }

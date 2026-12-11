@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-11.1",
   "language": "it",
   "title": "Note legali",
-  "updated": "2026-10-08",
+  "updated": "2026-12-11",
   "sections": [
     {
       "heading": "Informazioni ai sensi dell'articolo 5 DDG",
@@ -12,6 +12,10 @@
     {
       "heading": "Contatti",
       "body": "E-mail: vardholt@gmail.com"
+    },
+    {
+      "heading": "IVA",
+      "body": "Piccolo imprenditore ai sensi dell'articolo 19, paragrafo 1, della legge tedesca sull'IVA (UStG); l'IVA non viene indicata."
     },
     {
       "heading": "Responsabile dei contenuti ai sensi dell'articolo 18, paragrafo 2, MStV",
@@ -23,7 +27,7 @@
     },
     {
       "heading": "Esclusione di responsabilità",
-      "body": "Tutti i contenuti delle app sono preparati con cura, ma forniti senza garanzia e non costituiscono consulenza legale o professionale."
+      "body": "Tutti i contenuti delle app e dei siti web sono preparati con cura, ma forniti senza garanzia e non costituiscono consulenza legale o professionale."
     }
   ]
 }

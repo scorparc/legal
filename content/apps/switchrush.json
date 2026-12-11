@@ -3,34 +3,34 @@
   "kind": "app",
   "documents": {
     "de": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Datenschutzerklärung",
-      "stand": "8. Oktober 2026"
+      "stand": "11. Dezember 2026"
     },
     "en": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Privacy Policy",
-      "stand": "8 October 2026"
+      "stand": "11 December 2026"
     },
     "es": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Política de privacidad",
-      "stand": "8 de octubre de 2026"
+      "stand": "11 de diciembre de 2026"
     },
     "fr": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Politique de confidentialité",
-      "stand": "8 octobre 2026"
+      "stand": "11 décembre 2026"
     },
     "it": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Informativa sulla privacy",
-      "stand": "8 ottobre 2026"
+      "stand": "11 dicembre 2026"
     },
     "pt": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Política de privacidade",
-      "stand": "8 de outubro de 2026"
+      "stand": "11 de dezembro de 2026"
     }
   },
   "sections": [
@@ -113,7 +113,33 @@
         "body": "Para manteres o progresso ao mudar de dispositivo, a cópia de segurança do Android limita-se ao ficheiro de progresso do jogo. Se e onde é feita a cópia defines nas definições Android da tua conta Google; a Google é responsável autónoma por isso. Os dados do SDK de publicidade não são copiados."
       }
     },
-    "legal-sync-github",
+    "legal-sync",
+    {
+      "de": {
+        "heading": "Bewertung in Google Play",
+        "body": "Ab dem zweiten App-Start und nach mindestens fünf Runden kann die App bei der Rückkehr ins Menü die von Google Play bereitgestellte Bewertungsfunktion öffnen, höchstens einmal je App-Version. Ob der Dialog erscheint, entscheidet Google Play. Die App übergibt dabei keinen Spielstand. Lokal gespeichert werden, ob die App schon einmal gestartet wurde, und die App-Version der letzten Anfrage."
+      },
+      "en": {
+        "heading": "Reviews on Google Play",
+        "body": "From the second app start and after at least five rounds, the app may open the review feature provided by Google Play when you return to the menu, at most once per app version. Google Play decides whether the dialog appears. The app passes no game progress to it. Stored locally are whether the app has been started before and the app version of the last request."
+      },
+      "es": {
+        "heading": "Valoración en Google Play",
+        "body": "A partir del segundo inicio de la aplicación y tras al menos cinco partidas, la aplicación puede abrir al volver al menú la función de valoración proporcionada por Google Play, como máximo una vez por versión. Google Play decide si aparece el diálogo. La aplicación no le entrega tu progreso. Se guardan localmente si la aplicación ya se ha iniciado alguna vez y la versión de la última solicitud."
+      },
+      "fr": {
+        "heading": "Évaluation sur Google Play",
+        "body": "À partir du deuxième lancement et après au moins cinq parties, l'application peut ouvrir au retour au menu la fonction d'évaluation fournie par Google Play, au maximum une fois par version. Google Play décide si la boîte de dialogue s'affiche. L'application ne lui transmet pas ta progression. Sont enregistrés localement le fait que l'application a déjà été lancée et la version concernée par la dernière demande."
+      },
+      "it": {
+        "heading": "Valutazione su Google Play",
+        "body": "Dal secondo avvio dell'app e dopo almeno cinque partite, l'app può aprire al ritorno nel menu la funzione di valutazione fornita da Google Play, al massimo una volta per versione. È Google Play a decidere se la finestra compare. L'app non le trasmette i tuoi progressi. Vengono salvati localmente se l'app è già stata avviata e la versione dell'ultima richiesta."
+      },
+      "pt": {
+        "heading": "Avaliação no Google Play",
+        "body": "A partir do segundo arranque da aplicação e após pelo menos cinco partidas, a aplicação pode abrir, ao regressares ao menu, a função de avaliação fornecida pelo Google Play, no máximo uma vez por versão. É o Google Play que decide se a janela aparece. A aplicação não lhe entrega o teu progresso. São guardados localmente se a aplicação já foi iniciada alguma vez e a versão do último pedido."
+      }
+    },
     {
       "de": {
         "heading": "Datenlöschung",
@@ -141,6 +167,6 @@
       }
     },
     "rights-short",
-    "changes-short"
+    "changes"
   ]
 }

@@ -1,10 +1,10 @@
 {
   "de": {
     "schemaVersion": 1,
-    "version": "2026-10-08.1",
+    "version": "2026-12-11.1",
     "language": "de",
     "title": "Impressum",
-    "updated": "2026-10-08",
+    "updated": "2026-12-11",
     "sections": [
       {
         "heading": "Angaben gemäß § 5 DDG",
@@ -13,6 +13,10 @@
       {
         "heading": "Kontakt",
         "body": "E-Mail: vardholt@gmail.com"
+      },
+      {
+        "heading": "Umsatzsteuer",
+        "body": "Kleinunternehmer im Sinne von § 19 Abs. 1 UStG; Umsatzsteuer wird nicht ausgewiesen."
       },
       {
         "heading": "Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV",
@@ -24,16 +28,16 @@
       },
       {
         "heading": "Haftungshinweis",
-        "body": "Alle Inhalte der Apps werden sorgfältig recherchiert, erfolgen jedoch ohne Gewähr und stellen keine Rechts- oder Fachberatung dar."
+        "body": "Alle Inhalte der Apps und Websites werden sorgfältig recherchiert, erfolgen jedoch ohne Gewähr und stellen keine Rechts- oder Fachberatung dar."
       }
     ]
   },
   "en": {
     "schemaVersion": 1,
-    "version": "2026-10-08.1",
+    "version": "2026-12-11.1",
     "language": "en",
     "title": "Legal Notice",
-    "updated": "2026-10-08",
+    "updated": "2026-12-11",
     "sections": [
       {
         "heading": "Information pursuant to Section 5 DDG",
@@ -42,6 +46,10 @@
       {
         "heading": "Contact",
         "body": "Email: vardholt@gmail.com"
+      },
+      {
+        "heading": "VAT",
+        "body": "Small business within the meaning of Section 19(1) of the German VAT Act (UStG); VAT is not shown."
       },
       {
         "heading": "Responsible for content pursuant to Section 18(2) MStV",
@@ -53,16 +61,16 @@
       },
       {
         "heading": "Disclaimer",
-        "body": "All app content is researched with care, but is provided without guarantee and does not constitute legal or professional advice."
+        "body": "All content of the apps and websites is researched with care, but is provided without guarantee and does not constitute legal or professional advice."
       }
     ]
   },
   "es": {
     "schemaVersion": 1,
-    "version": "2026-10-08.1",
+    "version": "2026-12-11.1",
     "language": "es",
     "title": "Aviso legal",
-    "updated": "2026-10-08",
+    "updated": "2026-12-11",
     "sections": [
       {
         "heading": "Información conforme al artículo 5 DDG",
@@ -71,6 +79,10 @@
       {
         "heading": "Contacto",
         "body": "Correo electrónico: vardholt@gmail.com"
+      },
+      {
+        "heading": "IVA",
+        "body": "Pequeño empresario en el sentido del artículo 19, apartado 1, de la ley alemana del IVA (UStG); no se indica el IVA."
       },
       {
         "heading": "Responsable del contenido conforme al artículo 18, apartado 2, MStV",
@@ -82,16 +94,16 @@
       },
       {
         "heading": "Exención de responsabilidad",
-        "body": "Todo el contenido de las aplicaciones se ha elaborado con cuidado, pero se ofrece sin garantía y no constituye asesoramiento jurídico ni profesional."
+        "body": "Todo el contenido de las aplicaciones y sitios web se ha elaborado con cuidado, pero se ofrece sin garantía y no constituye asesoramiento jurídico ni profesional."
       }
     ]
   },
   "fr": {
     "schemaVersion": 1,
-    "version": "2026-10-08.1",
+    "version": "2026-12-11.1",
     "language": "fr",
     "title": "Mentions légales",
-    "updated": "2026-10-08",
+    "updated": "2026-12-11",
     "sections": [
       {
         "heading": "Informations conformément à l'article 5 DDG",
@@ -100,6 +112,10 @@
       {
         "heading": "Contact",
         "body": "E-mail : vardholt@gmail.com"
+      },
+      {
+        "heading": "TVA",
+        "body": "Petite entreprise au sens de l'article 19, paragraphe 1, de la loi allemande sur la TVA (UStG) ; la TVA n'est pas mentionnée."
       },
       {
         "heading": "Responsable du contenu conformément à l'article 18, paragraphe 2, MStV",
@@ -111,16 +127,16 @@
       },
       {
         "heading": "Clause de non-responsabilité",
-        "body": "Le contenu des applications est préparé avec soin, mais fourni sans garantie et ne constitue pas un conseil juridique ou professionnel."
+        "body": "Le contenu des applications et des sites web est préparé avec soin, mais fourni sans garantie et ne constitue pas un conseil juridique ou professionnel."
       }
     ]
   },
   "it": {
     "schemaVersion": 1,
-    "version": "2026-10-08.1",
+    "version": "2026-12-11.1",
     "language": "it",
     "title": "Note legali",
-    "updated": "2026-10-08",
+    "updated": "2026-12-11",
     "sections": [
       {
         "heading": "Informazioni ai sensi dell'articolo 5 DDG",
@@ -129,6 +145,10 @@
       {
         "heading": "Contatti",
         "body": "E-mail: vardholt@gmail.com"
+      },
+      {
+        "heading": "IVA",
+        "body": "Piccolo imprenditore ai sensi dell'articolo 19, paragrafo 1, della legge tedesca sull'IVA (UStG); l'IVA non viene indicata."
       },
       {
         "heading": "Responsabile dei contenuti ai sensi dell'articolo 18, paragrafo 2, MStV",
@@ -140,16 +160,16 @@
       },
       {
         "heading": "Esclusione di responsabilità",
-        "body": "Tutti i contenuti delle app sono preparati con cura, ma forniti senza garanzia e non costituiscono consulenza legale o professionale."
+        "body": "Tutti i contenuti delle app e dei siti web sono preparati con cura, ma forniti senza garanzia e non costituiscono consulenza legale o professionale."
       }
     ]
   },
   "pt": {
     "schemaVersion": 1,
-    "version": "2026-10-08.1",
+    "version": "2026-12-11.1",
     "language": "pt",
     "title": "Aviso legal",
-    "updated": "2026-10-08",
+    "updated": "2026-12-11",
     "sections": [
       {
         "heading": "Informações nos termos do artigo 5.º do DDG",
@@ -158,6 +178,10 @@
       {
         "heading": "Contacto",
         "body": "E-mail: vardholt@gmail.com"
+      },
+      {
+        "heading": "IVA",
+        "body": "Pequeno empresário na aceção do artigo 19.º, n.º 1, da lei alemã do IVA (UStG); o IVA não é discriminado."
       },
       {
         "heading": "Responsável pelo conteúdo nos termos do artigo 18.º, n.º 2, MStV",
@@ -169,7 +193,7 @@
       },
       {
         "heading": "Exclusão de responsabilidade",
-        "body": "Todo o conteúdo das aplicações é preparado com cuidado, mas é fornecido sem garantia e não constitui aconselhamento jurídico ou profissional."
+        "body": "Todo o conteúdo das aplicações e dos sites é preparado com cuidado, mas é fornecido sem garantia e não constitui aconselhamento jurídico ou profissional."
       }
     ]
   }

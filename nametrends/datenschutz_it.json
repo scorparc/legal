@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-11.1",
   "language": "it",
   "title": "Informativa sulla privacy",
   "app": "NameTrends",
-  "stand": "8 ottobre 2026",
+  "stand": "11 dicembre 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Titolare del trattamento",
-      "body": "Marc Neumann – indirizzo: vedi note legali: https://scorparc.github.io/legal/impressum_it.html\nE-mail: vardholt@gmail.com"
+      "body": "Marc Neumann – indirizzo: vedi note legali: https://legal.vardholt.com/impressum_it.html\nE-mail: vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -19,22 +19,27 @@
     {
       "number": 3,
       "heading": "Aggiornamenti, acquisto e cancellazione",
-      "body": "I dati aggregati sui nomi e i testi legali possono essere aggiornati da GitHub al massimo una volta al giorno; GitHub riceve l'indirizzo IP. NameTrends Pro è un acquisto una tantum su Google Play. Elimina preferiti e impostazioni nell'app o disinstallandola."
+      "body": "I dati aggregati sui nomi e i testi legali vengono aggiornati da GitHub, di norma al massimo una volta ogni 24 ore; prima dopo un tentativo non riuscito o quando aggiorni manualmente. In tale occasione GitHub riceve l'indirizzo IP. NameTrends Pro è un acquisto una tantum su Google Play. Elimina preferiti e impostazioni nell'app o disinstallandola."
     },
     {
       "number": 4,
-      "heading": "Recupero e aggiornamento dei testi legali",
-      "body": "Per mantenere aggiornati le note legali e l'informativa sulla privacy, l'app recupera i testi legali pubblici da GitHub Pages o raw.githubusercontent.com al massimo una volta ogni 24 ore. Tecnicamente ciò trasmette il tuo indirizzo IP a GitHub. A noi non vengono trasmessi contenuti dell'app né profili di utilizzo. Senza connessione Internet vengono mostrate le versioni incluse nell'app. Il recupero si basa sul nostro legittimo interesse a mantenere aggiornate le informazioni obbligatorie (art. 6, par. 1, lett. f GDPR)."
+      "heading": "Backup Android",
+      "body": "L'app non esclude il backup di Android. A seconda delle impostazioni del dispositivo, i dati salvati localmente, come preferiti e impostazioni, possono essere inclusi nel backup del tuo account Google e ripristinati dopo una reinstallazione. Gestisci tale backup nel tuo account Google."
     },
     {
       "number": 5,
+      "heading": "Recupero e aggiornamento dei testi legali",
+      "body": "Per mantenere aggiornati le note legali e l'informativa sulla privacy, l'app scarica le versioni JSON esclusivamente da raw.githubusercontent.com, di norma al massimo una volta ogni 24 ore e le conserva in locale. Dopo un tentativo non riuscito o un aggiornamento manuale, il recupero può avvenire prima. Tecnicamente ciò trasmette il tuo indirizzo IP a GitHub. A noi non vengono trasmessi contenuti dell'app né profili di utilizzo. Senza connessione Internet vengono mostrate le versioni incluse nell'app. Se selezioni « Apri nel browser », la corrispondente versione HTML viene aperta tramite GitHub Pages in un'applicazione esterna. Il recupero si basa sul nostro legittimo interesse a mantenere aggiornate le informazioni obbligatorie (art. 6, par. 1, lett. f GDPR)."
+    },
+    {
+      "number": 6,
       "heading": "I tuoi diritti",
       "body": "Ai sensi del GDPR hai in particolare diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità e opposizione, nonché il diritto di proporre reclamo a un'autorità di controllo. I dati dell'app sono generalmente conservati localmente sotto il tuo controllo, quindi puoi consultarli, modificarli o eliminarli lì. Per i dati di un account Google utilizzato volontariamente, il referente competente è Google."
     },
     {
-      "number": 6,
+      "number": 7,
       "heading": "Modifiche alla presente informativa",
-      "body": "La presente informativa viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione attuale è disponibile nell'app e all'indirizzo indicato."
+      "body": "La presente informativa viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione attuale è disponibile all'indirizzo indicato."
     }
   ]
 }

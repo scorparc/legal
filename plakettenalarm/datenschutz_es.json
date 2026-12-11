@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-10.1",
+  "version": "2026-12-11.1",
   "language": "es",
   "title": "Política de privacidad",
   "app": "PlakettenAlarm",
-  "stand": "10 de diciembre de 2026",
+  "stand": "11 de diciembre de 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Responsable del tratamiento",
-      "body": "Marc Neumann – dirección: véase el aviso legal: https://scorparc.github.io/legal/impressum_es.html\nCorreo electrónico: vardholt@gmail.com"
+      "body": "Marc Neumann – dirección: véase el aviso legal: https://legal.vardholt.com/impressum_es.html\nCorreo electrónico: vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -34,7 +34,7 @@
     {
       "number": 6,
       "heading": "Enlaces externos e identificadores de socios",
-      "body": "Al abrir una oferta sales de la aplicación y se aplica la política de privacidad del proveedor. Los enlaces pueden contener un identificador de socio para atribuir la visita; no enviamos al proveedor datos adicionales de la aplicación."
+      "body": "Al abrir una oferta sales de la aplicación; la página se abre en tu navegador y se aplica la política de privacidad del proveedor. La dirección abierta puede variar según la clase de vehículo.\nLas ofertas marcadas como publicidad contienen un enlace de afiliado (actualmente al comparador de Covomo). Si contratas un seguro a través de él, podemos recibir una comisión, sin coste adicional para ti. Ese enlace contiene nuestro identificador de socio y un identificador adicional (sub-ID) formado por tres datos: el lugar de la aplicación en el que has tocado (inicio «home», vista del vehículo «vehicle», comparación «compare» o lista de comprobación «checklist»), la clase de vehículo (patinete eléctrico, ciclomotor o S-pedelec) y el año del seguro, por ejemplo «vehicle_escooter_2027». No incluye el nombre del vehículo, números de seguro ni identificadores del dispositivo o del usuario. El proveedor puede instalar cookies en tu navegador para atribuir una contratación."
     },
     {
       "number": 7,
@@ -44,7 +44,7 @@
     {
       "number": 8,
       "heading": "Sin análisis ni rastreadores publicitarios",
-      "body": "La aplicación no utiliza herramientas de análisis, redes publicitarias ni seguimiento y no procesa identificadores publicitarios."
+      "body": "La aplicación no incluye herramientas de análisis ni SDK publicitarios y no procesa identificadores publicitarios. Sobre los enlaces de afiliado, véase «Enlaces externos e identificadores de socios»."
     },
     {
       "number": 9,
@@ -59,7 +59,7 @@
     {
       "number": 11,
       "heading": "Cambios de esta política",
-      "body": "Esta política se actualizará cuando cambien la aplicación, los servicios utilizados o el tratamiento de datos. La versión actual está disponible en la aplicación y en la dirección enlazada."
+      "body": "Esta política se actualizará cuando cambien la aplicación, los servicios utilizados o el tratamiento de datos. La versión actual está disponible en la dirección enlazada."
     }
   ]
 }

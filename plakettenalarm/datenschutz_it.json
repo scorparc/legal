@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-10.1",
+  "version": "2026-12-11.1",
   "language": "it",
   "title": "Informativa sulla privacy",
   "app": "PlakettenAlarm",
-  "stand": "10 dicembre 2026",
+  "stand": "11 dicembre 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Titolare del trattamento",
-      "body": "Marc Neumann – indirizzo: vedi note legali: https://scorparc.github.io/legal/impressum_it.html\nE-mail: vardholt@gmail.com"
+      "body": "Marc Neumann – indirizzo: vedi note legali: https://legal.vardholt.com/impressum_it.html\nE-mail: vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -34,7 +34,7 @@
     {
       "number": 6,
       "heading": "Link esterni e identificativi dei partner",
-      "body": "Quando apri un'offerta lasci l'app e si applica l'informativa del fornitore. I link possono contenere un identificativo del partner per attribuire la visita; non inviamo al fornitore altri dati dell'app."
+      "body": "Quando apri un'offerta lasci l'app; la pagina si apre nel tuo browser e si applica l'informativa sulla privacy del fornitore. L'indirizzo aperto può variare in base alla classe del veicolo.\nLe offerte contrassegnate come pubblicità contengono un link di affiliazione (attualmente al comparatore di Covomo). Se stipuli un'assicurazione tramite quel link, possiamo ricevere una provvigione, senza costi aggiuntivi per te. Il link contiene il nostro identificativo partner e un identificativo aggiuntivo (sub-ID) composto da tre informazioni: il punto dell'app in cui hai toccato (home «home», vista veicolo «vehicle», confronto «compare» o checklist «checklist»), la classe del veicolo (monopattino elettrico, ciclomotore o S-pedelec) e l'anno assicurativo, per esempio «vehicle_escooter_2027». Non contiene il nome del veicolo, numeri di polizza né identificativi del dispositivo o dell'utente. Il fornitore può impostare cookie nel tuo browser per attribuire una sottoscrizione."
     },
     {
       "number": 7,
@@ -44,7 +44,7 @@
     {
       "number": 8,
       "heading": "Nessuna analisi o pubblicità tracciante",
-      "body": "L'app non utilizza strumenti di analisi, reti pubblicitarie o tracciamento e non tratta identificativi pubblicitari."
+      "body": "L'app non contiene strumenti di analisi né SDK pubblicitari e non tratta identificativi pubblicitari. Per i link di affiliazione, vedi «Link esterni e identificativi dei partner»."
     },
     {
       "number": 9,
@@ -59,7 +59,7 @@
     {
       "number": 11,
       "heading": "Modifiche alla presente informativa",
-      "body": "La presente informativa viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione attuale è disponibile nell'app e all'indirizzo indicato."
+      "body": "La presente informativa viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione attuale è disponibile all'indirizzo indicato."
     }
   ]
 }

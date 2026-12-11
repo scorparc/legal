@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-11.1",
   "language": "fr",
   "title": "Politique de confidentialité",
   "app": "NameTrends",
-  "stand": "8 octobre 2026",
+  "stand": "11 décembre 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Responsable du traitement",
-      "body": "Marc Neumann – adresse : voir les mentions légales : https://scorparc.github.io/legal/impressum_fr.html\nE-mail : vardholt@gmail.com"
+      "body": "Marc Neumann – adresse : voir les mentions légales : https://legal.vardholt.com/impressum_fr.html\nE-mail : vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -19,22 +19,27 @@
     {
       "number": 3,
       "heading": "Mises à jour, achat et suppression",
-      "body": "Les données agrégées de prénoms et les textes légaux peuvent être mis à jour depuis GitHub au maximum une fois par jour ; GitHub reçoit l'adresse IP. NameTrends Pro est un achat unique Google Play. Supprime favoris et réglages dans l'application ou en la désinstallant."
+      "body": "Les données agrégées de prénoms et les textes légaux sont mis à jour depuis GitHub, normalement au maximum une fois toutes les 24 heures ; plus tôt après une tentative échouée ou lorsque tu actualises manuellement. À cette occasion, GitHub reçoit l'adresse IP. NameTrends Pro est un achat unique Google Play. Supprime favoris et réglages dans l'application ou en la désinstallant."
     },
     {
       "number": 4,
-      "heading": "Consultation et mise à jour des textes légaux",
-      "body": "Pour maintenir à jour les mentions légales et la politique de confidentialité, l'application consulte les textes légaux publics de GitHub Pages ou raw.githubusercontent.com au maximum une fois toutes les 24 heures. Cette opération transmet techniquement ton adresse IP à GitHub. Aucun contenu de l'application ni profil d'utilisation ne nous est transmis. Sans connexion Internet, les versions intégrées à l'application sont affichées. La consultation repose sur notre intérêt légitime à maintenir à jour les informations obligatoires (art. 6, par. 1, point f du RGPD)."
+      "heading": "Sauvegarde Android",
+      "body": "L'application n'exclut pas la sauvegarde Android. Selon les réglages de ton appareil, les données enregistrées localement, comme les favoris et les réglages, peuvent être conservées dans la sauvegarde de ton compte Google et restaurées après une réinstallation. Tu gères cette sauvegarde dans ton compte Google."
     },
     {
       "number": 5,
+      "heading": "Consultation et mise à jour des textes légaux",
+      "body": "Pour maintenir à jour les mentions légales et la politique de confidentialité, l'application télécharge les versions JSON uniquement depuis raw.githubusercontent.com, normalement au maximum une fois toutes les 24 heures et les conserve localement. Après une tentative échouée ou lors d'une actualisation manuelle, le téléchargement peut avoir lieu plus tôt. Cette opération transmet techniquement ton adresse IP à GitHub. Aucun contenu de l'application ni profil d'utilisation ne nous est transmis. Sans connexion Internet, les versions intégrées à l'application sont affichées. Si tu sélectionnes « Ouvrir dans le navigateur », la version HTML correspondante est ouverte via GitHub Pages dans une application externe. La consultation repose sur notre intérêt légitime à maintenir à jour les informations obligatoires (art. 6, par. 1, point f du RGPD)."
+    },
+    {
+      "number": 6,
       "heading": "Tes droits",
       "body": "En vertu du RGPD, tu disposes notamment des droits d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition, ainsi que du droit d'introduire une réclamation auprès d'une autorité de contrôle. Les données de l'application sont généralement conservées localement sous ton contrôle ; tu peux donc les consulter, les modifier ou les supprimer. Pour les données d'un compte Google utilisé volontairement, Google est l'interlocuteur compétent."
     },
     {
-      "number": 6,
+      "number": 7,
       "heading": "Modifications de cette politique",
-      "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible dans l'application et à l'adresse indiquée."
+      "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible à l'adresse indiquée."
     }
   ]
 }

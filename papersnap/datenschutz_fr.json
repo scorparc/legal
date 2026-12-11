@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-05.2",
+  "version": "2026-12-11.1",
   "language": "fr",
   "title": "Politique de confidentialité",
   "app": "PaperSnap",
-  "stand": "5 novembre 2026",
+  "stand": "11 décembre 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Responsable du traitement",
-      "body": "Marc Neumann – adresse : voir les mentions légales : https://scorparc.github.io/legal/impressum_fr.html\nE-mail : vardholt@gmail.com"
+      "body": "Marc Neumann – adresse : voir les mentions légales : https://legal.vardholt.com/impressum_fr.html\nE-mail : vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -44,7 +44,7 @@
     {
       "number": 8,
       "heading": "Textes juridiques et recommandations d'applications",
-      "body": "Au maximum une fois par jour, l'application télécharge la politique de confidentialité en vigueur, les mentions légales et la liste de nos autres applications depuis GitHub (raw.githubusercontent.com, fournisseur : GitHub, Inc.). Pour des raisons techniques, ton adresse IP ainsi que ta version d'Android et ton modèle d'appareil sont transmis. Aucun document n'est envoyé."
+      "body": "Normalement au maximum une fois toutes les 24 heures (plus tôt après une tentative échouée), l'application télécharge la politique de confidentialité en vigueur, les mentions légales et la liste de nos autres applications depuis GitHub (raw.githubusercontent.com, fournisseur : GitHub, Inc.). Pour des raisons techniques, ton adresse IP ainsi que ta version d'Android et ton modèle d'appareil sont transmis. Aucun document n'est envoyé."
     },
     {
       "number": 9,
@@ -53,16 +53,21 @@
     },
     {
       "number": 10,
+      "heading": "Assistance par e-mail",
+      "body": "Si tu touches « Assistance et suggestions » dans les paramètres, l'application ouvre ton programme de messagerie avec un message à vardholt@gmail.com ; l'objet contient la version de l'application. Rien n'est envoyé tant que tu n'envoies pas l'e-mail toi-même ; nous recevons alors ton adresse et le contenu de ton message pour y répondre."
+    },
+    {
+      "number": 11,
       "heading": "Suppression des données",
       "body": "Tu supprimes chaque document dans l'application, ce qui retire du téléphone le PDF et sa miniature. Toutes les données locales, y compris les réglages et l'état Pro mis en cache, se suppriment via Android → Applications → PaperSnap → Effacer le stockage, ou en désinstallant l'application. Les PDF de prévisualisation créés pour le partage sont effacés automatiquement du cache."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Tes droits",
       "body": "Le RGPD te donne notamment un droit d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition, ainsi que le droit d'introduire une réclamation auprès d'une autorité de protection des données. Comme les données de l'application restent en principe chez toi, tu peux les consulter, les modifier ou les supprimer toi-même. Pour les données traitées par Google dans le cadre du scanner, de la reconnaissance de texte, des évaluations, de la publicité ou des achats, Google est l'interlocuteur compétent."
     },
     {
-      "number": 12,
+      "number": 13,
       "heading": "Modifications de cette politique",
       "body": "Cette politique de confidentialité est adaptée lorsque l'application, les services utilisés ou le traitement des données changent. La version en vigueur est toujours disponible à l'adresse indiquée."
     }

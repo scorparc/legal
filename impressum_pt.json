@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-11.1",
   "language": "pt",
   "title": "Aviso legal",
-  "updated": "2026-10-08",
+  "updated": "2026-12-11",
   "sections": [
     {
       "heading": "Informações nos termos do artigo 5.º do DDG",
@@ -12,6 +12,10 @@
     {
       "heading": "Contacto",
       "body": "E-mail: vardholt@gmail.com"
+    },
+    {
+      "heading": "IVA",
+      "body": "Pequeno empresário na aceção do artigo 19.º, n.º 1, da lei alemã do IVA (UStG); o IVA não é discriminado."
     },
     {
       "heading": "Responsável pelo conteúdo nos termos do artigo 18.º, n.º 2, MStV",
@@ -23,7 +27,7 @@
     },
     {
       "heading": "Exclusão de responsabilidade",
-      "body": "Todo o conteúdo das aplicações é preparado com cuidado, mas é fornecido sem garantia e não constitui aconselhamento jurídico ou profissional."
+      "body": "Todo o conteúdo das aplicações e dos sites é preparado com cuidado, mas é fornecido sem garantia e não constitui aconselhamento jurídico ou profissional."
     }
   ]
 }

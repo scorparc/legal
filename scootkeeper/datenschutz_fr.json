@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-21.1",
+  "version": "2026-12-11.1",
   "language": "fr",
   "title": "Politique de confidentialité",
   "app": "ScootKeeper",
-  "stand": "21 novembre 2026",
+  "stand": "11 décembre 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Responsable du traitement",
-      "body": "Marc Neumann – adresse : voir les mentions légales : https://scorparc.github.io/legal/impressum_fr.html\nE-mail : vardholt@gmail.com"
+      "body": "Marc Neumann – adresse : voir les mentions légales : https://legal.vardholt.com/impressum_fr.html\nE-mail : vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -34,7 +34,7 @@
     {
       "number": 6,
       "heading": "Exports et partage",
-      "body": "Les exports PDF, CSV et calendrier sont créés en local et partagés uniquement lorsque tu ouvres activement la boîte de dialogue système. Tu choisis le destinataire."
+      "body": "Les exports PDF, CSV et calendrier sont créés en local et partagés uniquement lorsque tu ouvres activement la boîte de dialogue système. Tu choisis le destinataire. Tu peux aussi créer une sauvegarde locale sous forme de fichier ZIP, l'enregistrer ou la transmettre via la boîte de partage et la réimporter avec le sélecteur de fichiers. Elle contient toutes les données de l'application, numéros de cadre et photos compris, et n'est pas chiffrée."
     },
     {
       "number": 7,
@@ -43,23 +43,33 @@
     },
     {
       "number": 8,
-      "heading": "Suppression des données",
-      "body": "Supprime toutes les données locales en désinstallant l'application ou via l'option d'effacement du stockage Android. Supprime une sauvegarde Drive dans ton compte Google, sous Google Drive → Paramètres → Gérer les applications → ScootKeeper."
+      "heading": "Verrouillage facultatif de l'application",
+      "body": "Tu peux activer un verrouillage et déverrouiller ensuite l'application par biométrie ou avec le code ou schéma de l'appareil. Android effectue la vérification ; l'application ne reçoit que le résultat, ni données biométriques ni code. Il est enregistré localement si le verrouillage est activé."
     },
     {
       "number": 9,
-      "heading": "Consultation et mise à jour des textes légaux",
-      "body": "Pour maintenir à jour les mentions légales et la politique de confidentialité, l'application consulte les textes légaux publics de GitHub Pages ou raw.githubusercontent.com au maximum une fois toutes les 24 heures. Cette opération transmet techniquement ton adresse IP à GitHub. Aucun contenu de l'application ni profil d'utilisation ne nous est transmis. Sans connexion Internet, les versions intégrées à l'application sont affichées. La consultation repose sur notre intérêt légitime à maintenir à jour les informations obligatoires (art. 6, par. 1, point f du RGPD)."
+      "heading": "Suppression des données",
+      "body": "Supprime toutes les données locales en désinstallant l'application ou via l'option d'effacement du stockage Android. Supprime une sauvegarde Drive dans ton compte Google, sous Google Drive → Paramètres → Gérer les applications → ScootKeeper.\nLes trottinettes supprimées, avec leurs saisies et photos, restent d'abord 30 jours dans la corbeille. Tu peux les y restaurer ou les supprimer définitivement ; ensuite, l'application les supprime définitivement au démarrage suivant."
     },
     {
       "number": 10,
+      "heading": "Références à d'autres applications",
+      "body": "Les paramètres peuvent afficher une rubrique « Autres applications ». La liste utilisée est téléchargée avec les textes juridiques depuis le même dépôt public ; GitHub reçoit ton adresse IP pour des raisons techniques. Aucune donnée de véhicule, d'entretien ou d'utilisation n'est transmise, et la liste n'est pas personnalisée. L'ouverture d'une entrée lance le Google Play Store, dont Google est responsable de manière indépendante."
+    },
+    {
+      "number": 11,
+      "heading": "Consultation et mise à jour des textes légaux",
+      "body": "Pour maintenir à jour les mentions légales et la politique de confidentialité, l'application télécharge les versions JSON uniquement depuis raw.githubusercontent.com, normalement au maximum une fois toutes les 24 heures et les conserve localement. Après une tentative échouée ou lors d'une actualisation manuelle, le téléchargement peut avoir lieu plus tôt. Cette opération transmet techniquement ton adresse IP à GitHub. Aucun contenu de l'application ni profil d'utilisation ne nous est transmis. Sans connexion Internet, les versions intégrées à l'application sont affichées. Si tu sélectionnes « Ouvrir dans le navigateur », la version HTML correspondante est ouverte via GitHub Pages dans une application externe. La consultation repose sur notre intérêt légitime à maintenir à jour les informations obligatoires (art. 6, par. 1, point f du RGPD)."
+    },
+    {
+      "number": 12,
       "heading": "Tes droits",
       "body": "En vertu du RGPD, tu disposes notamment des droits d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition, ainsi que du droit d'introduire une réclamation auprès d'une autorité de contrôle. Les données de l'application sont généralement conservées localement sous ton contrôle ; tu peux donc les consulter, les modifier ou les supprimer. Pour les données d'un compte Google utilisé volontairement, Google est l'interlocuteur compétent."
     },
     {
-      "number": 11,
+      "number": 13,
       "heading": "Modifications de cette politique",
-      "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible dans l'application et à l'adresse indiquée."
+      "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible à l'adresse indiquée."
     }
   ]
 }

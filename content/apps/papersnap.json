@@ -3,34 +3,34 @@
   "kind": "app",
   "documents": {
     "de": {
-      "version": "2026-11-05.2",
+      "version": "2026-12-11.1",
       "title": "Datenschutzerklärung",
-      "stand": "5. November 2026"
+      "stand": "11. Dezember 2026"
     },
     "en": {
-      "version": "2026-11-05.2",
+      "version": "2026-12-11.1",
       "title": "Privacy Policy",
-      "stand": "5 November 2026"
+      "stand": "11 December 2026"
     },
     "es": {
-      "version": "2026-11-05.2",
+      "version": "2026-12-11.1",
       "title": "Política de privacidad",
-      "stand": "5 de noviembre de 2026"
+      "stand": "11 de diciembre de 2026"
     },
     "fr": {
-      "version": "2026-11-05.2",
+      "version": "2026-12-11.1",
       "title": "Politique de confidentialité",
-      "stand": "5 novembre 2026"
+      "stand": "11 décembre 2026"
     },
     "it": {
-      "version": "2026-11-05.2",
+      "version": "2026-12-11.1",
       "title": "Informativa sulla privacy",
-      "stand": "5 novembre 2026"
+      "stand": "11 dicembre 2026"
     },
     "pt": {
-      "version": "2026-11-05.2",
+      "version": "2026-12-11.1",
       "title": "Política de privacidade",
-      "stand": "5 de novembro de 2026"
+      "stand": "11 de dezembro de 2026"
     }
   },
   "sections": [
@@ -194,27 +194,27 @@
     {
       "de": {
         "heading": "Rechtstexte und App-Empfehlungen",
-        "body": "Höchstens einmal täglich lädt die App die aktuelle Datenschutzerklärung, das Impressum und die Liste unserer weiteren Apps von GitHub (raw.githubusercontent.com, Anbieter GitHub, Inc.). Dabei werden technisch bedingt deine IP-Adresse sowie Android-Version und Gerätemodell übertragen. Dokumente werden nicht mitgesendet."
+        "body": "Normalerweise höchstens einmal in 24 Stunden (nach einem fehlgeschlagenen Versuch auch früher) lädt die App die aktuelle Datenschutzerklärung, das Impressum und die Liste unserer weiteren Apps von GitHub (raw.githubusercontent.com, Anbieter GitHub, Inc.). Dabei werden technisch bedingt deine IP-Adresse sowie Android-Version und Gerätemodell übertragen. Dokumente werden nicht mitgesendet."
       },
       "en": {
         "heading": "Legal texts and app recommendations",
-        "body": "At most once a day, the app downloads the current privacy policy, the legal notice and the list of our other apps from GitHub (raw.githubusercontent.com, provided by GitHub, Inc.). For technical reasons, this transfers your IP address as well as your Android version and device model. Documents are not included."
+        "body": "Normally at most once every 24 hours (earlier after a failed attempt), the app downloads the current privacy policy, the legal notice and the list of our other apps from GitHub (raw.githubusercontent.com, provided by GitHub, Inc.). For technical reasons, this transfers your IP address as well as your Android version and device model. Documents are not included."
       },
       "es": {
         "heading": "Textos legales y recomendaciones de apps",
-        "body": "Como máximo una vez al día, la app descarga la política de privacidad vigente, el aviso legal y la lista de nuestras otras apps desde GitHub (raw.githubusercontent.com, proveedor: GitHub, Inc.). Por motivos técnicos, se transmiten tu dirección IP, la versión de Android y el modelo del dispositivo. No se envían documentos."
+        "body": "Normalmente como máximo una vez cada 24 horas (antes, tras un intento fallido), la app descarga la política de privacidad vigente, el aviso legal y la lista de nuestras otras apps desde GitHub (raw.githubusercontent.com, proveedor: GitHub, Inc.). Por motivos técnicos, se transmiten tu dirección IP, la versión de Android y el modelo del dispositivo. No se envían documentos."
       },
       "fr": {
         "heading": "Textes juridiques et recommandations d'applications",
-        "body": "Au maximum une fois par jour, l'application télécharge la politique de confidentialité en vigueur, les mentions légales et la liste de nos autres applications depuis GitHub (raw.githubusercontent.com, fournisseur : GitHub, Inc.). Pour des raisons techniques, ton adresse IP ainsi que ta version d'Android et ton modèle d'appareil sont transmis. Aucun document n'est envoyé."
+        "body": "Normalement au maximum une fois toutes les 24 heures (plus tôt après une tentative échouée), l'application télécharge la politique de confidentialité en vigueur, les mentions légales et la liste de nos autres applications depuis GitHub (raw.githubusercontent.com, fournisseur : GitHub, Inc.). Pour des raisons techniques, ton adresse IP ainsi que ta version d'Android et ton modèle d'appareil sont transmis. Aucun document n'est envoyé."
       },
       "it": {
         "heading": "Testi legali e app consigliate",
-        "body": "Al massimo una volta al giorno, l'app scarica l'informativa sulla privacy aggiornata, le note legali e l'elenco delle nostre altre app da GitHub (raw.githubusercontent.com, fornitore: GitHub, Inc.). Per motivi tecnici vengono trasmessi il tuo indirizzo IP, la versione di Android e il modello del dispositivo. I documenti non vengono inviati."
+        "body": "Di norma al massimo una volta ogni 24 ore (prima, dopo un tentativo non riuscito), l'app scarica l'informativa sulla privacy aggiornata, le note legali e l'elenco delle nostre altre app da GitHub (raw.githubusercontent.com, fornitore: GitHub, Inc.). Per motivi tecnici vengono trasmessi il tuo indirizzo IP, la versione di Android e il modello del dispositivo. I documenti non vengono inviati."
       },
       "pt": {
         "heading": "Textos legais e recomendações de apps",
-        "body": "No máximo uma vez por dia, a app descarrega a política de privacidade atual, o aviso legal e a lista das nossas outras apps a partir do GitHub (raw.githubusercontent.com, fornecedor: GitHub, Inc.). Por razões técnicas, são transmitidos o teu endereço IP, a versão do Android e o modelo do dispositivo. Não são enviados documentos."
+        "body": "Normalmente no máximo uma vez a cada 24 horas (mais cedo após uma tentativa falhada), a app descarrega a política de privacidade atual, o aviso legal e a lista das nossas outras apps a partir do GitHub (raw.githubusercontent.com, fornecedor: GitHub, Inc.). Por razões técnicas, são transmitidos o teu endereço IP, a versão do Android e o modelo do dispositivo. Não são enviados documentos."
       }
     },
     {
@@ -241,6 +241,32 @@
       "pt": {
         "heading": "Avaliação na app",
         "body": "A app pode pedir-te uma avaliação através do Google Play. A janela vem do Google Play; as estrelas e o texto vão diretamente para a Google e são publicados na loja. A app não sabe se nem como a avalias."
+      }
+    },
+    {
+      "de": {
+        "heading": "Support per E-Mail",
+        "body": "Tippst du in den Einstellungen auf „Support & Feedback“, öffnet die App dein E-Mail-Programm mit einer Nachricht an vardholt@gmail.com; im Betreff steht die App-Version. Gesendet wird nur, wenn du die E-Mail selbst abschickst; dann erhalten wir deine E-Mail-Adresse und den Inhalt deiner Nachricht, um sie zu beantworten."
+      },
+      "en": {
+        "heading": "Support by email",
+        "body": "If you tap “Support & feedback” in Settings, the app opens your email program with a message to vardholt@gmail.com; the subject contains the app version. Nothing is sent unless you send the email yourself; we then receive your email address and the content of your message in order to answer it."
+      },
+      "es": {
+        "heading": "Soporte por correo electrónico",
+        "body": "Si tocas «Soporte y sugerencias» en los ajustes, la app abre tu programa de correo con un mensaje a vardholt@gmail.com; el asunto incluye la versión de la app. Solo se envía si tú mandas el correo; entonces recibimos tu dirección y el contenido de tu mensaje para responderlo."
+      },
+      "fr": {
+        "heading": "Assistance par e-mail",
+        "body": "Si tu touches « Assistance et suggestions » dans les paramètres, l'application ouvre ton programme de messagerie avec un message à vardholt@gmail.com ; l'objet contient la version de l'application. Rien n'est envoyé tant que tu n'envoies pas l'e-mail toi-même ; nous recevons alors ton adresse et le contenu de ton message pour y répondre."
+      },
+      "it": {
+        "heading": "Supporto via e-mail",
+        "body": "Se tocchi «Supporto e feedback» nelle impostazioni, l'app apre il tuo programma di posta con un messaggio a vardholt@gmail.com; l'oggetto contiene la versione dell'app. L'invio avviene solo se spedisci tu l'e-mail; in tal caso riceviamo il tuo indirizzo e il contenuto del messaggio per risponderti."
+      },
+      "pt": {
+        "heading": "Suporte por e-mail",
+        "body": "Se tocares em «Suporte e feedback» nas definições, a app abre o teu programa de e-mail com uma mensagem para vardholt@gmail.com; o assunto contém a versão da app. Só é enviado se fores tu a enviar o e-mail; nesse caso, recebemos o teu endereço e o conteúdo da mensagem para te respondermos."
       }
     },
     {

@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-03.1",
+  "version": "2026-12-11.1",
   "language": "fr",
   "title": "Politique de confidentialité",
   "app": "ConcreteCalc",
-  "stand": "3 décembre 2026",
+  "stand": "11 décembre 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Responsable du traitement",
-      "body": "Marc Neumann – adresse : voir les mentions légales : https://scorparc.github.io/legal/impressum_fr.html\nE-mail : vardholt@gmail.com"
+      "body": "Marc Neumann – adresse : voir les mentions légales : https://legal.vardholt.com/impressum_fr.html\nE-mail : vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -19,32 +19,42 @@
     {
       "number": 3,
       "heading": "Achats via Google Play",
-      "body": "ConcreteCalc Pro débloque les projets et l'export PDF et constitue un achat unique dans l'application, sans abonnement. Tu peux en outre laisser un pourboire facultatif à trois niveaux ; il ne débloque rien et peut être acheté plusieurs fois. Google gère le paiement et les données de compte en tant que responsable indépendant. L'application ne reçoit que l'identifiant du produit, l'état de l'achat, l'état de confirmation et un jeton d'achat servant à confirmer l'achat Pro ou à marquer le pourboire comme consommé, jamais de données de paiement. Le statut Pro débloqué est conservé localement et réinterrogé régulièrement auprès de Google Play afin que les remboursements prennent effet. L'application ne conserve pas les pourboires."
+      "body": "ConcreteCalc Pro débloque les projets et l'export PDF et constitue un achat unique dans l'application, sans abonnement. Tu peux en outre laisser un pourboire facultatif à trois niveaux ; il ne débloque rien et peut être acheté plusieurs fois. Google gère le paiement et les données de compte en tant que responsable indépendant. L'application ne reçoit que l'identifiant du produit, l'état de l'achat, l'état de confirmation et un jeton d'achat servant à confirmer l'achat Pro ou à marquer le pourboire comme consommé, jamais de données de paiement. Le statut Pro débloqué est conservé localement et réinterrogé régulièrement auprès de Google Play afin que les remboursements prennent effet. L'application ne conserve pas les pourboires. La bibliothèque Google Play Billing intégrée à l'application peut transmettre à Google des données de fonctionnement et de diagnostic."
     },
     {
       "number": 4,
       "heading": "Partager des résultats et export PDF",
-      "body": "Ce n'est que lorsque tu choisis « Partager le résultat » que l'application transmet le texte affiché et tes saisies à la boîte de dialogue de partage d'Android. Tu choisis l'application destinataire ; sa propre politique de confidentialité s'applique. Avec Pro, tu peux aussi partager un résultat ou un projet complet en PDF. Le fichier est créé dans le cache de l'application et transmis uniquement à l'application que tu choisis ; il est remplacé lors de l'export suivant."
+      "body": "Ce n'est que lorsque tu choisis « Partager le résultat » que l'application transmet le texte affiché et tes saisies à la boîte de dialogue de partage d'Android. Tu choisis l'application destinataire ; sa propre politique de confidentialité s'applique. Avec Pro, tu peux aussi partager un résultat ou un projet complet en PDF. Le fichier est créé dans le cache de l'application et transmis uniquement à l'application que tu choisis. L'application supprime lors de l'export suivant les fichiers PDF datant de plus de 24 heures."
     },
     {
       "number": 5,
+      "heading": "Évaluation sur Google Play",
+      "body": "L'application peut ouvrir la fonction d'évaluation fournie par Google Play, au maximum une fois tous les 120 jours : après le partage, l'enregistrement ou l'export PDF d'un résultat, ou après plusieurs calculs. Google Play décide si la boîte de dialogue s'affiche. L'application ne lui transmet ni saisies ni résultats. Un compteur et la date de la dernière demande sont enregistrés localement à cette fin. « Noter l'application » dans les paramètres ouvre la page de l'application sur Google Play."
+    },
+    {
+      "number": 6,
+      "heading": "Contact par e-mail",
+      "body": "Si tu touches « Contact pour la confidentialité » sur l'écran de confidentialité, l'application ouvre ton programme de messagerie. Rien n'est envoyé tant que tu n'envoies pas l'e-mail toi-même ; nous recevons alors ton adresse et le contenu de ton message pour y répondre."
+    },
+    {
+      "number": 7,
       "heading": "Suppression des données",
       "body": "Tu effaces l'historique « Calculs récents » avec « Effacer » sur l'écran d'accueil, et les calculs et projets enregistrés dans l'application, sous Projets. Supprime les réglages enregistrés, les prix, l'historique, les projets et le statut Pro local via Android → Applications → ConcreteCalc → Effacer le stockage, ou en désinstallant l'application. Un droit Pro acheté reste associé à ton compte Google Play et peut être restauré dans l'application."
     },
     {
-      "number": 6,
+      "number": 8,
       "heading": "Références à d'autres applications",
-      "body": "Les paramètres affichent une rubrique « Autres applications » avec d'autres applications du même éditeur. La liste est incluse dans l'application et, à l'ouverture des paramètres, mise à jour au maximum une fois toutes les 24 heures depuis un dépôt public GitHub. Techniquement, ton adresse IP est alors transmise à GitHub. Aucune saisie, aucun résultat ni aucune autre information te concernant n'est transmis, et la liste n'est pas personnalisée. L'ouverture d'une entrée lance le Google Play Store, dont Google est responsable de manière indépendante. La base légale est notre intérêt légitime à informer sur nos propres applications (art. 6, § 1, point f, RGPD)."
+      "body": "Les paramètres affichent une rubrique « Autres applications » avec d'autres applications du même éditeur. La liste est incluse dans l'application et, à l'ouverture des paramètres, mise à jour depuis un dépôt public GitHub, normalement au maximum une fois toutes les 24 heures (plus tôt après une tentative échouée). Techniquement, ton adresse IP est alors transmise à GitHub. Aucune saisie, aucun résultat ni aucune autre information te concernant n'est transmis, et la liste n'est pas personnalisée. L'ouverture d'une entrée lance le Google Play Store, dont Google est responsable de manière indépendante. La base légale est notre intérêt légitime à informer sur nos propres applications (art. 6, § 1, point f, RGPD)."
     },
     {
-      "number": 7,
+      "number": 9,
       "heading": "Tes droits",
       "body": "En vertu du RGPD, tu disposes notamment des droits d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition, ainsi que du droit d'introduire une réclamation auprès d'une autorité de contrôle. Les données de l'application sont généralement conservées localement sous ton contrôle ; tu peux donc les consulter, les modifier ou les supprimer. Pour les données d'un compte Google utilisé volontairement, Google est l'interlocuteur compétent."
     },
     {
-      "number": 8,
+      "number": 10,
       "heading": "Modifications de cette politique",
-      "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible dans l'application et à l'adresse indiquée."
+      "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible à l'adresse indiquée."
     }
   ]
 }

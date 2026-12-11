@@ -3,34 +3,34 @@
   "kind": "app",
   "documents": {
     "de": {
-      "version": "2026-11-08.1",
+      "version": "2026-12-11.1",
       "title": "Datenschutzerklärung",
-      "stand": "8. November 2026"
+      "stand": "11. Dezember 2026"
     },
     "en": {
-      "version": "2026-11-08.1",
+      "version": "2026-12-11.1",
       "title": "Privacy Policy",
-      "stand": "8 November 2026"
+      "stand": "11 December 2026"
     },
     "es": {
-      "version": "2026-11-08.1",
+      "version": "2026-12-11.1",
       "title": "Política de privacidad",
-      "stand": "8 de noviembre de 2026"
+      "stand": "11 de diciembre de 2026"
     },
     "fr": {
-      "version": "2026-11-08.1",
+      "version": "2026-12-11.1",
       "title": "Politique de confidentialité",
-      "stand": "8 novembre 2026"
+      "stand": "11 décembre 2026"
     },
     "it": {
-      "version": "2026-11-08.1",
+      "version": "2026-12-11.1",
       "title": "Informativa sulla privacy",
-      "stand": "8 novembre 2026"
+      "stand": "11 dicembre 2026"
     },
     "pt": {
-      "version": "2026-11-08.1",
+      "version": "2026-12-11.1",
       "title": "Política de privacidade",
-      "stand": "8 de novembro de 2026"
+      "stand": "11 de dezembro de 2026"
     }
   },
   "sections": [
@@ -38,53 +38,79 @@
     {
       "de": {
         "heading": "Lokale Einstellungen und Standortsuche",
-        "body": "ScootRules speichert Sprache, Darstellung, die Bestätigung des Haftungshinweises sowie Inhalts- und Rechtstext-Caches lokal auf dem Gerät. Nach erteilter Standortberechtigung kann die App einen ungefähren Standort über die Android-Systemgeocodierung in ein Land umwandeln. Die App speichert weder die Koordinaten noch das erkannte Land dauerhaft."
+        "body": "ScootRules speichert Sprache, Darstellung, die Bestätigung des Haftungshinweises, deine Reiseliste und Reise-Checkliste, die bereits gesehenen Stände der Länderregeln sowie Inhalts- und Rechtstext-Caches lokal auf dem Gerät. Nach erteilter Standortberechtigung kann die App einen ungefähren Standort über die Android-Systemgeocodierung in ein Land umwandeln. Die App speichert weder die Koordinaten noch das erkannte Land dauerhaft. Für die Umwandlung in ein Land können die ungefähren Koordinaten über den System-Geocoder an Google übermittelt werden. An uns werden sie nicht gesendet."
       },
       "en": {
         "heading": "Local settings and location search",
-        "body": "ScootRules stores the language, appearance, confirmation of the disclaimer, and content and legal-text caches locally on the device. After location permission has been granted, the app may use Android system geocoding to turn an approximate location into a country. The app does not retain either the coordinates or the detected country."
+        "body": "ScootRules stores the language, appearance, confirmation of the disclaimer, your travel list and travel checklist, the versions of the country rules you have already seen, and content and legal-text caches locally on the device. After location permission has been granted, the app may use Android system geocoding to turn an approximate location into a country. The app does not retain either the coordinates or the detected country. To turn it into a country, the system geocoder may transmit the approximate coordinates to Google. They are not sent to us."
       },
       "es": {
         "heading": "Ajustes locales y búsqueda de ubicación",
-        "body": "ScootRules guarda localmente en el dispositivo el idioma, la apariencia, la confirmación del aviso de responsabilidad y las cachés de contenidos y textos legales. Tras conceder el permiso de ubicación, la aplicación puede usar la geocodificación del sistema Android para convertir una ubicación aproximada en un país. La aplicación no conserva ni las coordenadas ni el país detectado."
+        "body": "ScootRules guarda localmente en el dispositivo el idioma, la apariencia, la confirmación del aviso de responsabilidad, tu lista de viaje y tu lista de comprobación de viaje, las versiones de las normas por país que ya has visto y las cachés de contenidos y textos legales. Tras conceder el permiso de ubicación, la aplicación puede usar la geocodificación del sistema Android para convertir una ubicación aproximada en un país. La aplicación no conserva ni las coordenadas ni el país detectado. Para convertirla en un país, el geocodificador del sistema puede transmitir las coordenadas aproximadas a Google. No se nos envían."
       },
       "fr": {
         "heading": "Réglages locaux et recherche de localisation",
-        "body": "ScootRules conserve localement sur l'appareil la langue, l'apparence, la confirmation de l'avertissement de responsabilité ainsi que les caches de contenu et de textes juridiques. Après l'octroi de l'autorisation de localisation, l'application peut utiliser le géocodage du système Android pour convertir une position approximative en pays. L'application ne conserve ni les coordonnées ni le pays détecté."
+        "body": "ScootRules conserve localement sur l'appareil la langue, l'apparence, la confirmation de l'avertissement de responsabilité, ta liste de voyage et ta liste de contrôle de voyage, les versions des règles par pays déjà consultées ainsi que les caches de contenu et de textes juridiques. Après l'octroi de l'autorisation de localisation, l'application peut utiliser le géocodage du système Android pour convertir une position approximative en pays. L'application ne conserve ni les coordonnées ni le pays détecté. Pour la convertir en pays, le géocodeur du système peut transmettre les coordonnées approximatives à Google. Elles ne nous sont pas envoyées."
       },
       "it": {
         "heading": "Impostazioni locali e ricerca della posizione",
-        "body": "ScootRules salva localmente sul dispositivo la lingua, l'aspetto, la conferma dell'avvertenza di responsabilità e le cache dei contenuti e dei testi legali. Dopo la concessione dell'autorizzazione alla posizione, l'app può usare la geocodifica di sistema Android per convertire una posizione approssimativa in un Paese. L'app non conserva né le coordinate né il Paese rilevato."
+        "body": "ScootRules salva localmente sul dispositivo la lingua, l'aspetto, la conferma dell'avvertenza di responsabilità, la tua lista di viaggio e la checklist di viaggio, le versioni delle regole per Paese già viste e le cache dei contenuti e dei testi legali. Dopo la concessione dell'autorizzazione alla posizione, l'app può usare la geocodifica di sistema Android per convertire una posizione approssimativa in un Paese. L'app non conserva né le coordinate né il Paese rilevato. Per convertirla in un Paese, il geocodificatore di sistema può trasmettere le coordinate approssimative a Google. A noi non vengono inviate."
       },
       "pt": {
         "heading": "Definições locais e pesquisa de localização",
-        "body": "ScootRules guarda localmente no dispositivo o idioma, a aparência, a confirmação do aviso de responsabilidade e as caches de conteúdos e de textos legais. Depois de concedida a permissão de localização, a aplicação pode usar a geocodificação do sistema Android para converter uma localização aproximada num país. A aplicação não conserva nem as coordenadas nem o país detetado."
+        "body": "ScootRules guarda localmente no dispositivo o idioma, a aparência, a confirmação do aviso de responsabilidade, a tua lista de viagem e a lista de verificação de viagem, as versões das regras por país já vistas e as caches de conteúdos e de textos legais. Depois de concedida a permissão de localização, a aplicação pode usar a geocodificação do sistema Android para converter uma localização aproximada num país. A aplicação não conserva nem as coordenadas nem o país detetado. Para a converter num país, o geocodificador do sistema pode transmitir as coordenadas aproximadas à Google. Não nos são enviadas."
       }
     },
     {
       "de": {
         "heading": "GitHub-Abrufe und externe Links",
-        "body": "Länderregeln und Rechtstexte werden höchstens einmal innerhalb von 24 Stunden per HTTPS von öffentlichen GitHub-Quellen aktualisiert. Dabei erhält GitHub technisch bedingt die IP-Adresse. Öffnest du eine Quelle, einen Hinweis zu einer anderen App oder einen Rechtstext im Browser, startet die App nur auf deine Aktion eine externe Anwendung; ab dann gelten deren Datenschutzhinweise. Im aktuellen Funktionsumfang verarbeitet ScootRules keine Kinder- oder Gesundheitsdaten, keine Fotos oder Dateien, keine Benachrichtigungen und keine Cloud-Backups. Es gibt kein Nutzerkonto sowie keine Analyse-, Werbe- oder Tracking-Dienste."
+        "body": "Länderregeln und Rechtstexte werden per HTTPS von öffentlichen GitHub-Quellen aktualisiert, normalerweise höchstens einmal alle 24 Stunden; nach einem fehlgeschlagenen Versuch oder wenn du manuell aktualisierst, auch früher. Zusammen mit den Rechtstexten lädt die App die Liste unserer weiteren Apps. Dabei erhält GitHub technisch bedingt die IP-Adresse. Öffnest du eine Quelle, einen Hinweis zu einer anderen App oder einen Rechtstext im Browser, startet die App nur auf deine Aktion eine externe Anwendung; ab dann gelten deren Datenschutzhinweise. Im aktuellen Funktionsumfang verarbeitet ScootRules keine Kinder- oder Gesundheitsdaten, keine Fotos oder Dateien und keine Benachrichtigungen. Es gibt kein Nutzerkonto sowie keine Analyse-, Werbe- oder Tracking-Dienste."
       },
       "en": {
         "heading": "GitHub requests and external links",
-        "body": "Country rules and legal texts are updated via HTTPS from public GitHub sources at most once within 24 hours. GitHub receives the IP address for technical reasons. If you open a source, a reference to another app or a legal text in the browser, the app starts an external application only following your action; its privacy information then applies. In its current functionality, ScootRules does not process children's or health data, photos or files, notifications or cloud backups. There is no user account and no analytics, advertising or tracking services."
+        "body": "Country rules and legal texts are updated via HTTPS from public GitHub sources, normally at most once every 24 hours; earlier after a failed attempt or when you refresh manually. Together with the legal texts, the app loads the list of our other apps. GitHub receives the IP address for technical reasons. If you open a source, a reference to another app or a legal text in the browser, the app starts an external application only following your action; its privacy information then applies. In its current functionality, ScootRules does not process children's or health data, photos or files, or notifications. There is no user account and no analytics, advertising or tracking services."
       },
       "es": {
         "heading": "Consultas a GitHub y enlaces externos",
-        "body": "Las normas de los países y los textos legales se actualizan mediante HTTPS desde fuentes públicas de GitHub como máximo una vez cada 24 horas. Por motivos técnicos, GitHub recibe la dirección IP. Si abres una fuente, una referencia a otra aplicación o un texto legal en el navegador, la aplicación solo inicia una aplicación externa tras tu acción; entonces se aplica su información de privacidad. En su funcionalidad actual, ScootRules no trata datos de menores ni de salud, fotos o archivos, notificaciones ni copias en la nube. No hay cuenta de usuario ni servicios de análisis, publicidad o seguimiento."
+        "body": "Las normas de los países y los textos legales se actualizan mediante HTTPS desde fuentes públicas de GitHub, normalmente como máximo una vez cada 24 horas; antes tras un intento fallido o cuando actualizas manualmente. Junto con los textos legales, la aplicación carga la lista de nuestras otras aplicaciones. Por motivos técnicos, GitHub recibe la dirección IP. Si abres una fuente, una referencia a otra aplicación o un texto legal en el navegador, la aplicación solo inicia una aplicación externa tras tu acción; entonces se aplica su información de privacidad. En su funcionalidad actual, ScootRules no trata datos de menores ni de salud, fotos o archivos ni notificaciones. No hay cuenta de usuario ni servicios de análisis, publicidad o seguimiento."
       },
       "fr": {
         "heading": "Requêtes GitHub et liens externes",
-        "body": "Les règles par pays et les textes juridiques sont mis à jour via HTTPS depuis des sources GitHub publiques au plus une fois toutes les 24 heures. GitHub reçoit l'adresse IP pour des raisons techniques. Si tu ouvres une source, une référence à une autre application ou un texte juridique dans le navigateur, l'application ne démarre une application externe qu'après ton action ; ses informations de confidentialité s'appliquent alors. Dans ses fonctions actuelles, ScootRules ne traite pas de données d'enfants ou de santé, de photos ou de fichiers, de notifications ni de sauvegardes cloud. Il n'y a ni compte utilisateur ni service d'analyse, de publicité ou de suivi."
+        "body": "Les règles par pays et les textes juridiques sont mis à jour via HTTPS depuis des sources GitHub publiques, normalement au plus une fois toutes les 24 heures ; plus tôt après une tentative échouée ou lorsque tu actualises manuellement. Avec les textes juridiques, l'application charge la liste de nos autres applications. GitHub reçoit l'adresse IP pour des raisons techniques. Si tu ouvres une source, une référence à une autre application ou un texte juridique dans le navigateur, l'application ne démarre une application externe qu'après ton action ; ses informations de confidentialité s'appliquent alors. Dans ses fonctions actuelles, ScootRules ne traite pas de données d'enfants ou de santé, de photos ou de fichiers, ni de notifications. Il n'y a ni compte utilisateur ni service d'analyse, de publicité ou de suivi."
       },
       "it": {
         "heading": "Richieste GitHub e link esterni",
-        "body": "Le regole per Paese e i testi legali vengono aggiornati tramite HTTPS da fonti GitHub pubbliche al massimo una volta ogni 24 ore. Per motivi tecnici GitHub riceve l'indirizzo IP. Se apri una fonte, un riferimento a un'altra app o un testo legale nel browser, l'app avvia un'applicazione esterna solo dopo la tua azione; si applicano quindi le relative informazioni sulla privacy. Nelle funzioni attuali ScootRules non tratta dati di minori o sanitari, foto o file, notifiche o backup cloud. Non esistono account utente né servizi di analisi, pubblicità o tracciamento."
+        "body": "Le regole per Paese e i testi legali vengono aggiornati tramite HTTPS da fonti GitHub pubbliche, di norma al massimo una volta ogni 24 ore; prima dopo un tentativo non riuscito o quando aggiorni manualmente. Insieme ai testi legali, l'app carica l'elenco delle nostre altre app. Per motivi tecnici GitHub riceve l'indirizzo IP. Se apri una fonte, un riferimento a un'altra app o un testo legale nel browser, l'app avvia un'applicazione esterna solo dopo la tua azione; si applicano quindi le relative informazioni sulla privacy. Nelle funzioni attuali ScootRules non tratta dati di minori o sanitari, foto o file né notifiche. Non esistono account utente né servizi di analisi, pubblicità o tracciamento."
       },
       "pt": {
         "heading": "Pedidos ao GitHub e links externos",
-        "body": "As regras por país e os textos legais são atualizados por HTTPS a partir de fontes públicas do GitHub no máximo uma vez a cada 24 horas. Por motivos técnicos, o GitHub recebe o endereço IP. Se abrires uma fonte, uma referência a outra aplicação ou um texto legal no navegador, a aplicação só inicia uma aplicação externa após a tua ação; aplicam-se então as respetivas informações de privacidade. Nas funções atuais, o ScootRules não trata dados de crianças ou de saúde, fotografias ou ficheiros, notificações nem cópias na nuvem. Não existe conta de utilizador nem serviços de análise, publicidade ou rastreio."
+        "body": "As regras por país e os textos legais são atualizados por HTTPS a partir de fontes públicas do GitHub, normalmente no máximo uma vez a cada 24 horas; mais cedo após uma tentativa falhada ou quando atualizas manualmente. Juntamente com os textos legais, a aplicação carrega a lista das nossas outras aplicações. Por motivos técnicos, o GitHub recebe o endereço IP. Se abrires uma fonte, uma referência a outra aplicação ou um texto legal no navegador, a aplicação só inicia uma aplicação externa após a tua ação; aplicam-se então as respetivas informações de privacidade. Nas funções atuais, o ScootRules não trata dados de crianças ou de saúde, fotografias ou ficheiros nem notificações. Não existe conta de utilizador nem serviços de análise, publicidade ou rastreio."
+      }
+    },
+    {
+      "de": {
+        "heading": "Android-Sicherung und Datenlöschung",
+        "body": "Bis einschließlich Version 1.0.5 kann die Android-Sicherung die lokal gespeicherten Daten der App erfassen, je nach den Einstellungen deines Geräts auch in deinem Google-Konto. Neuere Versionen schalten die Android-Sicherung und die Geräteübertragung ab. Die lokalen Daten entfernst du durch Deinstallation oder über „Speicher löschen“ in Android. Eine bereits erstellte Android-Sicherung verwaltest du in deinem Google-Konto."
+      },
+      "en": {
+        "heading": "Android backup and deleting data",
+        "body": "Up to and including version 1.0.5, Android's backup may include the app's locally stored data, depending on your device settings also in your Google account. Later versions disable Android backup and device transfer. You remove the local data by uninstalling the app or using Android's Clear storage option. You manage an existing Android backup in your Google account."
+      },
+      "es": {
+        "heading": "Copia de seguridad de Android y eliminación de datos",
+        "body": "Hasta la versión 1.0.5 inclusive, la copia de seguridad de Android puede incluir los datos guardados localmente por la aplicación, según los ajustes de tu dispositivo también en tu cuenta de Google. Las versiones posteriores desactivan la copia de seguridad de Android y la transferencia entre dispositivos. Eliminas los datos locales desinstalando la aplicación o con la opción de borrar almacenamiento de Android. Una copia de Android ya creada la gestionas en tu cuenta de Google."
+      },
+      "fr": {
+        "heading": "Sauvegarde Android et suppression des données",
+        "body": "Jusqu'à la version 1.0.5 incluse, la sauvegarde Android peut inclure les données enregistrées localement par l'application, selon les réglages de ton appareil aussi dans ton compte Google. Les versions ultérieures désactivent la sauvegarde Android et le transfert entre appareils. Tu supprimes les données locales en désinstallant l'application ou via l'effacement du stockage Android. Tu gères une sauvegarde Android déjà créée dans ton compte Google."
+      },
+      "it": {
+        "heading": "Backup Android e cancellazione dei dati",
+        "body": "Fino alla versione 1.0.5 compresa, il backup di Android può includere i dati salvati localmente dall'app, a seconda delle impostazioni del dispositivo anche nel tuo account Google. Le versioni successive disattivano il backup Android e il trasferimento tra dispositivi. Rimuovi i dati locali disinstallando l'app o usando l'opzione per cancellare lo spazio di archiviazione di Android. Un backup Android già creato si gestisce nel tuo account Google."
+      },
+      "pt": {
+        "heading": "Cópia de segurança do Android e eliminação de dados",
+        "body": "Até à versão 1.0.5, inclusive, a cópia de segurança do Android pode incluir os dados guardados localmente pela aplicação, consoante as definições do dispositivo também na tua conta Google. As versões posteriores desativam a cópia de segurança do Android e a transferência entre dispositivos. Removes os dados locais desinstalando a aplicação ou usando a opção de limpar o armazenamento do Android. Uma cópia do Android já criada é gerida na tua conta Google."
       }
     },
     {
@@ -165,7 +191,7 @@
         "body": "Através de «Apoiar o ScootRules» podes fazer voluntariamente uma compra única na aplicação através do Google Play Billing. A Google trata do pagamento e do processamento e trata os teus dados de pagamento e de conta segundo a sua própria política de privacidade. Não recebemos quaisquer dados de pagamento. A aplicação apenas pergunta ao Google Play se a compra existe e guarda este estado localmente no dispositivo. Todo o conteúdo continua gratuito sem compra."
       }
     },
-    "legal-sync-github",
+    "legal-sync",
     "rights-link-only",
     "changes"
   ]

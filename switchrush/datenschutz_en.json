@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-11.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "Switch Rush",
-  "stand": "8 October 2026",
+  "stand": "11 December 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Controller",
-      "body": "Marc Neumann – postal address: see legal notice: https://scorparc.github.io/legal/impressum_en.html\nEmail: vardholt@gmail.com"
+      "body": "Marc Neumann – postal address: see legal notice: https://legal.vardholt.com/impressum_en.html\nEmail: vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -29,20 +29,25 @@
     {
       "number": 5,
       "heading": "Fetching and updating the legal texts",
-      "body": "To keep the legal notice and privacy policy current, the app fetches the JSON versions only from raw.githubusercontent.com at most once every 24 hours and stores them locally. This technically transmits your IP address to GitHub. Without an internet connection, the versions bundled with the app are shown. If you select “Open in browser”, the matching HTML version is opened through GitHub Pages in an external application. The fetch is based on our legitimate interest in keeping mandatory information current (Art. 6(1)(f) GDPR)."
+      "body": "To keep the legal notice and privacy policy current, the app fetches the JSON versions only from raw.githubusercontent.com, normally at most once every 24 hours and stores them locally. After a failed attempt or on a manual refresh, it may fetch them earlier. This technically transmits your IP address to GitHub. No app content or usage profile is transmitted to us. Without an internet connection, the versions bundled with the app are shown. If you select “Open in browser”, the matching HTML version is opened through GitHub Pages in an external application. The fetch is based on our legitimate interest in keeping mandatory information current (Art. 6(1)(f) GDPR)."
     },
     {
       "number": 6,
+      "heading": "Reviews on Google Play",
+      "body": "From the second app start and after at least five rounds, the app may open the review feature provided by Google Play when you return to the menu, at most once per app version. Google Play decides whether the dialog appears. The app passes no game progress to it. Stored locally are whether the app has been started before and the app version of the last request."
+    },
+    {
+      "number": 7,
       "heading": "Deleting data",
       "body": "Remove all local data via Android → Apps → Switch Rush → Clear storage, or by uninstalling. Delete an Android backup in your Google account."
     },
     {
-      "number": 7,
+      "number": 8,
       "heading": "Your rights",
       "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. App data is generally stored locally under your control, so you can inspect, change or delete it there. For data Google processes for advertising or backups, Google is the relevant contact."
     },
     {
-      "number": 8,
+      "number": 9,
       "heading": "Changes to this policy",
       "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available at the linked address."
     }

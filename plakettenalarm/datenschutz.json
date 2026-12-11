@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-10.1",
+  "version": "2026-12-11.1",
   "language": "de",
   "title": "Datenschutzerklärung",
   "app": "PlakettenAlarm",
-  "stand": "10. Dezember 2026",
+  "stand": "11. Dezember 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Verantwortlicher",
-      "body": "Marc Neumann – Anschrift siehe Impressum: https://scorparc.github.io/legal/impressum.html\nE-Mail: vardholt@gmail.com"
+      "body": "Marc Neumann – Anschrift siehe Impressum: https://legal.vardholt.com/impressum.html\nE-Mail: vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -34,7 +34,7 @@
     {
       "number": 6,
       "heading": "Externe Links und Partner-Kennungen",
-      "body": "Wenn du ein Angebot öffnest, verlässt du die App und es gilt die Datenschutzerklärung des jeweiligen Anbieters. Die Links können eine Partner-Kennung (Affiliate-Kennung) enthalten. Sie dient der Zuordnung des Aufrufs; wir übermitteln dem Anbieter keine zusätzlichen App-Daten."
+      "body": "Wenn du ein Angebot öffnest, verlässt du die App; die Seite öffnet sich in deinem Browser und es gilt die Datenschutzerklärung des jeweiligen Anbieters. Die aufgerufene Adresse kann sich je nach Fahrzeugklasse unterscheiden.\nAls „Anzeige“ gekennzeichnete Angebote enthalten einen Affiliate-Link (derzeit zum Vergleichsrechner von Covomo). Schließt du darüber eine Versicherung ab, können wir eine Provision erhalten, für dich ohne Mehrkosten. Ein solcher Link enthält unsere Partner-Kennung und eine Zusatzkennung (Sub-ID) aus drei Angaben: der Stelle in der App, an der du getippt hast (Startseite „home“, Fahrzeugansicht „vehicle“, Vergleich „compare“ oder Checkliste „checklist“), der Fahrzeugklasse (E-Scooter, Mofa oder S-Pedelec) und dem Verkehrsjahr, zum Beispiel „vehicle_escooter_2027“. Fahrzeugname, Versicherungsnummern sowie Geräte- oder Nutzerkennungen sind darin nicht enthalten. Der Anbieter kann in deinem Browser Cookies setzen, um einen Abschluss zuzuordnen."
     },
     {
       "number": 7,
@@ -44,7 +44,7 @@
     {
       "number": 8,
       "heading": "Keine Analyse- oder Werbe-Tracker",
-      "body": "Die App verwendet keine Analyse-Tools, keine Werbenetzwerke und kein Tracking. Es werden keine Werbe-IDs verarbeitet."
+      "body": "In der App sind keine Analyse-Tools und keine Werbe-SDKs eingebaut, und es werden keine Werbe-IDs verarbeitet. Zu Affiliate-Links siehe „Externe Links und Partner-Kennungen“."
     },
     {
       "number": 9,
@@ -59,7 +59,7 @@
     {
       "number": 11,
       "heading": "Änderungen dieser Erklärung",
-      "body": "Diese Datenschutzerklärung wird bei Änderungen der App, der eingesetzten Dienste oder der Datenverarbeitung angepasst. Die jeweils aktuelle Fassung ist in der App und unter der verlinkten Adresse abrufbar."
+      "body": "Diese Datenschutzerklärung wird bei Änderungen der App, der eingesetzten Dienste oder der Datenverarbeitung angepasst. Die jeweils aktuelle Fassung ist unter der verlinkten Adresse abrufbar."
     }
   ]
 }

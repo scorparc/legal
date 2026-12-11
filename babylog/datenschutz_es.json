@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-11.1",
   "language": "es",
   "title": "Política de privacidad",
   "app": "BabyLog",
-  "stand": "8 de octubre de 2026",
+  "stand": "11 de diciembre de 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Responsable del tratamiento",
-      "body": "Marc Neumann – dirección: véase el aviso legal: https://scorparc.github.io/legal/impressum_es.html\nCorreo electrónico: vardholt@gmail.com"
+      "body": "Marc Neumann – dirección: véase el aviso legal: https://legal.vardholt.com/impressum_es.html\nCorreo electrónico: vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -19,27 +19,42 @@
     {
       "number": 3,
       "heading": "Pro, copias y eliminación",
-      "body": "BabyLog Pro se compra una sola vez mediante Google Play; Google trata los datos de pago y cuenta. Las exportaciones CSV/PDF, copias locales y el uso compartido solo se realizan tras tu elección activa. Elimina registros en la aplicación o todos los datos mediante Android."
+      "body": "BabyLog Pro se compra una sola vez mediante Google Play; Google trata los datos de pago y cuenta. Las exportaciones CSV/PDF, copias locales y el uso compartido solo se realizan tras tu elección activa. Elimina registros en la aplicación o todos los datos mediante Android.\nEl archivo de copia contiene los perfiles de los niños, las entradas, los recordatorios y las fotos. El archivo de pareja para sincronizar con un segundo teléfono contiene los nombres y fechas de nacimiento de todos los niños y todas las entradas finalizadas, incluidos los datos de salud. Ambos archivos no están cifrados (JSON); compártelos solo con personas y servicios de confianza. Para compartirlos, la aplicación guarda los archivos exportados en su caché. Hasta la versión 1.9.2 inclusive permanecen allí hasta que se sobrescriben o Android o tú vaciáis la caché; las versiones posteriores los eliminan al iniciar la aplicación cuando tienen más de un día.\nSi eliminas un perfil de niño, se borran el perfil, su foto y sus entradas. Los recordatorios relacionados se conservan sin asignación hasta que los elimines. Las versiones posteriores a la 1.9.2 guardan además un identificador aleatorio del perfil eliminado para que un archivo de pareja no lo restaure."
     },
     {
       "number": 4,
-      "heading": "Referencias a otras aplicaciones",
-      "body": "En la aplicación puede aparecer una sección con otras aplicaciones del mismo proveedor. La lista utilizada se descarga junto con los textos legales desde el mismo repositorio público, como máximo una vez cada 24 horas; se aplica la misma indicación sobre tu dirección IP que en la descarga de los textos legales. No se transmite ningún dato sobre ti ni sobre los registros del bebé, y la lista no está personalizada. Si abres una entrada, se inicia Google Play Store, del que Google es responsable de forma independiente. La base jurídica es nuestro interés legítimo en informar sobre nuestras propias aplicaciones (art. 6(1)(f) RGPD)."
+      "heading": "Recordatorios y notificaciones",
+      "body": "Los recordatorios se programan localmente en tu dispositivo; no se utiliza ningún servidor de notificaciones. Para ello, la aplicación solicita el permiso de notificaciones de Android, lee la zona horaria del dispositivo (no la ubicación) y vuelve a programar los recordatorios pendientes tras un reinicio o una actualización. Puedes retirar el permiso en cualquier momento en los ajustes de Android."
     },
     {
       "number": 5,
-      "heading": "Consulta y actualización de los textos legales",
-      "body": "Para mantener actualizado el aviso legal y la política de privacidad, la aplicación consulta los textos legales públicos de GitHub Pages o raw.githubusercontent.com como máximo una vez cada 24 horas. Esto transmite técnicamente tu dirección IP a GitHub. No nos envías contenido de la aplicación ni un perfil de uso. Sin conexión a Internet se muestran las versiones incluidas en la aplicación. La consulta se basa en nuestro interés legítimo por mantener actualizada la información obligatoria (art. 6, apdo. 1, letra f del RGPD)."
+      "heading": "Widget en la pantalla de inicio",
+      "body": "Si añades el widget de BabyLog a tu pantalla de inicio, muestra el nombre del niño y el último evento fuera de la aplicación. Cualquiera que vea tu pantalla puede leerlo."
     },
     {
       "number": 6,
+      "heading": "Valoración en Google Play",
+      "body": "Después de guardar una entrada, la aplicación puede abrir la función de valoración proporcionada por Google Play: solo a partir de cinco entradas y del segundo día de uso, no por la noche ni mientras haya un temporizador activo, y como máximo una vez cada 120 días. Google Play decide si aparece el diálogo. La aplicación no le entrega ninguna entrada. Se guarda localmente el momento de la última solicitud. La opción de valoración en la sección «Más» abre la página de la aplicación en Google Play."
+    },
+    {
+      "number": 7,
+      "heading": "Referencias a otras aplicaciones",
+      "body": "En la aplicación puede aparecer una sección con otras aplicaciones del mismo proveedor. La lista utilizada se descarga junto con los textos legales desde el mismo repositorio público, normalmente como máximo una vez cada 24 horas (antes, tras un intento fallido); se aplica la misma indicación sobre tu dirección IP que en la descarga de los textos legales. No se transmite ningún dato sobre ti ni sobre los registros del bebé, y la lista no está personalizada. Si abres una entrada, se inicia Google Play Store, del que Google es responsable de forma independiente. La base jurídica es nuestro interés legítimo en informar sobre nuestras propias aplicaciones (art. 6(1)(f) RGPD)."
+    },
+    {
+      "number": 8,
+      "heading": "Consulta y actualización de los textos legales",
+      "body": "Para mantener actualizado el aviso legal y la política de privacidad, la aplicación descarga las versiones JSON únicamente de raw.githubusercontent.com, normalmente como máximo una vez cada 24 horas y las guarda localmente. Tras un intento fallido o una actualización manual, la descarga puede producirse antes. Esto transmite técnicamente tu dirección IP a GitHub. No nos envías contenido de la aplicación ni un perfil de uso. Sin conexión a Internet se muestran las versiones incluidas en la aplicación. Si seleccionas «Abrir en el navegador», la versión HTML correspondiente se abre mediante GitHub Pages en una aplicación externa. La consulta se basa en nuestro interés legítimo por mantener actualizada la información obligatoria (art. 6, apdo. 1, letra f del RGPD)."
+    },
+    {
+      "number": 9,
       "heading": "Tus derechos",
       "body": "Conforme al RGPD tienes, en particular, derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición, así como derecho a presentar una reclamación ante una autoridad de control. Los datos de la aplicación se guardan normalmente de forma local bajo tu control, por lo que puedes consultarlos, modificarlos o eliminarlos allí. Para los datos de una cuenta de Google utilizada voluntariamente, el contacto competente es Google."
     },
     {
-      "number": 7,
+      "number": 10,
       "heading": "Cambios de esta política",
-      "body": "Esta política se actualizará cuando cambien la aplicación, los servicios utilizados o el tratamiento de datos. La versión actual está disponible en la aplicación y en la dirección enlazada."
+      "body": "Esta política se actualizará cuando cambien la aplicación, los servicios utilizados o el tratamiento de datos. La versión actual está disponible en la dirección enlazada."
     }
   ]
 }

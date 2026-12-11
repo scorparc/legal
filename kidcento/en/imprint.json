@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.1",
+  "version": "2026-12-11.1",
   "language": "en",
   "title": "Legal Notice",
-  "updated": "2026-10-08",
+  "updated": "2026-12-11",
   "sections": [
     {
       "heading": "Information pursuant to Section 5 DDG",
@@ -12,6 +12,10 @@
     {
       "heading": "Contact",
       "body": "Email: vardholt@gmail.com"
+    },
+    {
+      "heading": "VAT",
+      "body": "Small business within the meaning of Section 19(1) of the German VAT Act (UStG); VAT is not shown."
     },
     {
       "heading": "Responsible for content pursuant to Section 18(2) MStV",
@@ -23,7 +27,7 @@
     },
     {
       "heading": "Disclaimer",
-      "body": "All app content is researched with care, but is provided without guarantee and does not constitute legal or professional advice."
+      "body": "All content of the apps and websites is researched with care, but is provided without guarantee and does not constitute legal or professional advice."
     }
   ]
 }

@@ -3,34 +3,34 @@
   "kind": "app",
   "documents": {
     "de": {
-      "version": "2026-11-21.1",
+      "version": "2026-12-11.1",
       "title": "Datenschutzerklärung",
-      "stand": "21. November 2026"
+      "stand": "11. Dezember 2026"
     },
     "en": {
-      "version": "2026-11-21.1",
+      "version": "2026-12-11.1",
       "title": "Privacy Policy",
-      "stand": "21 November 2026"
+      "stand": "11 December 2026"
     },
     "es": {
-      "version": "2026-11-21.1",
+      "version": "2026-12-11.1",
       "title": "Política de privacidad",
-      "stand": "21 de noviembre de 2026"
+      "stand": "11 de diciembre de 2026"
     },
     "fr": {
-      "version": "2026-11-21.1",
+      "version": "2026-12-11.1",
       "title": "Politique de confidentialité",
-      "stand": "21 novembre 2026"
+      "stand": "11 décembre 2026"
     },
     "it": {
-      "version": "2026-11-21.1",
+      "version": "2026-12-11.1",
       "title": "Informativa sulla privacy",
-      "stand": "21 novembre 2026"
+      "stand": "11 dicembre 2026"
     },
     "pt": {
-      "version": "2026-11-21.1",
+      "version": "2026-12-11.1",
       "title": "Política de privacidade",
-      "stand": "21 de novembro de 2026"
+      "stand": "11 de dezembro de 2026"
     }
   },
   "sections": [
@@ -92,27 +92,27 @@
     {
       "de": {
         "heading": "Exporte und Teilen",
-        "body": "PDF-, CSV- und Kalender-Exporte werden lokal erzeugt und nur geteilt, wenn du den System-Teilen-Dialog aktiv öffnest. Du bestimmst den Empfänger."
+        "body": "PDF-, CSV- und Kalender-Exporte werden lokal erzeugt und nur geteilt, wenn du den System-Teilen-Dialog aktiv öffnest. Du bestimmst den Empfänger. Außerdem kannst du eine lokale Sicherung als ZIP-Datei erstellen, über den Teilen-Dialog speichern oder weitergeben und über die Dateiauswahl wieder importieren. Sie enthält alle App-Daten einschließlich Rahmennummern und Fotos und ist nicht verschlüsselt."
       },
       "en": {
         "heading": "Exports and sharing",
-        "body": "PDF, CSV and calendar exports are created locally and shared only when you actively open the system share dialog. You choose the recipient."
+        "body": "PDF, CSV and calendar exports are created locally and shared only when you actively open the system share dialog. You choose the recipient. You can also create a local backup as a ZIP file, save or pass it on through the share dialog and import it again using the file picker. It contains all app data, including frame numbers and photos, and is not encrypted."
       },
       "es": {
         "heading": "Exportaciones y uso compartido",
-        "body": "Las exportaciones PDF, CSV y de calendario se crean localmente y solo se comparten cuando abres activamente el diálogo del sistema. Tú eliges el destinatario."
+        "body": "Las exportaciones PDF, CSV y de calendario se crean localmente y solo se comparten cuando abres activamente el diálogo del sistema. Tú eliges el destinatario. Además, puedes crear una copia local como archivo ZIP, guardarla o enviarla mediante el diálogo de compartir y volver a importarla con el selector de archivos. Contiene todos los datos de la aplicación, incluidos los números de bastidor y las fotos, y no está cifrada."
       },
       "fr": {
         "heading": "Exports et partage",
-        "body": "Les exports PDF, CSV et calendrier sont créés en local et partagés uniquement lorsque tu ouvres activement la boîte de dialogue système. Tu choisis le destinataire."
+        "body": "Les exports PDF, CSV et calendrier sont créés en local et partagés uniquement lorsque tu ouvres activement la boîte de dialogue système. Tu choisis le destinataire. Tu peux aussi créer une sauvegarde locale sous forme de fichier ZIP, l'enregistrer ou la transmettre via la boîte de partage et la réimporter avec le sélecteur de fichiers. Elle contient toutes les données de l'application, numéros de cadre et photos compris, et n'est pas chiffrée."
       },
       "it": {
         "heading": "Esportazioni e condivisione",
-        "body": "Le esportazioni PDF, CSV e calendario vengono create localmente e condivise solo quando apri attivamente il dialogo di condivisione del sistema. Scegli tu il destinatario."
+        "body": "Le esportazioni PDF, CSV e calendario vengono create localmente e condivise solo quando apri attivamente il dialogo di condivisione del sistema. Scegli tu il destinatario. Puoi inoltre creare un backup locale come file ZIP, salvarlo o inoltrarlo tramite il dialogo di condivisione e reimportarlo con il selettore di file. Contiene tutti i dati dell'app, compresi numeri di telaio e foto, e non è cifrato."
       },
       "pt": {
         "heading": "Exportações e partilha",
-        "body": "As exportações PDF, CSV e de calendário são criadas localmente e só são partilhadas quando abres ativamente o diálogo de partilha do sistema. Escolhes o destinatário."
+        "body": "As exportações PDF, CSV e de calendário são criadas localmente e só são partilhadas quando abres ativamente o diálogo de partilha do sistema. Escolhes o destinatário. Também podes criar uma cópia local como ficheiro ZIP, guardá-la ou enviá-la através do diálogo de partilha e voltar a importá-la com o seletor de ficheiros. Contém todos os dados da aplicação, incluindo números de quadro e fotografias, e não é encriptada."
       }
     },
     {
@@ -143,28 +143,80 @@
     },
     {
       "de": {
+        "heading": "Optionale App-Sperre",
+        "body": "Du kannst eine App-Sperre einschalten und die App dann per Biometrie oder Geräte-PIN beziehungsweise Muster entsperren. Die Prüfung übernimmt Android; die App erhält nur das Ergebnis, keine biometrischen Daten und keine PIN. Lokal gespeichert wird, ob die Sperre eingeschaltet ist."
+      },
+      "en": {
+        "heading": "Optional app lock",
+        "body": "You can switch on an app lock and then unlock the app with biometrics or your device PIN or pattern. Android performs the check; the app receives only the result, no biometric data and no PIN. Whether the lock is switched on is stored locally."
+      },
+      "es": {
+        "heading": "Bloqueo opcional de la aplicación",
+        "body": "Puedes activar un bloqueo y desbloquear la aplicación con biometría o con el PIN o patrón del dispositivo. Android realiza la comprobación; la aplicación solo recibe el resultado, ni datos biométricos ni el PIN. Se guarda localmente si el bloqueo está activado."
+      },
+      "fr": {
+        "heading": "Verrouillage facultatif de l'application",
+        "body": "Tu peux activer un verrouillage et déverrouiller ensuite l'application par biométrie ou avec le code ou schéma de l'appareil. Android effectue la vérification ; l'application ne reçoit que le résultat, ni données biométriques ni code. Il est enregistré localement si le verrouillage est activé."
+      },
+      "it": {
+        "heading": "Blocco app facoltativo",
+        "body": "Puoi attivare un blocco e poi sbloccare l'app con la biometria o con PIN o sequenza del dispositivo. La verifica è eseguita da Android; l'app riceve solo il risultato, né dati biometrici né il PIN. Viene salvato localmente se il blocco è attivo."
+      },
+      "pt": {
+        "heading": "Bloqueio opcional da aplicação",
+        "body": "Podes ativar um bloqueio e desbloquear a aplicação com biometria ou com o PIN ou padrão do dispositivo. A verificação é feita pelo Android; a aplicação recebe apenas o resultado, nem dados biométricos nem o PIN. Fica guardado localmente se o bloqueio está ativo."
+      }
+    },
+    {
+      "de": {
         "heading": "Datenlöschung",
-        "body": "Alle lokalen Daten löschst du durch Deinstallation oder über \"Speicher löschen\" in Android. Ein Drive-Backup löschst du in deinem Google-Konto unter Google Drive → Einstellungen → Apps verwalten → ScootKeeper."
+        "body": "Alle lokalen Daten löschst du durch Deinstallation oder über \"Speicher löschen\" in Android. Ein Drive-Backup löschst du in deinem Google-Konto unter Google Drive → Einstellungen → Apps verwalten → ScootKeeper.\nGelöschte Scooter bleiben samt ihren Einträgen und Fotos zunächst 30 Tage im Papierkorb. Dort kannst du sie wiederherstellen oder endgültig löschen; danach löscht die App sie beim nächsten Start endgültig."
       },
       "en": {
         "heading": "Deleting data",
-        "body": "Remove all local data by uninstalling the app or using Android's Clear storage option. Delete a Drive backup in your Google account under Google Drive → Settings → Manage apps → ScootKeeper."
+        "body": "Remove all local data by uninstalling the app or using Android's Clear storage option. Delete a Drive backup in your Google account under Google Drive → Settings → Manage apps → ScootKeeper.\nDeleted scooters, including their entries and photos, first remain in the trash for 30 days. There you can restore or permanently delete them; after that the app deletes them permanently at its next start."
       },
       "es": {
         "heading": "Eliminación de datos",
-        "body": "Elimina todos los datos locales desinstalando la aplicación o usando la opción de borrar almacenamiento de Android. Elimina una copia de Drive en tu cuenta de Google, en Google Drive → Ajustes → Gestionar aplicaciones → ScootKeeper."
+        "body": "Elimina todos los datos locales desinstalando la aplicación o usando la opción de borrar almacenamiento de Android. Elimina una copia de Drive en tu cuenta de Google, en Google Drive → Ajustes → Gestionar aplicaciones → ScootKeeper.\nLos patinetes eliminados, con sus entradas y fotos, permanecen primero 30 días en la papelera. Allí puedes restaurarlos o eliminarlos definitivamente; después, la aplicación los elimina definitivamente en el siguiente inicio."
       },
       "fr": {
         "heading": "Suppression des données",
-        "body": "Supprime toutes les données locales en désinstallant l'application ou via l'option d'effacement du stockage Android. Supprime une sauvegarde Drive dans ton compte Google, sous Google Drive → Paramètres → Gérer les applications → ScootKeeper."
+        "body": "Supprime toutes les données locales en désinstallant l'application ou via l'option d'effacement du stockage Android. Supprime une sauvegarde Drive dans ton compte Google, sous Google Drive → Paramètres → Gérer les applications → ScootKeeper.\nLes trottinettes supprimées, avec leurs saisies et photos, restent d'abord 30 jours dans la corbeille. Tu peux les y restaurer ou les supprimer définitivement ; ensuite, l'application les supprime définitivement au démarrage suivant."
       },
       "it": {
         "heading": "Cancellazione dei dati",
-        "body": "Rimuovi tutti i dati locali disinstallando l'app o usando l'opzione per cancellare lo spazio di archiviazione di Android. Elimina un backup Drive nel tuo account Google, in Google Drive → Impostazioni → Gestisci app → ScootKeeper."
+        "body": "Rimuovi tutti i dati locali disinstallando l'app o usando l'opzione per cancellare lo spazio di archiviazione di Android. Elimina un backup Drive nel tuo account Google, in Google Drive → Impostazioni → Gestisci app → ScootKeeper.\nI monopattini eliminati, con le relative registrazioni e foto, restano dapprima 30 giorni nel cestino. Lì puoi ripristinarli o eliminarli definitivamente; in seguito l'app li elimina definitivamente all'avvio successivo."
       },
       "pt": {
         "heading": "Eliminação de dados",
-        "body": "Remove todos os dados locais desinstalando a aplicação ou usando a opção de limpar o armazenamento do Android. Elimina uma cópia do Drive na tua conta Google, em Google Drive → Definições → Gerir aplicações → ScootKeeper."
+        "body": "Remove todos os dados locais desinstalando a aplicação ou usando a opção de limpar o armazenamento do Android. Elimina uma cópia do Drive na tua conta Google, em Google Drive → Definições → Gerir aplicações → ScootKeeper.\nAs trotinetes eliminadas, com os respetivos registos e fotografias, ficam primeiro 30 dias no lixo. Aí podes restaurá-las ou eliminá-las definitivamente; depois, a aplicação elimina-as definitivamente no arranque seguinte."
+      }
+    },
+    {
+      "de": {
+        "heading": "Hinweise auf weitere Apps",
+        "body": "In den Einstellungen kann ein Bereich „Weitere Apps“ erscheinen. Die dafür verwendete Liste wird zusammen mit den Rechtstexten aus demselben öffentlichen Repository geladen; dabei erhält GitHub technisch bedingt deine IP-Adresse. Es werden keine Fahrzeug-, Wartungs- oder Nutzungsdaten übertragen, und die Liste ist nicht personalisiert. Öffnest du einen Eintrag, wird der Google-Play-Store aufgerufen; dafür ist Google eigenständig verantwortlich."
+      },
+      "en": {
+        "heading": "References to other apps",
+        "body": "Settings may show a “More apps” area. The list used for it is fetched together with the legal texts from the same public repository; GitHub receives your IP address for technical reasons. No vehicle, maintenance or usage data is transmitted, and the list is not personalised. Opening an entry launches the Google Play Store, for which Google is independently responsible."
+      },
+      "es": {
+        "heading": "Referencias a otras aplicaciones",
+        "body": "En los ajustes puede aparecer una sección «Más aplicaciones». La lista utilizada se descarga junto con los textos legales desde el mismo repositorio público; por motivos técnicos, GitHub recibe tu dirección IP. No se transmiten datos del vehículo, de mantenimiento ni de uso, y la lista no está personalizada. Si abres una entrada, se inicia Google Play Store, del que Google es responsable de forma independiente."
+      },
+      "fr": {
+        "heading": "Références à d'autres applications",
+        "body": "Les paramètres peuvent afficher une rubrique « Autres applications ». La liste utilisée est téléchargée avec les textes juridiques depuis le même dépôt public ; GitHub reçoit ton adresse IP pour des raisons techniques. Aucune donnée de véhicule, d'entretien ou d'utilisation n'est transmise, et la liste n'est pas personnalisée. L'ouverture d'une entrée lance le Google Play Store, dont Google est responsable de manière indépendante."
+      },
+      "it": {
+        "heading": "Riferimenti ad altre app",
+        "body": "Nelle impostazioni può comparire una sezione «Altre app». L'elenco utilizzato viene scaricato insieme ai testi legali dallo stesso repository pubblico; per motivi tecnici GitHub riceve il tuo indirizzo IP. Non vengono trasmessi dati sul veicolo, sulla manutenzione o sull'uso e l'elenco non è personalizzato. Aprendo una voce si avvia il Google Play Store, di cui Google è titolare autonomo."
+      },
+      "pt": {
+        "heading": "Referências a outras aplicações",
+        "body": "Nas definições pode surgir uma secção «Mais aplicações». A lista utilizada é transferida juntamente com os textos legais a partir do mesmo repositório público; por motivos técnicos, o GitHub recebe o teu endereço IP. Não são transmitidos dados do veículo, de manutenção nem de utilização e a lista não é personalizada. Ao abrires uma entrada, é iniciada a Google Play Store, pela qual a Google é responsável de forma independente."
       }
     },
     "legal-sync",

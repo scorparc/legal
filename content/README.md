@@ -1,12 +1,13 @@
 # Rechtstexte: Quellen
 
-Nur hier ändern. Die Dateien `impressum*` und `<name>/datenschutz*` werden erzeugt.
+Nur hier ändern. Die Dateien `impressum*`, `<name>/datenschutz*` und `kidcento/**` werden erzeugt.
 
 | Datei | Inhalt |
 |---|---|
 | `imprint.json` | **Ein** Impressum für alle Apps und Websites |
 | `blocks.json` | Standardabschnitte der Datenschutzerklärungen (einmal pflegen, überall gleich) |
 | `apps/<name>.json` | Je App oder Website: Stand, Version und eigene Abschnitte |
+| `kidcento.json` | KidCento-Datenschutz (nur DE/EN, eigenes Format und Layout; Impressum kommt aus `imprint.json`) |
 | `translation-notes.json` | Hinweis zur deutschen Masterfassung am Seitenende |
 
 ## Standardbausteine
@@ -15,12 +16,13 @@ Nur hier ändern. Die Dateien `impressum*` und `<name>/datenschutz*` werden erze
 |---|---|
 | `controller` | Verantwortlicher (immer Abschnitt 1) |
 | `photos`, `notifications` | Lokale Fotos / lokale Erinnerungen |
-| `legal-sync`, `legal-sync-github` | App lädt Rechtstexte von GitHub |
+| `legal-sync` | App lädt Rechtstexte von GitHub |
 | `rights`, `rights-short`, `rights-link-only` | Betroffenenrechte |
-| `changes`, `changes-short` | Änderungen der Erklärung (letzter Abschnitt) |
+| `changes` | Änderungen der Erklärung (letzter Abschnitt) |
 
 Standard für neue Erklärungen: `controller`, eigene Abschnitte, `rights`, `changes`.
-Die Varianten bestehen, weil ältere Texte unverändert übernommen wurden.
+Die `rights`-Varianten unterscheiden sich inhaltlich (wer Ansprechpartner für
+Drittanbieter ist: Google-Konto, Google-Werbung/Sicherung, externe Links).
 
 In `sections` steht entweder der Name eines Bausteins oder ein eigener Abschnitt
 mit `heading` und `body` je Sprache.
@@ -29,7 +31,8 @@ mit `heading` und `body` je Sprache.
 
 1. `apps/_template.json` nach `apps/<name>.json` kopieren.
 2. Eigene Abschnitte gegen den Code prüfen und ausfüllen.
-3. Eintrag in `../manifest.json` ergänzen.
+3. Eintrag in `../manifest.json` (`apps`, `appVersions`) und Link in `../index.html` ergänzen.
+   Ohne Manifest-Eintrag wird nichts erzeugt.
 
 ## Ändern und veröffentlichen
 
@@ -40,5 +43,5 @@ mit `heading` und `body` je Sprache.
 4. App-Fallbacks: `python tools/build_legal.py --app <name> --assets-dir <app>/assets/legal`
 5. Commit und Push nach `main` (veröffentlicht sofort).
 
-Nicht aus dieser Struktur erzeugt: `kidcento/` (eigenes Layout; `--check` vergleicht
-nur das Impressum).
+KidCento: nach Änderungen `updated` in `kidcento.json` setzen. Die App-Fallbacks
+(`PocketMoney/app/src/main/assets/legal`) werden von Hand kopiert.

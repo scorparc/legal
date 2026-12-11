@@ -1,55 +1,60 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-08.1",
+  "version": "2026-12-11.1",
   "language": "fr",
   "title": "Politique de confidentialité",
   "app": "ScootRules",
-  "stand": "8 novembre 2026",
+  "stand": "11 décembre 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Responsable du traitement",
-      "body": "Marc Neumann – adresse : voir les mentions légales : https://scorparc.github.io/legal/impressum_fr.html\nE-mail : vardholt@gmail.com"
+      "body": "Marc Neumann – adresse : voir les mentions légales : https://legal.vardholt.com/impressum_fr.html\nE-mail : vardholt@gmail.com"
     },
     {
       "number": 2,
       "heading": "Réglages locaux et recherche de localisation",
-      "body": "ScootRules conserve localement sur l'appareil la langue, l'apparence, la confirmation de l'avertissement de responsabilité ainsi que les caches de contenu et de textes juridiques. Après l'octroi de l'autorisation de localisation, l'application peut utiliser le géocodage du système Android pour convertir une position approximative en pays. L'application ne conserve ni les coordonnées ni le pays détecté."
+      "body": "ScootRules conserve localement sur l'appareil la langue, l'apparence, la confirmation de l'avertissement de responsabilité, ta liste de voyage et ta liste de contrôle de voyage, les versions des règles par pays déjà consultées ainsi que les caches de contenu et de textes juridiques. Après l'octroi de l'autorisation de localisation, l'application peut utiliser le géocodage du système Android pour convertir une position approximative en pays. L'application ne conserve ni les coordonnées ni le pays détecté. Pour la convertir en pays, le géocodeur du système peut transmettre les coordonnées approximatives à Google. Elles ne nous sont pas envoyées."
     },
     {
       "number": 3,
       "heading": "Requêtes GitHub et liens externes",
-      "body": "Les règles par pays et les textes juridiques sont mis à jour via HTTPS depuis des sources GitHub publiques au plus une fois toutes les 24 heures. GitHub reçoit l'adresse IP pour des raisons techniques. Si tu ouvres une source, une référence à une autre application ou un texte juridique dans le navigateur, l'application ne démarre une application externe qu'après ton action ; ses informations de confidentialité s'appliquent alors. Dans ses fonctions actuelles, ScootRules ne traite pas de données d'enfants ou de santé, de photos ou de fichiers, de notifications ni de sauvegardes cloud. Il n'y a ni compte utilisateur ni service d'analyse, de publicité ou de suivi."
+      "body": "Les règles par pays et les textes juridiques sont mis à jour via HTTPS depuis des sources GitHub publiques, normalement au plus une fois toutes les 24 heures ; plus tôt après une tentative échouée ou lorsque tu actualises manuellement. Avec les textes juridiques, l'application charge la liste de nos autres applications. GitHub reçoit l'adresse IP pour des raisons techniques. Si tu ouvres une source, une référence à une autre application ou un texte juridique dans le navigateur, l'application ne démarre une application externe qu'après ton action ; ses informations de confidentialité s'appliquent alors. Dans ses fonctions actuelles, ScootRules ne traite pas de données d'enfants ou de santé, de photos ou de fichiers, ni de notifications. Il n'y a ni compte utilisateur ni service d'analyse, de publicité ou de suivi."
     },
     {
       "number": 4,
+      "heading": "Sauvegarde Android et suppression des données",
+      "body": "Jusqu'à la version 1.0.5 incluse, la sauvegarde Android peut inclure les données enregistrées localement par l'application, selon les réglages de ton appareil aussi dans ton compte Google. Les versions ultérieures désactivent la sauvegarde Android et le transfert entre appareils. Tu supprimes les données locales en désinstallant l'application ou via l'effacement du stockage Android. Tu gères une sauvegarde Android déjà créée dans ton compte Google."
+    },
+    {
+      "number": 5,
       "heading": "Google Play : fonction d'évaluation",
       "body": "Lorsque tu as consulté deux pays différents, ou un pays sur deux jours différents, ou que tu utilises ta liste de voyage, l'application peut ouvrir la fonction d'évaluation fournie par Google Play au maximum une fois tous les 120 jours. Google Play décide si la boîte de dialogue s'affiche réellement. L'application ne transmet aucune donnée de localisation ou d'utilisation. Seuls les codes des pays consultés, au maximum deux jours calendaires avec des consultations de pays et la date de la dernière demande sont conservés en local. Si tu touches « Noter l'application » dans les paramètres, l'application ouvre la page de ScootRules sur Google Play ; les informations de confidentialité de Google s'y appliquent."
     },
     {
-      "number": 5,
+      "number": 6,
       "heading": "Demander un pays par e-mail",
       "body": "Si tu touches « Demander un pays », l'application ouvre ton application e-mail avec un message prérempli à vardholt@gmail.com (pays et version de l'application). Il n'est envoyé que si tu envoies toi-même l'e-mail. Nous traitons alors ton adresse e-mail et le contenu pour répondre à la demande et planifier les pays (art. 6, par. 1, point f du RGPD) et les supprimons dès qu'ils ne sont plus nécessaires à cette fin."
     },
     {
-      "number": 6,
+      "number": 7,
       "heading": "Google Play : achat de soutien",
       "body": "Avec « Soutenir ScootRules », tu peux effectuer volontairement un achat intégré unique via Google Play Billing. Google gère le paiement et son traitement et traite tes données de paiement et de compte selon sa propre politique de confidentialité. Nous ne recevons aucune donnée de paiement. L'application demande uniquement à Google Play si l'achat existe et conserve ce statut en local sur l'appareil. Tout le contenu reste gratuit sans achat."
     },
     {
-      "number": 7,
+      "number": 8,
       "heading": "Consultation et mise à jour des textes légaux",
-      "body": "Pour maintenir à jour les mentions légales et la politique de confidentialité, l'application télécharge les versions JSON uniquement depuis raw.githubusercontent.com au maximum une fois toutes les 24 heures et les conserve localement. Cette opération transmet techniquement ton adresse IP à GitHub. Sans connexion Internet, les versions intégrées à l'application sont affichées. Si tu sélectionnes « Ouvrir dans le navigateur », la version HTML correspondante est ouverte via GitHub Pages dans une application externe. La consultation repose sur notre intérêt légitime à maintenir à jour les informations obligatoires (art. 6, par. 1, point f du RGPD)."
+      "body": "Pour maintenir à jour les mentions légales et la politique de confidentialité, l'application télécharge les versions JSON uniquement depuis raw.githubusercontent.com, normalement au maximum une fois toutes les 24 heures et les conserve localement. Après une tentative échouée ou lors d'une actualisation manuelle, le téléchargement peut avoir lieu plus tôt. Cette opération transmet techniquement ton adresse IP à GitHub. Aucun contenu de l'application ni profil d'utilisation ne nous est transmis. Sans connexion Internet, les versions intégrées à l'application sont affichées. Si tu sélectionnes « Ouvrir dans le navigateur », la version HTML correspondante est ouverte via GitHub Pages dans une application externe. La consultation repose sur notre intérêt légitime à maintenir à jour les informations obligatoires (art. 6, par. 1, point f du RGPD)."
     },
     {
-      "number": 8,
+      "number": 9,
       "heading": "Tes droits",
       "body": "En vertu du RGPD, tu disposes notamment des droits d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition, ainsi que du droit d'introduire une réclamation auprès d'une autorité de contrôle. Les données de l'application sont généralement conservées localement sous ton contrôle ; tu peux donc les consulter, les modifier ou les supprimer. Lorsque des fournisseurs externes traitent des données après l'ouverture volontaire de liens, leurs informations de confidentialité s'appliquent."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Modifications de cette politique",
-      "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible dans l'application et à l'adresse indiquée."
+      "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible à l'adresse indiquée."
     }
   ]
 }

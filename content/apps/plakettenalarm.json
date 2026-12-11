@@ -3,34 +3,34 @@
   "kind": "app",
   "documents": {
     "de": {
-      "version": "2026-12-10.1",
+      "version": "2026-12-11.1",
       "title": "Datenschutzerklärung",
-      "stand": "10. Dezember 2026"
+      "stand": "11. Dezember 2026"
     },
     "en": {
-      "version": "2026-12-10.1",
+      "version": "2026-12-11.1",
       "title": "Privacy Policy",
-      "stand": "10 December 2026"
+      "stand": "11 December 2026"
     },
     "es": {
-      "version": "2026-12-10.1",
+      "version": "2026-12-11.1",
       "title": "Política de privacidad",
-      "stand": "10 de diciembre de 2026"
+      "stand": "11 de diciembre de 2026"
     },
     "fr": {
-      "version": "2026-12-10.1",
+      "version": "2026-12-11.1",
       "title": "Politique de confidentialité",
-      "stand": "10 décembre 2026"
+      "stand": "11 décembre 2026"
     },
     "it": {
-      "version": "2026-12-10.1",
+      "version": "2026-12-11.1",
       "title": "Informativa sulla privacy",
-      "stand": "10 dicembre 2026"
+      "stand": "11 dicembre 2026"
     },
     "pt": {
-      "version": "2026-12-10.1",
+      "version": "2026-12-11.1",
       "title": "Política de privacidade",
-      "stand": "10 de dezembro de 2026"
+      "stand": "11 de dezembro de 2026"
     }
   },
   "sections": [
@@ -92,27 +92,27 @@
     {
       "de": {
         "heading": "Externe Links und Partner-Kennungen",
-        "body": "Wenn du ein Angebot öffnest, verlässt du die App und es gilt die Datenschutzerklärung des jeweiligen Anbieters. Die Links können eine Partner-Kennung (Affiliate-Kennung) enthalten. Sie dient der Zuordnung des Aufrufs; wir übermitteln dem Anbieter keine zusätzlichen App-Daten."
+        "body": "Wenn du ein Angebot öffnest, verlässt du die App; die Seite öffnet sich in deinem Browser und es gilt die Datenschutzerklärung des jeweiligen Anbieters. Die aufgerufene Adresse kann sich je nach Fahrzeugklasse unterscheiden.\nAls „Anzeige“ gekennzeichnete Angebote enthalten einen Affiliate-Link (derzeit zum Vergleichsrechner von Covomo). Schließt du darüber eine Versicherung ab, können wir eine Provision erhalten, für dich ohne Mehrkosten. Ein solcher Link enthält unsere Partner-Kennung und eine Zusatzkennung (Sub-ID) aus drei Angaben: der Stelle in der App, an der du getippt hast (Startseite „home“, Fahrzeugansicht „vehicle“, Vergleich „compare“ oder Checkliste „checklist“), der Fahrzeugklasse (E-Scooter, Mofa oder S-Pedelec) und dem Verkehrsjahr, zum Beispiel „vehicle_escooter_2027“. Fahrzeugname, Versicherungsnummern sowie Geräte- oder Nutzerkennungen sind darin nicht enthalten. Der Anbieter kann in deinem Browser Cookies setzen, um einen Abschluss zuzuordnen."
       },
       "en": {
         "heading": "External links and partner identifiers",
-        "body": "When you open an offer, you leave the app and the provider's privacy policy applies. Links may contain a partner identifier used to attribute the visit; we do not send the provider additional app data."
+        "body": "When you open an offer, you leave the app; the page opens in your browser and the provider's privacy policy applies. The address opened may differ depending on the vehicle class.\nOffers marked as advertising contain an affiliate link (currently to the comparison calculator of Covomo). If you take out an insurance policy through it, we may receive a commission, at no extra cost to you. Such a link contains our partner identifier and an additional identifier (sub-ID) made up of three items: the place in the app where you tapped (start page “home”, vehicle view “vehicle”, comparison “compare” or checklist “checklist”), the vehicle class (e-scooter, moped or S-pedelec) and the insurance year, for example “vehicle_escooter_2027”. It does not contain the vehicle name, insurance numbers or any device or user identifiers. The provider may set cookies in your browser to attribute a purchase."
       },
       "es": {
         "heading": "Enlaces externos e identificadores de socios",
-        "body": "Al abrir una oferta sales de la aplicación y se aplica la política de privacidad del proveedor. Los enlaces pueden contener un identificador de socio para atribuir la visita; no enviamos al proveedor datos adicionales de la aplicación."
+        "body": "Al abrir una oferta sales de la aplicación; la página se abre en tu navegador y se aplica la política de privacidad del proveedor. La dirección abierta puede variar según la clase de vehículo.\nLas ofertas marcadas como publicidad contienen un enlace de afiliado (actualmente al comparador de Covomo). Si contratas un seguro a través de él, podemos recibir una comisión, sin coste adicional para ti. Ese enlace contiene nuestro identificador de socio y un identificador adicional (sub-ID) formado por tres datos: el lugar de la aplicación en el que has tocado (inicio «home», vista del vehículo «vehicle», comparación «compare» o lista de comprobación «checklist»), la clase de vehículo (patinete eléctrico, ciclomotor o S-pedelec) y el año del seguro, por ejemplo «vehicle_escooter_2027». No incluye el nombre del vehículo, números de seguro ni identificadores del dispositivo o del usuario. El proveedor puede instalar cookies en tu navegador para atribuir una contratación."
       },
       "fr": {
         "heading": "Liens externes et identifiants partenaires",
-        "body": "Lorsque tu ouvres une offre, tu quittes l'application et la politique du fournisseur s'applique. Les liens peuvent contenir un identifiant partenaire pour attribuer la visite ; nous n'envoyons pas au fournisseur d'autres données de l'application."
+        "body": "Lorsque tu ouvres une offre, tu quittes l'application ; la page s'ouvre dans ton navigateur et la politique de confidentialité du fournisseur s'applique. L'adresse ouverte peut varier selon la catégorie de véhicule.\nLes offres signalées comme publicité contiennent un lien d'affiliation (actuellement vers le comparateur de Covomo). Si tu souscris une assurance par ce lien, nous pouvons recevoir une commission, sans surcoût pour toi. Un tel lien contient notre identifiant partenaire et un identifiant complémentaire (sub-ID) composé de trois informations : l'endroit de l'application où tu as appuyé (accueil « home », vue du véhicule « vehicle », comparaison « compare » ou liste de contrôle « checklist »), la catégorie de véhicule (trottinette électrique, cyclomoteur ou speed pedelec) et l'année d'assurance, par exemple « vehicle_escooter_2027 ». Il ne contient ni le nom du véhicule, ni numéros d'assurance, ni identifiants d'appareil ou d'utilisateur. Le fournisseur peut déposer des cookies dans ton navigateur pour attribuer une souscription."
       },
       "it": {
         "heading": "Link esterni e identificativi dei partner",
-        "body": "Quando apri un'offerta lasci l'app e si applica l'informativa del fornitore. I link possono contenere un identificativo del partner per attribuire la visita; non inviamo al fornitore altri dati dell'app."
+        "body": "Quando apri un'offerta lasci l'app; la pagina si apre nel tuo browser e si applica l'informativa sulla privacy del fornitore. L'indirizzo aperto può variare in base alla classe del veicolo.\nLe offerte contrassegnate come pubblicità contengono un link di affiliazione (attualmente al comparatore di Covomo). Se stipuli un'assicurazione tramite quel link, possiamo ricevere una provvigione, senza costi aggiuntivi per te. Il link contiene il nostro identificativo partner e un identificativo aggiuntivo (sub-ID) composto da tre informazioni: il punto dell'app in cui hai toccato (home «home», vista veicolo «vehicle», confronto «compare» o checklist «checklist»), la classe del veicolo (monopattino elettrico, ciclomotore o S-pedelec) e l'anno assicurativo, per esempio «vehicle_escooter_2027». Non contiene il nome del veicolo, numeri di polizza né identificativi del dispositivo o dell'utente. Il fornitore può impostare cookie nel tuo browser per attribuire una sottoscrizione."
       },
       "pt": {
         "heading": "Ligações externas e identificadores de parceiros",
-        "body": "Quando abres uma oferta, sais da aplicação e aplica-se a política de privacidade do fornecedor. As ligações podem conter um identificador de parceiro para atribuir a visita; não enviamos ao fornecedor outros dados da aplicação."
+        "body": "Quando abres uma oferta, sais da aplicação; a página abre-se no teu navegador e aplica-se a política de privacidade do fornecedor. O endereço aberto pode variar consoante a classe do veículo.\nAs ofertas assinaladas como publicidade contêm uma ligação de afiliado (atualmente para o comparador da Covomo). Se contratares um seguro através dela, podemos receber uma comissão, sem custos adicionais para ti. Essa ligação contém o nosso identificador de parceiro e um identificador adicional (sub-ID) composto por três informações: o local da aplicação em que tocaste (página inicial «home», vista do veículo «vehicle», comparação «compare» ou lista de verificação «checklist»), a classe do veículo (trotinete elétrica, ciclomotor ou S-pedelec) e o ano do seguro, por exemplo «vehicle_escooter_2027». Não contém o nome do veículo, números de seguro nem identificadores do dispositivo ou do utilizador. O fornecedor pode definir cookies no teu navegador para atribuir uma contratação."
       }
     },
     {
@@ -144,27 +144,27 @@
     {
       "de": {
         "heading": "Keine Analyse- oder Werbe-Tracker",
-        "body": "Die App verwendet keine Analyse-Tools, keine Werbenetzwerke und kein Tracking. Es werden keine Werbe-IDs verarbeitet."
+        "body": "In der App sind keine Analyse-Tools und keine Werbe-SDKs eingebaut, und es werden keine Werbe-IDs verarbeitet. Zu Affiliate-Links siehe „Externe Links und Partner-Kennungen“."
       },
       "en": {
         "heading": "No analytics or advertising trackers",
-        "body": "The app uses no analytics tools, advertising networks or tracking and processes no advertising IDs."
+        "body": "The app contains no analytics tools and no advertising SDKs and processes no advertising IDs. For affiliate links, see “External links and partner identifiers”."
       },
       "es": {
         "heading": "Sin análisis ni rastreadores publicitarios",
-        "body": "La aplicación no utiliza herramientas de análisis, redes publicitarias ni seguimiento y no procesa identificadores publicitarios."
+        "body": "La aplicación no incluye herramientas de análisis ni SDK publicitarios y no procesa identificadores publicitarios. Sobre los enlaces de afiliado, véase «Enlaces externos e identificadores de socios»."
       },
       "fr": {
         "heading": "Aucun outil d'analyse ni traceur publicitaire",
-        "body": "L'application n'utilise aucun outil d'analyse, réseau publicitaire ou suivi et ne traite aucun identifiant publicitaire."
+        "body": "L'application n'intègre aucun outil d'analyse ni SDK publicitaire et ne traite aucun identifiant publicitaire. Pour les liens d'affiliation, voir « Liens externes et identifiants partenaires »."
       },
       "it": {
         "heading": "Nessuna analisi o pubblicità tracciante",
-        "body": "L'app non utilizza strumenti di analisi, reti pubblicitarie o tracciamento e non tratta identificativi pubblicitari."
+        "body": "L'app non contiene strumenti di analisi né SDK pubblicitari e non tratta identificativi pubblicitari. Per i link di affiliazione, vedi «Link esterni e identificativi dei partner»."
       },
       "pt": {
         "heading": "Sem análise nem rastreadores publicitários",
-        "body": "A aplicação não utiliza ferramentas de análise, redes publicitárias ou rastreio e não trata identificadores publicitários."
+        "body": "A aplicação não inclui ferramentas de análise nem SDK publicitários e não trata identificadores publicitários. Sobre as ligações de afiliado, ver «Ligações externas e identificadores de parceiros»."
       }
     },
     {

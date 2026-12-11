@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-21.1",
+  "version": "2026-12-11.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "ScootKeeper",
-  "stand": "21 November 2026",
+  "stand": "11 December 2026",
   "sections": [
     {
       "number": 1,
       "heading": "Controller",
-      "body": "Marc Neumann – postal address: see legal notice: https://scorparc.github.io/legal/impressum_en.html\nEmail: vardholt@gmail.com"
+      "body": "Marc Neumann – postal address: see legal notice: https://legal.vardholt.com/impressum_en.html\nEmail: vardholt@gmail.com"
     },
     {
       "number": 2,
@@ -34,7 +34,7 @@
     {
       "number": 6,
       "heading": "Exports and sharing",
-      "body": "PDF, CSV and calendar exports are created locally and shared only when you actively open the system share dialog. You choose the recipient."
+      "body": "PDF, CSV and calendar exports are created locally and shared only when you actively open the system share dialog. You choose the recipient. You can also create a local backup as a ZIP file, save or pass it on through the share dialog and import it again using the file picker. It contains all app data, including frame numbers and photos, and is not encrypted."
     },
     {
       "number": 7,
@@ -43,23 +43,33 @@
     },
     {
       "number": 8,
-      "heading": "Deleting data",
-      "body": "Remove all local data by uninstalling the app or using Android's Clear storage option. Delete a Drive backup in your Google account under Google Drive → Settings → Manage apps → ScootKeeper."
+      "heading": "Optional app lock",
+      "body": "You can switch on an app lock and then unlock the app with biometrics or your device PIN or pattern. Android performs the check; the app receives only the result, no biometric data and no PIN. Whether the lock is switched on is stored locally."
     },
     {
       "number": 9,
-      "heading": "Fetching and updating the legal texts",
-      "body": "To keep the legal notice and privacy policy current, the app fetches the public legal texts from GitHub Pages or raw.githubusercontent.com at most once every 24 hours. This technically transmits your IP address to GitHub. No app content or usage profile is transmitted to us. Without an internet connection, the versions bundled with the app are shown. The fetch is based on our legitimate interest in keeping mandatory information current (Art. 6(1)(f) GDPR)."
+      "heading": "Deleting data",
+      "body": "Remove all local data by uninstalling the app or using Android's Clear storage option. Delete a Drive backup in your Google account under Google Drive → Settings → Manage apps → ScootKeeper.\nDeleted scooters, including their entries and photos, first remain in the trash for 30 days. There you can restore or permanently delete them; after that the app deletes them permanently at its next start."
     },
     {
       "number": 10,
+      "heading": "References to other apps",
+      "body": "Settings may show a “More apps” area. The list used for it is fetched together with the legal texts from the same public repository; GitHub receives your IP address for technical reasons. No vehicle, maintenance or usage data is transmitted, and the list is not personalised. Opening an entry launches the Google Play Store, for which Google is independently responsible."
+    },
+    {
+      "number": 11,
+      "heading": "Fetching and updating the legal texts",
+      "body": "To keep the legal notice and privacy policy current, the app fetches the JSON versions only from raw.githubusercontent.com, normally at most once every 24 hours and stores them locally. After a failed attempt or on a manual refresh, it may fetch them earlier. This technically transmits your IP address to GitHub. No app content or usage profile is transmitted to us. Without an internet connection, the versions bundled with the app are shown. If you select “Open in browser”, the matching HTML version is opened through GitHub Pages in an external application. The fetch is based on our legitimate interest in keeping mandatory information current (Art. 6(1)(f) GDPR)."
+    },
+    {
+      "number": 12,
       "heading": "Your rights",
       "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. App data is generally stored locally under your control, so you can inspect, change or delete it there. For data in a Google account used voluntarily, Google is the relevant contact."
     },
     {
-      "number": 11,
+      "number": 13,
       "heading": "Changes to this policy",
-      "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available in the app and at the linked address."
+      "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available at the linked address."
     }
   ]
 }

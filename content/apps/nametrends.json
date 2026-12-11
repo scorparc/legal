@@ -3,34 +3,34 @@
   "kind": "app",
   "documents": {
     "de": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Datenschutzerklärung",
-      "stand": "8. Oktober 2026"
+      "stand": "11. Dezember 2026"
     },
     "en": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Privacy Policy",
-      "stand": "8 October 2026"
+      "stand": "11 December 2026"
     },
     "es": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Política de privacidad",
-      "stand": "8 de octubre de 2026"
+      "stand": "11 de diciembre de 2026"
     },
     "fr": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Politique de confidentialité",
-      "stand": "8 octobre 2026"
+      "stand": "11 décembre 2026"
     },
     "it": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Informativa sulla privacy",
-      "stand": "8 ottobre 2026"
+      "stand": "11 dicembre 2026"
     },
     "pt": {
-      "version": "2026-10-08.1",
+      "version": "2026-12-11.1",
       "title": "Política de privacidade",
-      "stand": "8 de outubro de 2026"
+      "stand": "11 de dezembro de 2026"
     }
   },
   "sections": [
@@ -64,27 +64,53 @@
     {
       "de": {
         "heading": "Datenupdate, Kauf und Löschung",
-        "body": "Aggregierte Namensdaten und Rechtstexte können höchstens täglich von GitHub aktualisiert werden; dabei wird die IP-Adresse an GitHub übertragen. NameTrends Pro ist ein einmaliger Google-Play-Kauf. Favoriten und Einstellungen löschst du in der App oder durch Deinstallation."
+        "body": "Aggregierte Namensdaten und Rechtstexte werden von GitHub aktualisiert, normalerweise höchstens einmal alle 24 Stunden; nach einem fehlgeschlagenen Versuch oder wenn du manuell aktualisierst, auch früher. Dabei wird die IP-Adresse an GitHub übertragen. NameTrends Pro ist ein einmaliger Google-Play-Kauf. Favoriten und Einstellungen löschst du in der App oder durch Deinstallation."
       },
       "en": {
         "heading": "Data updates, purchase and deletion",
-        "body": "Aggregated name data and legal texts may be updated from GitHub at most daily; GitHub receives the IP address. NameTrends Pro is a one-time Google Play purchase. Delete favourites and settings in the app or by uninstalling."
+        "body": "Aggregated name data and legal texts are updated from GitHub, normally at most once every 24 hours; earlier after a failed attempt or when you refresh manually. In doing so, GitHub receives the IP address. NameTrends Pro is a one-time Google Play purchase. Delete favourites and settings in the app or by uninstalling."
       },
       "es": {
         "heading": "Actualizaciones, compra y eliminación",
-        "body": "Los datos agregados de nombres y los textos legales pueden actualizarse desde GitHub como máximo una vez al día; GitHub recibe la IP. NameTrends Pro es una compra única en Google Play. Elimina favoritos y ajustes en la aplicación o desinstalándola."
+        "body": "Los datos agregados de nombres y los textos legales se actualizan desde GitHub, normalmente como máximo una vez cada 24 horas; antes tras un intento fallido o cuando actualizas manualmente. Al hacerlo, GitHub recibe la IP. NameTrends Pro es una compra única en Google Play. Elimina favoritos y ajustes en la aplicación o desinstalándola."
       },
       "fr": {
         "heading": "Mises à jour, achat et suppression",
-        "body": "Les données agrégées de prénoms et les textes légaux peuvent être mis à jour depuis GitHub au maximum une fois par jour ; GitHub reçoit l'adresse IP. NameTrends Pro est un achat unique Google Play. Supprime favoris et réglages dans l'application ou en la désinstallant."
+        "body": "Les données agrégées de prénoms et les textes légaux sont mis à jour depuis GitHub, normalement au maximum une fois toutes les 24 heures ; plus tôt après une tentative échouée ou lorsque tu actualises manuellement. À cette occasion, GitHub reçoit l'adresse IP. NameTrends Pro est un achat unique Google Play. Supprime favoris et réglages dans l'application ou en la désinstallant."
       },
       "it": {
         "heading": "Aggiornamenti, acquisto e cancellazione",
-        "body": "I dati aggregati sui nomi e i testi legali possono essere aggiornati da GitHub al massimo una volta al giorno; GitHub riceve l'indirizzo IP. NameTrends Pro è un acquisto una tantum su Google Play. Elimina preferiti e impostazioni nell'app o disinstallandola."
+        "body": "I dati aggregati sui nomi e i testi legali vengono aggiornati da GitHub, di norma al massimo una volta ogni 24 ore; prima dopo un tentativo non riuscito o quando aggiorni manualmente. In tale occasione GitHub riceve l'indirizzo IP. NameTrends Pro è un acquisto una tantum su Google Play. Elimina preferiti e impostazioni nell'app o disinstallandola."
       },
       "pt": {
         "heading": "Atualizações, compra e eliminação",
-        "body": "Os dados agregados de nomes e os textos legais podem ser atualizados a partir do GitHub no máximo uma vez por dia; o GitHub recebe o IP. NameTrends Pro é uma compra única no Google Play. Elimina favoritos e definições na aplicação ou desinstalando-a."
+        "body": "Os dados agregados de nomes e os textos legais são atualizados a partir do GitHub, normalmente no máximo uma vez a cada 24 horas; mais cedo após uma tentativa falhada ou quando atualizas manualmente. Nesse momento, o GitHub recebe o IP. NameTrends Pro é uma compra única no Google Play. Elimina favoritos e definições na aplicação ou desinstalando-a."
+      }
+    },
+    {
+      "de": {
+        "heading": "Android-Sicherung",
+        "body": "Die App schließt die Android-Sicherung nicht aus. Je nach den Einstellungen deines Geräts können lokal gespeicherte App-Daten wie Favoriten und Einstellungen in der Sicherung deines Google-Kontos gespeichert und nach einer Neuinstallation wiederhergestellt werden. Eine solche Sicherung verwaltest du in deinem Google-Konto."
+      },
+      "en": {
+        "heading": "Android backup",
+        "body": "The app does not exclude Android backup. Depending on your device settings, locally stored app data such as favourites and settings may be saved in your Google account's backup and restored after a reinstall. You manage such a backup in your Google account."
+      },
+      "es": {
+        "heading": "Copia de seguridad de Android",
+        "body": "La aplicación no excluye la copia de seguridad de Android. Según los ajustes de tu dispositivo, los datos guardados localmente, como favoritos y ajustes, pueden guardarse en la copia de tu cuenta de Google y restaurarse tras una reinstalación. Esa copia la gestionas en tu cuenta de Google."
+      },
+      "fr": {
+        "heading": "Sauvegarde Android",
+        "body": "L'application n'exclut pas la sauvegarde Android. Selon les réglages de ton appareil, les données enregistrées localement, comme les favoris et les réglages, peuvent être conservées dans la sauvegarde de ton compte Google et restaurées après une réinstallation. Tu gères cette sauvegarde dans ton compte Google."
+      },
+      "it": {
+        "heading": "Backup Android",
+        "body": "L'app non esclude il backup di Android. A seconda delle impostazioni del dispositivo, i dati salvati localmente, come preferiti e impostazioni, possono essere inclusi nel backup del tuo account Google e ripristinati dopo una reinstallazione. Gestisci tale backup nel tuo account Google."
+      },
+      "pt": {
+        "heading": "Cópia de segurança do Android",
+        "body": "A aplicação não exclui a cópia de segurança do Android. Consoante as definições do dispositivo, os dados guardados localmente, como favoritos e definições, podem ficar na cópia da tua conta Google e ser restaurados após uma reinstalação. Essa cópia é gerida na tua conta Google."
       }
     },
     "legal-sync",

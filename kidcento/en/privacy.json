@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Privacy policy",
-  "updated": "2026-10-29",
+  "updated": "2026-12-11",
   "sections": [
     {
       "heading": "1. App and controller",
@@ -9,7 +9,7 @@
     },
     {
       "heading": "2. Data on your device",
-      "body": "The app stores the child names and avatar colours you enter, allowance schedules, amounts, currency, transaction types, categories, descriptions, transaction and schedule dates, and savings goals. It also stores preferences such as language, appearance and onboarding status. These records are kept in the local app database or app storage. There is no user account, provider-operated app server, automatic cloud synchronisation, advertising, analytics or crash-reporting service. We do not receive child names or ledger records through the app. The app is intended for adults; children do not need an account. Tasks, recurrence rules, completion records and linked reward entries, as well as savings bonus settings and entries, are also stored locally. Statistics are calculated from local ledger entries. The optional parent PIN is stored as a PBKDF2 hash with a random salt, not as plain text. Failed-attempt counters, the lockout period and the active kid view remain local. The PIN guards app navigation and does not replace the Android device lock."
+      "body": "The app stores the child names you enter and the avatars you choose, allowance schedules, amounts, currency, transaction types, categories, descriptions, transaction and schedule dates, and savings goals. It also stores preferences such as language, appearance and onboarding status. These records are kept in the local app database or app storage. There is no user account, provider-operated app server, automatic cloud synchronisation, advertising, analytics or crash-reporting service. We do not receive child names or ledger records through the app. The app is intended for adults; children do not need an account. Tasks, recurrence rules, completion records and linked reward entries, as well as savings bonus settings and entries, are also stored locally. Statistics are calculated from local ledger entries. The optional parent PIN is stored as a PBKDF2 hash with a random salt, not as plain text. Failed-attempt counters, the lockout period and the active kid view remain local. The PIN guards app navigation and does not replace the Android device lock."
     },
     {
       "heading": "3. Premium and Google Play",
