@@ -9,6 +9,20 @@ Nur hier ändern. Die Dateien `impressum*`, `<name>/datenschutz*` und `kidcento/
 | `apps/<name>.json` | Je App oder Website: Stand, Version und eigene Abschnitte |
 | `kidcento.json` | KidCento-Datenschutz (nur DE/EN, eigenes Format und Layout; Impressum kommt aus `imprint.json`) |
 | `translation-notes.json` | Hinweis zur deutschen Masterfassung am Seitenende |
+| `sites/<ordner>/` | Websites: Datenschutztext und eigene Impressumszusätze je Seite |
+
+## Websites
+
+Websites pflegen kein eigenes Impressum und keine eigene Datenschutzerklärung. Nur
+hier ändern (`sites/<ordner>/`; gemeinsame Angaben kommen als `{{platzhalter}}` aus
+`imprint.json`, Liste in `../tools/sync_sites.py`), dann vor dem Website-Build:
+
+1. `py tools/sync_sites.py` (oder `--site <name>`); `--check` schreibt nichts.
+2. In der Website bauen, committen, deployen. Bei sichtbaren Änderungen den „Stand“ hochsetzen.
+
+Nach Änderungen an `imprint.json` zuerst `build_legal.py`, dann `sync_sites.py`.
+BauPilot: Das deutsche Impressum liest `assets/legal/impressum.json` direkt.
+Ibiza Expats: `content/legal/` ist dort per `.gitignore` nur lokal.
 
 ## Standardbausteine
 

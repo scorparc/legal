@@ -1,0 +1,14 @@
+---
+import Legal from '../../layouts/Legal.astro';
+import imprint from '../../../../assets/legal/impressum_en.json';
+const email = imprint.sections.find((section) => section.heading === 'Contact')!.body.replace('Email:', '').trim();
+---
+<Legal lang="en" alternate="/de/impressum/" title="Legal notice" description="Provider and contact information for MyBuildquarters.">
+  {imprint.sections.map((section) => <section>
+    <h2>{section.heading}</h2>
+    {section.heading === 'Contact'
+      ? <p>Email: <a href={`mailto:${email}`}>{email}</a></p>
+      : <p class="address">{section.body}</p>}
+  </section>)}
+  <p>The provider operates in his own name. MyBuildquarters is the product name.</p>
+</Legal>

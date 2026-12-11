@@ -1,6 +1,6 @@
 """One command to check that the legal texts are in order.
 
-    py tools/check_legal.py              # generator, live URLs, app fallbacks
+    py tools/check_legal.py              # generator, live URLs, app fallbacks, websites
     py tools/check_legal.py --offline    # skip the URL check
 
 1. Generated files match content/ (build_legal.py --check).
@@ -9,6 +9,8 @@
    github.io addresses still redirect.
 3. The fallback texts bundled in the app repositories next to this one match
    the central texts.
+4. The imprint and privacy pages in the website repositories match
+   content/sites/ (sync_sites.py --check).
 
 Exit code 0 = everything fine. Standard library only.
 """
@@ -17,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import subprocess
 import sys
 import time
@@ -60,6 +63,16 @@ def check_generator() -> list[str]:
         return []
     output = (result.stdout + result.stderr).strip().splitlines()
     return [f"differs from content/: {line}" for line in output]
+
+
+def check_sites() -> list[str]:
+    result = subprocess.run(
+        [sys.executable, str(LEGAL / "tools" / "sync_sites.py"), "--check"],
+        capture_output=True, text=True, encoding="utf-8", env={**os.environ, "PYTHONUTF8": "1"},
+    )
+    if result.returncode == 0:
+        return []
+    return (result.stdout + result.stderr).strip().splitlines()
 
 
 def published_files() -> list[str]:
@@ -159,6 +172,7 @@ def main() -> None:
     if not args.offline:
         results.append(report("published URLs reachable", check_urls()))
     results.append(report("app fallbacks up to date", check_fallbacks()))
+    results.append(report("website texts match content/sites/", check_sites()))
     sys.exit(0 if all(results) else 1)
 
 
