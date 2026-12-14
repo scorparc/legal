@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "fr",
   "title": "Politique de confidentialité",
   "app": "BonSafe",
-  "stand": "11 décembre 2026",
+  "stand": "13 décembre 2026",
   "sections": [
     {
       "number": 1,
@@ -29,17 +29,17 @@
     {
       "number": 5,
       "heading": "Sauvegarde Google Drive facultative (fonction Pro)",
-      "body": "Si tu utilises activement la sauvegarde, les tickets, photos comprises, sont téléversés sous forme de fichier dans la zone masquée appDataFolder de ton compte Google Drive. Le transfert est chiffré (TLS). Nous n'avons pas accès à la sauvegarde. Google Ireland Limited traite les données du compte en tant que responsable indépendant selon sa politique de confidentialité. L'application reçoit ton adresse e-mail pour afficher le compte connecté. Tu peux arrêter la sauvegarde, te déconnecter et la supprimer. Une fois configurée, l'application met à jour la sauvegarde automatiquement au démarrage dès que la dernière date de plus de sept jours. Le même fichier est toujours écrasé ; les versions antérieures ne sont pas conservées."
+      "body": "Si tu utilises la sauvegarde Drive, l’application transfère un fichier contenant les données de l’application, dont les photos, via une connexion chiffrée (TLS) vers le dossier de l’application (appDataFolder) dans ton Google Drive. Google Ireland Limited traite les données du compte en tant que responsable indépendant selon la politique de confidentialité de Google. L’application affiche l’adresse e-mail du compte Google connecté. Nous n’avons pas accès à la sauvegarde. Au démarrage, l’application peut effectuer une sauvegarde automatique si des données locales sont présentes, qu’un compte Google est connecté et que la dernière sauvegarde est inconnue ou date de plus de sept jours. Elle peut remplacer la sauvegarde existante. Déconnecte le compte Google dans la section de sauvegarde pour arrêter les prochains envois automatiques. Le fichier reste dans Google Drive et peut être supprimé séparément. Lorsque nous traitons des données pour fournir la fonction de sauvegarde ou de restauration que tu as configurée, la base juridique est l’article 6, paragraphe 1, point b, du RGPD."
     },
     {
       "number": 6,
       "heading": "Achats via Google Play",
-      "body": "BonSafe Pro est un achat intégré unique. Google traite les données de paiement et du compte en tant que responsable indépendant. Nous ne recevons que le statut de l'achat ; l'activation est conservée en local."
+      "body": "BonSafe Pro est un achat intégré unique. Google traite les données de paiement et du compte en tant que responsable indépendant. Nous ne recevons que le statut de l'achat ; l'activation est conservée en local. Lorsque nous traitons des données d’achat nécessaires pour effectuer ou restaurer l’achat, la base juridique est l’article 6, paragraphe 1, point b, du RGPD."
     },
     {
       "number": 7,
       "heading": "Sauvegarde locale, export et partage",
-      "body": "Les fichiers de sauvegarde et les PDF sont créés en local. Ils ne sont partagés que lorsque tu ouvres activement la boîte de dialogue système ; tu choisis le destinataire. L'export vers le calendrier crée un fichier avec les délais, le commerçant et l'article, que tu transmets toi-même à une application de calendrier. « Commentaires » ouvre ton application e-mail ; seules la version de l'application et la langue sont préremplies. Nous recevons ce que tu envoies, y compris ton adresse e-mail, et l'utilisons uniquement pour traiter ta demande (art. 6, par. 1, point f, RGPD)."
+      "body": "Les fichiers de sauvegarde et les PDF sont créés en local. Ils ne sont partagés que lorsque tu ouvres activement la boîte de dialogue système ; tu choisis le destinataire. L'export vers le calendrier crée un fichier avec les délais, le commerçant et l'article, que tu transmets toi-même à une application de calendrier. « Commentaires » ouvre ton application e-mail ; seules la version de l'application et la langue sont préremplies. Nous recevons ce que tu envoies, y compris ton adresse e-mail, et l'utilisons uniquement pour traiter ta demande (art. 6, par. 1, point f, RGPD). La base juridique est l’article 6, paragraphe 1, point b, du RGPD pour les demandes liées à un contrat et les démarches précontractuelles que tu demandes. Pour les autres demandes, c’est notre intérêt légitime à y répondre (article 6, paragraphe 1, point f, du RGPD)."
     },
     {
       "number": 8,
@@ -53,26 +53,31 @@
     },
     {
       "number": 10,
+      "heading": "Finalité de la demande d’évaluation",
+      "body": "Lorsque nous traitons des données personnelles pour demander une évaluation, nous nous fondons sur notre intérêt légitime à recevoir des avis volontaires sur l’application (article 6, paragraphe 1, point f, du RGPD)."
+    },
+    {
+      "number": 11,
       "heading": "Suppression des données",
       "body": "Supprime les tickets individuels dans l'application. Supprime toutes les données locales en désinstallant l'application ou via l'option d'effacement du stockage Android. Supprime une sauvegarde Drive dans l'application ou dans ton compte Google, sous Google Drive → Paramètres → Gérer les applications → BonSafe. Les tickets supprimés vont d'abord à la corbeille et y restent restaurables pendant 30 jours ; ils sont ensuite définitivement effacés de l'appareil avec leurs photos. Tu peux aussi les supprimer immédiatement depuis la corbeille."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Références à d'autres applications",
       "body": "Les paramètres peuvent afficher une rubrique \"Autres applications\". La liste utilisée est téléchargée avec les textes juridiques depuis le même dépôt public, normalement au maximum une fois toutes les 24 heures (plus tôt après une tentative échouée) ; la même remarque concernant ton adresse IP s'applique que pour le téléchargement des textes juridiques. Aucune information te concernant ou concernant tes tickets n'est transmise, et la liste n'est pas personnalisée. L'ouverture d'une entrée lance le Google Play Store, dont Google est responsable de manière indépendante. La base légale est notre intérêt légitime à informer sur nos propres applications (art. 6, § 1, point f, RGPD)."
     },
     {
-      "number": 12,
+      "number": 13,
       "heading": "Consultation et mise à jour des textes légaux",
       "body": "Pour maintenir à jour les mentions légales et la politique de confidentialité, l'application télécharge les versions JSON uniquement depuis raw.githubusercontent.com, normalement au maximum une fois toutes les 24 heures et les conserve localement. Après une tentative échouée ou lors d'une actualisation manuelle, le téléchargement peut avoir lieu plus tôt. Cette opération transmet techniquement ton adresse IP à GitHub. Aucun contenu de l'application ni profil d'utilisation ne nous est transmis. Sans connexion Internet, les versions intégrées à l'application sont affichées. Si tu sélectionnes « Ouvrir dans le navigateur », la version HTML correspondante est ouverte via GitHub Pages dans une application externe. La consultation repose sur notre intérêt légitime à maintenir à jour les informations obligatoires (art. 6, par. 1, point f du RGPD)."
     },
     {
-      "number": 13,
+      "number": 14,
       "heading": "Tes droits",
-      "body": "En vertu du RGPD, tu disposes notamment des droits d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition, ainsi que du droit d'introduire une réclamation auprès d'une autorité de contrôle. Les données de l'application sont généralement conservées localement sous ton contrôle ; tu peux donc les consulter, les modifier ou les supprimer. Pour les données d'un compte Google utilisé volontairement, Google est l'interlocuteur compétent."
+      "body": "En vertu du RGPD, tu disposes notamment des droits d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition, ainsi que du droit d'introduire une réclamation auprès d'une autorité de contrôle. Les données de l'application sont généralement conservées localement sous ton contrôle ; tu peux donc les consulter, les modifier ou les supprimer. Tu peux retirer ton consentement à tout moment pour l’avenir. Cela ne remet pas en cause la licéité du traitement effectué avant le retrait. Tu peux nous contacter pour les traitements dont nous sommes responsables. Lorsqu’un prestataire externe agit comme responsable du traitement à part entière, sa notice de confidentialité s’applique."
     },
     {
-      "number": 14,
+      "number": 15,
       "heading": "Modifications de cette politique",
       "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible à l'adresse indiquée."
     }

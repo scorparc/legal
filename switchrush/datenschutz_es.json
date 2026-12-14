@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "es",
   "title": "Política de privacidad",
   "app": "Switch Rush",
-  "stand": "11 de diciembre de 2026",
+  "stand": "13 de diciembre de 2026",
   "sections": [
     {
       "number": 1,
@@ -19,7 +19,7 @@
     {
       "number": 3,
       "heading": "Publicidad y consentimiento",
-      "body": "Switch Rush es gratuito y se financia con anuncios de Google AdMob: banners en los menús, anuncios a pantalla completa ocasionales solo entre dos partidas y vídeos con recompensa que solo se inician si los eliges expresamente (continuar una vez o triplicar las monedas). Antes de la primera solicitud de anuncios, Google User Messaging Platform (UMP) comprueba si se necesita consentimiento y, en su caso, muestra el formulario de Google. Solo entonces se inicia el SDK de publicidad. Según la declaración de datos de Google, pueden tratarse la dirección IP y la ubicación aproximada derivada de ella, el ID de publicidad y de conjunto de aplicaciones, las interacciones con anuncios y datos de diagnóstico con fines de publicidad, medición y prevención del fraude. Tu progreso no se envía a Google. Puedes cambiar tu decisión en la aplicación en Ajustes → Privacidad y publicidad, si UMP ofrece esta opción; además puedes restablecer o eliminar el ID de publicidad en los ajustes de Android. La base jurídica es tu consentimiento (art. 6, apdo. 1, letra a del RGPD) o, para anuncios no personalizados, nuestro interés legítimo en financiar la aplicación gratuita (art. 6, apdo. 1, letra f del RGPD)."
+      "body": "Switch Rush es gratuito y se financia con anuncios de Google AdMob: banners en los menús, anuncios a pantalla completa ocasionales solo entre dos partidas y vídeos con recompensa que solo se inician si los eliges expresamente (continuar una vez o triplicar las monedas). Antes de la primera solicitud de anuncios, Google User Messaging Platform (UMP) comprueba si se necesita consentimiento y, en su caso, muestra el formulario de Google. Solo entonces se inicia el SDK de publicidad. Según la declaración de datos de Google, pueden tratarse la dirección IP y la ubicación aproximada derivada de ella, el ID de publicidad y de conjunto de aplicaciones, las interacciones con anuncios y datos de diagnóstico con fines de publicidad, medición y prevención del fraude. Tu progreso no se envía a Google. Puedes cambiar tu decisión en la aplicación en Ajustes → Privacidad y publicidad, si UMP ofrece esta opción; además puedes restablecer o eliminar el ID de publicidad en los ajustes de Android. Cuando, con tu consentimiento, se almacena o se lee información en tu dispositivo con fines publicitarios, se aplica el artículo 25.1 de la TDDDG. Al tratamiento de datos personales basado en ese consentimiento se aplica el artículo 6.1.a del RGPD."
     },
     {
       "number": 4,
@@ -38,16 +38,21 @@
     },
     {
       "number": 7,
+      "heading": "Finalidad de la solicitud de valoración",
+      "body": "Cuando tratamos datos personales para solicitar una valoración, nos basamos en nuestro interés legítimo en recibir opiniones voluntarias sobre la app (artículo 6.1.f del RGPD)."
+    },
+    {
+      "number": 8,
       "heading": "Eliminación de datos",
       "body": "Elimina todos los datos locales en Android → Aplicaciones → Switch Rush → Borrar almacenamiento, o desinstalando la aplicación. Una copia de seguridad de Android se elimina en tu cuenta de Google."
     },
     {
-      "number": 8,
+      "number": 9,
       "heading": "Tus derechos",
-      "body": "Conforme al RGPD tienes, en particular, derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición, así como derecho a presentar una reclamación ante una autoridad de control. Los datos de la aplicación se guardan normalmente de forma local bajo tu control, por lo que puedes consultarlos, modificarlos o eliminarlos allí. Para los datos que Google trata en relación con la publicidad o las copias de seguridad, el contacto competente es Google."
+      "body": "Conforme al RGPD tienes, en particular, derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición, así como derecho a presentar una reclamación ante una autoridad de control. Los datos de la aplicación se guardan normalmente de forma local bajo tu control, por lo que puedes consultarlos, modificarlos o eliminarlos allí. Puedes retirar tu consentimiento en cualquier momento con efectos para el futuro. Esto no afecta a la licitud del tratamiento anterior a la retirada. Puedes dirigirte a nosotros por los tratamientos de los que somos responsables. Cuando un proveedor externo actúa como responsable por cuenta propia, se aplica su información de privacidad."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Cambios de esta política",
       "body": "Esta política se actualizará cuando cambien la aplicación, los servicios utilizados o el tratamiento de datos. La versión actual está disponible en la dirección enlazada."
     }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "PlakettenAlarm",
-  "stand": "11 December 2026",
+  "stand": "13 December 2026",
   "sections": [
     {
       "number": 1,
@@ -43,21 +43,26 @@
     },
     {
       "number": 8,
+      "heading": "Purpose of the review prompt",
+      "body": "Where we process personal data for the review prompt, our legal basis is our legitimate interest in obtaining voluntary feedback on the app (Article 6(1)(f) GDPR)."
+    },
+    {
+      "number": 9,
       "heading": "No analytics or advertising trackers",
       "body": "The app contains no analytics tools and no advertising SDKs and processes no advertising IDs. For affiliate links, see “External links and partner identifiers”."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Deleting data",
       "body": "Delete individual vehicles and document photos in the app. Remove all local data by uninstalling the app or using Android's Clear storage option."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "Your rights",
-      "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. App data is generally stored locally under your control, so you can inspect, change or delete it there. Where external providers process data after you voluntarily open links, their privacy information applies."
+      "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. App data is generally stored locally under your control, so you can inspect, change or delete it there. You may withdraw your consent at any time with effect for the future. This does not affect the lawfulness of processing before withdrawal. You can contact us about processing for which we are responsible. An external provider’s privacy notice applies where that provider acts as a controller in its own right."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Changes to this policy",
       "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available at the linked address."
     }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "fr",
   "title": "Politique de confidentialité",
   "app": "FamilyBash",
-  "stand": "11 décembre 2026",
+  "stand": "13 décembre 2026",
   "sections": [
     {
       "number": 1,
@@ -29,7 +29,7 @@
     {
       "number": 5,
       "heading": "Achats via Google Play",
-      "body": "FamilyBash Pro est un achat intégré unique. Google Play traite les données d'achat, de paiement et de compte. L'application n'utilise que le statut de l'achat et l'enregistre sur l'appareil ; nous ne recevons aucune donnée de paiement."
+      "body": "FamilyBash Pro est un achat intégré unique. Google Play traite les données d'achat, de paiement et de compte. L'application n'utilise que le statut de l'achat et l'enregistre sur l'appareil ; nous ne recevons aucune donnée de paiement. Lorsque nous traitons des données d’achat nécessaires pour effectuer ou restaurer l’achat, la base juridique est l’article 6, paragraphe 1, point b, du RGPD."
     },
     {
       "number": 6,
@@ -43,21 +43,26 @@
     },
     {
       "number": 8,
+      "heading": "Finalité de la demande d’évaluation",
+      "body": "Lorsque nous traitons des données personnelles pour demander une évaluation, nous nous fondons sur notre intérêt légitime à recevoir des avis volontaires sur l’application (article 6, paragraphe 1, point f, du RGPD)."
+    },
+    {
+      "number": 9,
       "heading": "Enfants et parents",
       "body": "FamilyBash ne contient ni publicité, ni suivi, ni analyse, ni compte. Les noms des joueurs et les groupes d'âge des enfants restent sur l'appareil. Ils ne le quittent que si une personne admise après la question sur l'âge utilise la sauvegarde Google Drive facultative, ou si quelqu'un exporte un fichier de sauvegarde et le partage. La connexion Google est bloquée après une réponse insuffisante. Les parents peuvent nous contacter pour toute question à vardholt@gmail.com ; ils peuvent eux-mêmes supprimer les données de l'appareil en effaçant le stockage de l'application dans Android ou en la désinstallant."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Consultation et mise à jour des textes légaux",
       "body": "Pour maintenir à jour les mentions légales et la politique de confidentialité, l'application consulte les textes légaux publics de raw.githubusercontent.com (GitHub) normalement au maximum une fois toutes les 24 heures, sans action de ta part ; plus tôt après une tentative échouée. Cette opération transmet techniquement ton adresse IP à GitHub. Aucun contenu de l'application ni profil d'utilisation ne nous est transmis. Sans connexion Internet, les versions intégrées à l'application sont affichées. La consultation repose sur notre intérêt légitime à maintenir à jour les informations obligatoires (art. 6, par. 1, point f du RGPD)."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "Tes droits",
-      "body": "En vertu du RGPD, tu disposes notamment des droits d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition, ainsi que du droit d'introduire une réclamation auprès d'une autorité de contrôle. Les données de l'application sont généralement conservées localement sous ton contrôle ; tu peux donc les consulter, les modifier ou les supprimer. Pour les données d'un compte Google utilisé volontairement, Google est l'interlocuteur compétent."
+      "body": "En vertu du RGPD, tu disposes notamment des droits d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition, ainsi que du droit d'introduire une réclamation auprès d'une autorité de contrôle. Les données de l'application sont généralement conservées localement sous ton contrôle ; tu peux donc les consulter, les modifier ou les supprimer. Tu peux retirer ton consentement à tout moment pour l’avenir. Cela ne remet pas en cause la licéité du traitement effectué avant le retrait. Tu peux nous contacter pour les traitements dont nous sommes responsables. Lorsqu’un prestataire externe agit comme responsable du traitement à part entière, sa notice de confidentialité s’applique."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Modifications de cette politique",
       "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible à l'adresse indiquée."
     }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "es",
   "title": "Política de privacidad",
   "app": "FamilyBash",
-  "stand": "11 de diciembre de 2026",
+  "stand": "13 de diciembre de 2026",
   "sections": [
     {
       "number": 1,
@@ -29,7 +29,7 @@
     {
       "number": 5,
       "heading": "Compras a través de Google Play",
-      "body": "FamilyBash Pro es una compra única dentro de la aplicación. Google Play trata los datos de compra, pago y cuenta. La aplicación solo utiliza el estado de la compra y lo guarda en el dispositivo; no recibimos datos de pago."
+      "body": "FamilyBash Pro es una compra única dentro de la aplicación. Google Play trata los datos de compra, pago y cuenta. La aplicación solo utiliza el estado de la compra y lo guarda en el dispositivo; no recibimos datos de pago. Cuando tratamos datos de compra necesarios para tramitarla o restaurarla, la base jurídica es el artículo 6.1.b del RGPD."
     },
     {
       "number": 6,
@@ -43,21 +43,26 @@
     },
     {
       "number": 8,
+      "heading": "Finalidad de la solicitud de valoración",
+      "body": "Cuando tratamos datos personales para solicitar una valoración, nos basamos en nuestro interés legítimo en recibir opiniones voluntarias sobre la app (artículo 6.1.f del RGPD)."
+    },
+    {
+      "number": 9,
       "heading": "Niños y padres",
       "body": "FamilyBash no contiene publicidad, seguimiento, análisis ni cuentas. Los nombres de los jugadores y los grupos de edad de los niños permanecen en el dispositivo. Solo salen de él si una persona admitida tras la pregunta de edad usa la copia de seguridad opcional en Google Drive o si alguien exporta un archivo de copia de seguridad y lo comparte. El inicio de sesión en Google queda bloqueado tras una respuesta no suficiente. Los padres pueden contactarnos con sus preguntas en vardholt@gmail.com; pueden borrar ellos mismos los datos del dispositivo eliminando el almacenamiento de la aplicación en Android o desinstalándola."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Consulta y actualización de los textos legales",
       "body": "Para mantener actualizado el aviso legal y la política de privacidad, la aplicación consulta los textos legales públicos de raw.githubusercontent.com (GitHub) normalmente como máximo una vez cada 24 horas, sin que tengas que hacer nada; antes tras un intento fallido. Esto transmite técnicamente tu dirección IP a GitHub. No nos envías contenido de la aplicación ni un perfil de uso. Sin conexión a Internet se muestran las versiones incluidas en la aplicación. La consulta se basa en nuestro interés legítimo por mantener actualizada la información obligatoria (art. 6, apdo. 1, letra f del RGPD)."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "Tus derechos",
-      "body": "Conforme al RGPD tienes, en particular, derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición, así como derecho a presentar una reclamación ante una autoridad de control. Los datos de la aplicación se guardan normalmente de forma local bajo tu control, por lo que puedes consultarlos, modificarlos o eliminarlos allí. Para los datos de una cuenta de Google utilizada voluntariamente, el contacto competente es Google."
+      "body": "Conforme al RGPD tienes, en particular, derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición, así como derecho a presentar una reclamación ante una autoridad de control. Los datos de la aplicación se guardan normalmente de forma local bajo tu control, por lo que puedes consultarlos, modificarlos o eliminarlos allí. Puedes retirar tu consentimiento en cualquier momento con efectos para el futuro. Esto no afecta a la licitud del tratamiento anterior a la retirada. Puedes dirigirte a nosotros por los tratamientos de los que somos responsables. Cuando un proveedor externo actúa como responsable por cuenta propia, se aplica su información de privacidad."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Cambios de esta política",
       "body": "Esta política se actualizará cuando cambien la aplicación, los servicios utilizados o el tratamiento de datos. La versión actual está disponible en la dirección enlazada."
     }

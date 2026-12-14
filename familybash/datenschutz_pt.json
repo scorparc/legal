@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "pt",
   "title": "Política de privacidade",
   "app": "FamilyBash",
-  "stand": "11 de dezembro de 2026",
+  "stand": "13 de dezembro de 2026",
   "sections": [
     {
       "number": 1,
@@ -29,7 +29,7 @@
     {
       "number": 5,
       "heading": "Compras através do Google Play",
-      "body": "FamilyBash Pro é uma compra única na aplicação. O Google Play trata os dados de compra, pagamento e conta. A aplicação utiliza apenas o estado da compra e guarda-o no dispositivo; não recebemos dados de pagamento."
+      "body": "FamilyBash Pro é uma compra única na aplicação. O Google Play trata os dados de compra, pagamento e conta. A aplicação utiliza apenas o estado da compra e guarda-o no dispositivo; não recebemos dados de pagamento. Quando tratamos dados de compra necessários para efetuar ou restaurar a compra, a base jurídica é o artigo 6.º, n.º 1, alínea b), do RGPD."
     },
     {
       "number": 6,
@@ -43,21 +43,26 @@
     },
     {
       "number": 8,
+      "heading": "Finalidade do pedido de avaliação",
+      "body": "Quando tratamos dados pessoais para pedir uma avaliação, a base é o nosso interesse legítimo em receber opiniões voluntárias sobre a aplicação (artigo 6.º, n.º 1, alínea f), do RGPD)."
+    },
+    {
+      "number": 9,
       "heading": "Crianças e pais",
       "body": "O FamilyBash não contém publicidade, rastreamento, análise nem contas. Os nomes dos jogadores e os grupos etários das crianças permanecem no dispositivo. Só o deixam se uma pessoa admitida após a pergunta sobre a idade usar a cópia de segurança opcional no Google Drive, ou se alguém exportar um ficheiro de cópia e o partilhar. O início de sessão Google fica bloqueado após uma resposta insuficiente. Os pais podem contactar-nos com questões através de vardholt@gmail.com; podem eliminar eles próprios os dados do dispositivo limpando o armazenamento da aplicação no Android ou desinstalando-a."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Consulta e atualização dos textos legais",
       "body": "Para manter atualizados o aviso legal e a política de privacidade, a aplicação consulta os textos legais públicos do raw.githubusercontent.com (GitHub) normalmente no máximo uma vez a cada 24 horas, sem que tenhas de fazer nada; mais cedo após uma tentativa falhada. Tecnicamente, isto transmite o teu endereço IP ao GitHub. Não nos são enviados conteúdos da aplicação nem um perfil de utilização. Sem ligação à Internet são apresentadas as versões incluídas na aplicação. A consulta baseia-se no nosso interesse legítimo em manter atualizada a informação obrigatória (art. 6.º, n.º 1, alínea f, do RGPD)."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "Os teus direitos",
-      "body": "Nos termos do RGPD tens, em particular, direito de acesso, retificação, apagamento, limitação do tratamento, portabilidade e oposição, bem como o direito de apresentar uma reclamação junto de uma autoridade de controlo. Os dados da aplicação são geralmente guardados localmente sob o teu controlo, pelo que podes consultá-los, alterá-los ou eliminá-los aí. Para os dados de uma conta Google utilizada voluntariamente, o contacto competente é o Google."
+      "body": "Nos termos do RGPD tens, em particular, direito de acesso, retificação, apagamento, limitação do tratamento, portabilidade e oposição, bem como o direito de apresentar uma reclamação junto de uma autoridade de controlo. Os dados da aplicação são geralmente guardados localmente sob o teu controlo, pelo que podes consultá-los, alterá-los ou eliminá-los aí. Podes retirar o teu consentimento a qualquer momento, com efeitos para o futuro. A retirada não afeta a licitude do tratamento anterior. Podes contactar-nos sobre os tratamentos pelos quais somos responsáveis. Quando um fornecedor externo atua como responsável autónomo, aplica-se o seu aviso de privacidade."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Alterações a esta política",
       "body": "Esta política é atualizada quando mudam a aplicação, os serviços utilizados ou o tratamento de dados. A versão atual está disponível no endereço indicado."
     }

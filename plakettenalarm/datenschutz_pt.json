@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "pt",
   "title": "Política de privacidade",
   "app": "PlakettenAlarm",
-  "stand": "11 de dezembro de 2026",
+  "stand": "13 de dezembro de 2026",
   "sections": [
     {
       "number": 1,
@@ -43,21 +43,26 @@
     },
     {
       "number": 8,
+      "heading": "Finalidade do pedido de avaliação",
+      "body": "Quando tratamos dados pessoais para pedir uma avaliação, a base é o nosso interesse legítimo em receber opiniões voluntárias sobre a aplicação (artigo 6.º, n.º 1, alínea f), do RGPD)."
+    },
+    {
+      "number": 9,
       "heading": "Sem análise nem rastreadores publicitários",
       "body": "A aplicação não inclui ferramentas de análise nem SDK publicitários e não trata identificadores publicitários. Sobre as ligações de afiliado, ver «Ligações externas e identificadores de parceiros»."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Eliminação de dados",
       "body": "Elimina veículos e fotografias de documentos individualmente na aplicação. Remove todos os dados locais desinstalando a aplicação ou usando a opção de limpar o armazenamento do Android."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "Os teus direitos",
-      "body": "Nos termos do RGPD tens, em particular, direito de acesso, retificação, apagamento, limitação do tratamento, portabilidade e oposição, bem como o direito de apresentar uma reclamação junto de uma autoridade de controlo. Os dados da aplicação são geralmente guardados localmente sob o teu controlo, pelo que podes consultá-los, alterá-los ou eliminá-los aí. Quando fornecedores externos tratam dados depois de abrires links voluntariamente, aplicam-se as respetivas informações de privacidade."
+      "body": "Nos termos do RGPD tens, em particular, direito de acesso, retificação, apagamento, limitação do tratamento, portabilidade e oposição, bem como o direito de apresentar uma reclamação junto de uma autoridade de controlo. Os dados da aplicação são geralmente guardados localmente sob o teu controlo, pelo que podes consultá-los, alterá-los ou eliminá-los aí. Podes retirar o teu consentimento a qualquer momento, com efeitos para o futuro. A retirada não afeta a licitude do tratamento anterior. Podes contactar-nos sobre os tratamentos pelos quais somos responsáveis. Quando um fornecedor externo atua como responsável autónomo, aplica-se o seu aviso de privacidade."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Alterações a esta política",
       "body": "Esta política é atualizada quando mudam a aplicação, os serviços utilizados ou o tratamento de dados. A versão atual está disponível no endereço indicado."
     }

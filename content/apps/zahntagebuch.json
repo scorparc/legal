@@ -3,34 +3,34 @@
   "kind": "app",
   "documents": {
     "de": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Datenschutzerklärung",
-      "stand": "11. Dezember 2026"
+      "stand": "13. Dezember 2026"
     },
     "en": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Privacy Policy",
-      "stand": "11 December 2026"
+      "stand": "13 December 2026"
     },
     "es": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Política de privacidad",
-      "stand": "11 de diciembre de 2026"
+      "stand": "13 de diciembre de 2026"
     },
     "fr": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Politique de confidentialité",
-      "stand": "11 décembre 2026"
+      "stand": "13 décembre 2026"
     },
     "it": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Informativa sulla privacy",
-      "stand": "11 dicembre 2026"
+      "stand": "13 dicembre 2026"
     },
     "pt": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Política de privacidade",
-      "stand": "11 de dezembro de 2026"
+      "stand": "13 de dezembro de 2026"
     }
   },
   "sections": [
@@ -92,29 +92,30 @@
     {
       "de": {
         "heading": "Google Play: Kauf und Bewertung",
-        "body": "ZahnTagebuch Pro ist ein einmaliger In-App-Kauf. Google Play verarbeitet Zahlungs- und Kontodaten; die App speichert nur den Kaufstatus. Sind mindestens zwei Zähne erfasst, kann die App nach einer Eingabe die von Google Play bereitgestellte Bewertungsfunktion öffnen, höchstens alle 120 Tage. Ob der Dialog tatsächlich erscheint, entscheidet Google Play. Lokal gespeichert wird dafür der Zeitpunkt der letzten Anfrage. Tippst du in den Einstellungen auf „App bewerten“, öffnet sich die Seite der App in Google Play. Darüber übermittelt die App keine Zahn-, Profil- oder Backupdaten."
+        "body": "ZahnTagebuch Pro ist ein einmaliger In-App-Kauf. Google Play verarbeitet Zahlungs- und Kontodaten; die App speichert nur den Kaufstatus. Sind mindestens zwei Zähne erfasst, kann die App nach einer Eingabe die von Google Play bereitgestellte Bewertungsfunktion öffnen, höchstens alle 120 Tage. Ob der Dialog tatsächlich erscheint, entscheidet Google Play. Lokal gespeichert wird dafür der Zeitpunkt der letzten Anfrage. Tippst du in den Einstellungen auf „App bewerten“, öffnet sich die Seite der App in Google Play. Darüber übermittelt die App keine Zahn-, Profil- oder Backupdaten. Soweit wir Kaufdaten verarbeiten, die für die Abwicklung oder Wiederherstellung des Kaufs erforderlich sind, beruht dies auf Art. 6 Abs. 1 lit. b DSGVO."
       },
       "en": {
         "heading": "Google Play: purchase and review",
-        "body": "ZahnTagebuch Pro is a one-time in-app purchase. Google Play processes payment and account data; the app stores only the purchase status. Once at least two teeth are recorded, the app may open the review feature provided by Google Play after an entry, at most once every 120 days. Google Play decides whether the dialog actually appears. The time of the last request is stored locally for this. Tapping “Rate the app” in the settings opens the app's page on Google Play. The app does not transmit tooth, profile or backup data through it."
+        "body": "ZahnTagebuch Pro is a one-time in-app purchase. Google Play processes payment and account data; the app stores only the purchase status. Once at least two teeth are recorded, the app may open the review feature provided by Google Play after an entry, at most once every 120 days. Google Play decides whether the dialog actually appears. The time of the last request is stored locally for this. Tapping “Rate the app” in the settings opens the app's page on Google Play. The app does not transmit tooth, profile or backup data through it. Where we process purchase data necessary to complete or restore the purchase, the legal basis is Article 6(1)(b) GDPR."
       },
       "es": {
         "heading": "Google Play: compra y valoración",
-        "body": "ZahnTagebuch Pro es una compra única dentro de la aplicación. Google Play trata los datos de pago y de la cuenta; la aplicación solo guarda el estado de la compra. Cuando hay al menos dos dientes registrados, la aplicación puede abrir tras una entrada la función de valoración proporcionada por Google Play, como máximo una vez cada 120 días. Google Play decide si el diálogo aparece realmente. Para ello se guarda localmente el momento de la última solicitud. Si tocas la opción de valorar la aplicación en los ajustes, se abre la página de la aplicación en Google Play. La aplicación no transmite datos dentales, de perfiles ni de copias mediante ella."
+        "body": "ZahnTagebuch Pro es una compra única dentro de la aplicación. Google Play trata los datos de pago y de la cuenta; la aplicación solo guarda el estado de la compra. Cuando hay al menos dos dientes registrados, la aplicación puede abrir tras una entrada la función de valoración proporcionada por Google Play, como máximo una vez cada 120 días. Google Play decide si el diálogo aparece realmente. Para ello se guarda localmente el momento de la última solicitud. Si tocas la opción de valorar la aplicación en los ajustes, se abre la página de la aplicación en Google Play. La aplicación no transmite datos dentales, de perfiles ni de copias mediante ella. Cuando tratamos datos de compra necesarios para tramitarla o restaurarla, la base jurídica es el artículo 6.1.b del RGPD."
       },
       "fr": {
         "heading": "Google Play : achat et évaluation",
-        "body": "ZahnTagebuch Pro est un achat intégré unique. Google Play traite les données de paiement et du compte ; l'application ne conserve que le statut de l'achat. Dès qu'au moins deux dents sont enregistrées, l'application peut ouvrir après une saisie la fonction d'évaluation fournie par Google Play, au maximum une fois tous les 120 jours. Google Play décide si la boîte de dialogue s'affiche réellement. La date de la dernière demande est enregistrée localement à cette fin. Si tu touches l'option d'évaluation de l'application dans les paramètres, la page de l'application s'ouvre sur Google Play. L'application ne transmet aucune donnée dentaire, de profil ou de sauvegarde par cette fonction."
+        "body": "ZahnTagebuch Pro est un achat intégré unique. Google Play traite les données de paiement et du compte ; l'application ne conserve que le statut de l'achat. Dès qu'au moins deux dents sont enregistrées, l'application peut ouvrir après une saisie la fonction d'évaluation fournie par Google Play, au maximum une fois tous les 120 jours. Google Play décide si la boîte de dialogue s'affiche réellement. La date de la dernière demande est enregistrée localement à cette fin. Si tu touches l'option d'évaluation de l'application dans les paramètres, la page de l'application s'ouvre sur Google Play. L'application ne transmet aucune donnée dentaire, de profil ou de sauvegarde par cette fonction. Lorsque nous traitons des données d’achat nécessaires pour effectuer ou restaurer l’achat, la base juridique est l’article 6, paragraphe 1, point b, du RGPD."
       },
       "it": {
         "heading": "Google Play: acquisto e valutazione",
-        "body": "ZahnTagebuch Pro è un acquisto in-app una tantum. Google Play tratta i dati di pagamento e dell'account; l'app memorizza solo lo stato dell'acquisto. Quando sono registrati almeno due denti, l'app può aprire dopo un inserimento la funzione di valutazione fornita da Google Play, al massimo una volta ogni 120 giorni. È Google Play a decidere se la finestra compare davvero. A tal fine viene salvato localmente il momento dell'ultima richiesta. Se tocchi la voce per valutare l'app nelle impostazioni, si apre la pagina dell'app su Google Play. L'app non trasmette dati dentali, di profilo o di backup tramite tale funzione."
+        "body": "ZahnTagebuch Pro è un acquisto in-app una tantum. Google Play tratta i dati di pagamento e dell'account; l'app memorizza solo lo stato dell'acquisto. Quando sono registrati almeno due denti, l'app può aprire dopo un inserimento la funzione di valutazione fornita da Google Play, al massimo una volta ogni 120 giorni. È Google Play a decidere se la finestra compare davvero. A tal fine viene salvato localmente il momento dell'ultima richiesta. Se tocchi la voce per valutare l'app nelle impostazioni, si apre la pagina dell'app su Google Play. L'app non trasmette dati dentali, di profilo o di backup tramite tale funzione. Quando trattiamo dati di acquisto necessari per completare o ripristinare l’acquisto, la base giuridica è l’art. 6, par. 1, lett. b, del GDPR."
       },
       "pt": {
         "heading": "Google Play: compra e avaliação",
-        "body": "ZahnTagebuch Pro é uma compra única na aplicação. O Google Play trata os dados de pagamento e da conta; a aplicação guarda apenas o estado da compra. Quando estiverem registados pelo menos dois dentes, a aplicação pode abrir, após um registo, a função de avaliação fornecida pelo Google Play, no máximo uma vez a cada 120 dias. É o Google Play que decide se a janela aparece de facto. Para isso, é guardado localmente o momento do último pedido. Se tocares na opção para avaliar a aplicação nas definições, abre-se a página da aplicação no Google Play. A aplicação não transmite dados dentários, de perfil ou de cópia através dessa função."
+        "body": "ZahnTagebuch Pro é uma compra única na aplicação. O Google Play trata os dados de pagamento e da conta; a aplicação guarda apenas o estado da compra. Quando estiverem registados pelo menos dois dentes, a aplicação pode abrir, após um registo, a função de avaliação fornecida pelo Google Play, no máximo uma vez a cada 120 dias. É o Google Play que decide se a janela aparece de facto. Para isso, é guardado localmente o momento do último pedido. Se tocares na opção para avaliar a aplicação nas definições, abre-se a página da aplicação no Google Play. A aplicação não transmite dados dentários, de perfil ou de cópia através dessa função. Quando tratamos dados de compra necessários para efetuar ou restaurar a compra, a base jurídica é o artigo 6.º, n.º 1, alínea b), do RGPD."
       }
     },
+    "play-review-purpose",
     {
       "de": {
         "heading": "Datenlöschung",

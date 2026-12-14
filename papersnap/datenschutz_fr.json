@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "fr",
   "title": "Politique de confidentialité",
   "app": "PaperSnap",
-  "stand": "11 décembre 2026",
+  "stand": "13 décembre 2026",
   "sections": [
     {
       "number": 1,
@@ -29,12 +29,12 @@
     {
       "number": 5,
       "heading": "Publicité et consentement",
-      "body": "À partir de la version 1.2.2, PaperSnap n’affiche aucune publicité jusqu’à nouvel ordre. Le SDK publicitaire de Google AdMob reste inclus dans l’application, mais il n’est pas démarré ; il n’y a ni demande de consentement, ni annonces, ni vidéos publicitaires, et l’application ne demande aucun identifiant publicitaire. Si la publicité est réintroduite, cette politique sera mise à jour au préalable. Pour les versions antérieures jusqu’à la 1.2.1, ce qui suit s’applique jusqu’à ta mise à jour : La version gratuite est financée par la publicité et affiche des annonces de Google AdMob. Avant la première demande d'annonce, la Google User Messaging Platform (UMP) vérifie si un consentement est requis et affiche le formulaire de Google le cas échéant. Le SDK publicitaire n'est lancé qu'ensuite. Selon la déclaration de données de Google, cela peut impliquer l'adresse IP et la localisation approximative qui en découle, l'identifiant publicitaire et d'ensemble d'applications, les interactions avec les annonces ainsi que des données de diagnostic à des fins de publicité, de mesure et de prévention de la fraude. Tes documents, les images de pages et le texte reconnu ne sont pas transmis à Google. Tu peux modifier ton choix dans l'application sous Paramètres → Paramètres de confidentialité, lorsque UMP propose ce point d'entrée ; tu peux également réinitialiser ou supprimer l'identifiant publicitaire dans les paramètres Android. Une fois la limite quotidienne atteinte, tu peux choisir de regarder une vidéo publicitaire pour obtenir des reconnaissances de texte supplémentaires pour la journée en cours. Une vidéo ne démarre que si tu la sélectionnes expressément. Avec PaperSnap Pro, la publicité disparaît entièrement."
+      "body": "À partir de la version 1.2.2, PaperSnap n’affiche aucune publicité jusqu’à nouvel ordre. Le SDK publicitaire de Google AdMob reste inclus dans l’application, mais il n’est pas démarré ; il n’y a ni demande de consentement, ni annonces, ni vidéos publicitaires, et l’application ne demande aucun identifiant publicitaire. Si la publicité est réintroduite, cette politique sera mise à jour au préalable. Pour les versions antérieures jusqu’à la 1.2.1, ce qui suit s’applique jusqu’à ta mise à jour : La version gratuite est financée par la publicité et affiche des annonces de Google AdMob. Avant la première demande d'annonce, la Google User Messaging Platform (UMP) vérifie si un consentement est requis et affiche le formulaire de Google le cas échéant. Le SDK publicitaire n'est lancé qu'ensuite. Selon la déclaration de données de Google, cela peut impliquer l'adresse IP et la localisation approximative qui en découle, l'identifiant publicitaire et d'ensemble d'applications, les interactions avec les annonces ainsi que des données de diagnostic à des fins de publicité, de mesure et de prévention de la fraude. Tes documents, les images de pages et le texte reconnu ne sont pas transmis à Google. Tu peux modifier ton choix dans l'application sous Paramètres → Paramètres de confidentialité, lorsque UMP propose ce point d'entrée ; tu peux également réinitialiser ou supprimer l'identifiant publicitaire dans les paramètres Android. Une fois la limite quotidienne atteinte, tu peux choisir de regarder une vidéo publicitaire pour obtenir des reconnaissances de texte supplémentaires pour la journée en cours. Une vidéo ne démarre que si tu la sélectionnes expressément. Avec PaperSnap Pro, la publicité disparaît entièrement. Lorsque, avec ton consentement, des informations sont lues ou stockées sur ton appareil à des fins publicitaires, l’article 25, paragraphe 1, de la TDDDG s’applique. Le traitement de données personnelles fondé sur ce consentement relève de l’article 6, paragraphe 1, point a, du RGPD."
     },
     {
       "number": 6,
       "heading": "Achats via Google Play",
-      "body": "PaperSnap Pro lève les limites de pages par document et de reconnaissance de texte quotidienne, et débloque tous les outils PDF ainsi que la qualité de scan élevée. Il s'agit d'un achat unique dans l'application, sans abonnement. Google traite le paiement et les données de compte en tant que responsable indépendant. L'application ne reçoit que l'identifiant du produit, l'état de l'achat, l'état de confirmation et un jeton d'achat, jamais de données de paiement. L'état débloqué est mis en cache localement puis redemandé auprès de Google Play afin que les remboursements prennent effet eux aussi."
+      "body": "PaperSnap Pro lève les limites de pages par document et de reconnaissance de texte quotidienne, et débloque tous les outils PDF ainsi que la qualité de scan élevée. Il s'agit d'un achat unique dans l'application, sans abonnement. Google traite le paiement et les données de compte en tant que responsable indépendant. L'application ne reçoit que l'identifiant du produit, l'état de l'achat, l'état de confirmation et un jeton d'achat, jamais de données de paiement. L'état débloqué est mis en cache localement puis redemandé auprès de Google Play afin que les remboursements prennent effet eux aussi. Lorsque nous traitons des données d’achat nécessaires pour effectuer ou restaurer l’achat, la base juridique est l’article 6, paragraphe 1, point b, du RGPD."
     },
     {
       "number": 7,
@@ -53,21 +53,26 @@
     },
     {
       "number": 10,
-      "heading": "Assistance par e-mail",
-      "body": "Si tu touches « Assistance et suggestions » dans les paramètres, l'application ouvre ton programme de messagerie avec un message à vardholt@gmail.com ; l'objet contient la version de l'application. Rien n'est envoyé tant que tu n'envoies pas l'e-mail toi-même ; nous recevons alors ton adresse et le contenu de ton message pour y répondre."
+      "heading": "Finalité de la demande d’évaluation",
+      "body": "Lorsque nous traitons des données personnelles pour demander une évaluation, nous nous fondons sur notre intérêt légitime à recevoir des avis volontaires sur l’application (article 6, paragraphe 1, point f, du RGPD)."
     },
     {
       "number": 11,
+      "heading": "Assistance par e-mail",
+      "body": "Si tu touches « Assistance et suggestions » dans les paramètres, l'application ouvre ton programme de messagerie avec un message à vardholt@gmail.com ; l'objet contient la version de l'application. Rien n'est envoyé tant que tu n'envoies pas l'e-mail toi-même ; nous recevons alors ton adresse et le contenu de ton message pour y répondre. La base juridique est l’article 6, paragraphe 1, point b, du RGPD pour les demandes liées à un contrat et les démarches précontractuelles que tu demandes. Pour les autres demandes, c’est notre intérêt légitime à y répondre (article 6, paragraphe 1, point f, du RGPD)."
+    },
+    {
+      "number": 12,
       "heading": "Suppression des données",
       "body": "Tu supprimes chaque document dans l'application, ce qui retire du téléphone le PDF et sa miniature. Toutes les données locales, y compris les réglages et l'état Pro mis en cache, se suppriment via Android → Applications → PaperSnap → Effacer le stockage, ou en désinstallant l'application. Les PDF de prévisualisation créés pour le partage sont effacés automatiquement du cache."
     },
     {
-      "number": 12,
+      "number": 13,
       "heading": "Tes droits",
-      "body": "Le RGPD te donne notamment un droit d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition, ainsi que le droit d'introduire une réclamation auprès d'une autorité de protection des données. Comme les données de l'application restent en principe chez toi, tu peux les consulter, les modifier ou les supprimer toi-même. Pour les données traitées par Google dans le cadre du scanner, de la reconnaissance de texte, des évaluations, de la publicité ou des achats, Google est l'interlocuteur compétent."
+      "body": "Le RGPD te donne notamment un droit d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition, ainsi que le droit d'introduire une réclamation auprès d'une autorité de protection des données. Comme les données de l'application restent en principe chez toi, tu peux les consulter, les modifier ou les supprimer toi-même. Tu peux retirer ton consentement à tout moment pour l’avenir. Cela ne remet pas en cause la licéité du traitement effectué avant le retrait. Tu peux nous contacter pour les traitements dont nous sommes responsables. Lorsqu’un prestataire externe agit comme responsable du traitement à part entière, sa notice de confidentialité s’applique."
     },
     {
-      "number": 13,
+      "number": 14,
       "heading": "Modifications de cette politique",
       "body": "Cette politique de confidentialité est adaptée lorsque l'application, les services utilisés ou le traitement des données changent. La version en vigueur est toujours disponible à l'adresse indiquée."
     }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "LevelCamp",
-  "stand": "11 December 2026",
+  "stand": "13 December 2026",
   "sections": [
     {
       "number": 1,
@@ -44,7 +44,7 @@
     {
       "number": 8,
       "heading": "Your rights",
-      "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. As app data is stored locally under your control, you can inspect, change or delete it there. Google is the responsible contact for purchase data processed by Google."
+      "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. As app data is stored locally under your control, you can inspect, change or delete it there. You may withdraw your consent at any time with effect for the future. This does not affect the lawfulness of processing before withdrawal. You can contact us about processing for which we are responsible. An external provider’s privacy notice applies where that provider acts as a controller in its own right."
     },
     {
       "number": 9,

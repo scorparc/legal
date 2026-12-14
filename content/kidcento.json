@@ -7,7 +7,7 @@
     "privacy": {
       "schemaVersion": 1,
       "title": "Datenschutzerklärung",
-      "updated": "2026-12-11",
+      "updated": "2026-12-13",
       "sections": [
         {
           "heading": "1. App und Verantwortlicher",
@@ -19,7 +19,7 @@
         },
         {
           "heading": "3. Premium und Google Play",
-          "body": "Die optionale Premiumfreischaltung erfolgt als Einmalkauf über Google Play Billing. Die App kann beim Start und bei Kauf oder Wiederherstellung den Play-Dienst kontaktieren, um Produktinformationen und Kaufberechtigungen abzufragen sowie Käufe zu bestätigen. Dabei verarbeitet Google Kauf-, Konto-, Geräte- und Verbindungsdaten nach seinen eigenen Bestimmungen. Deine Kinder- und Buchungsdaten werden hierfür von der App nicht an Google übergeben. Wir betreiben keinen eigenen Zahlungs- oder Verifikationsserver und erhalten keine Kreditkartendaten über die App. Die App speichert einen signierten Kaufbeleg und seine Signatur lokal, um einen überprüften Premiumzugang auch ohne Internet zu erhalten. Der Beleg kann Produktkennung, Paketname, Kaufzeitpunkt, Bestellkennung und Kauftoken enthalten. Erstattungen und Widerrufe werden bei der nächsten erfolgreichen Play-Abfrage berücksichtigt; der Offlinebeleg hat keine feste Ablauffrist. Google-Datenschutzerklärung: https://policies.google.com/privacy. Informationen zum Play-Kauf: https://support.google.com/googleplay/."
+          "body": "Die optionale Premiumfreischaltung erfolgt als Einmalkauf über Google Play Billing. Die App kann beim Start und bei Kauf oder Wiederherstellung den Play-Dienst kontaktieren, um Produktinformationen und Kaufberechtigungen abzufragen sowie Käufe zu bestätigen. Dabei verarbeitet Google Kauf-, Konto-, Geräte- und Verbindungsdaten nach seinen eigenen Bestimmungen. Deine Kinder- und Buchungsdaten werden hierfür von der App nicht an Google übergeben. Wir betreiben keinen eigenen Zahlungs- oder Verifikationsserver und erhalten keine Kreditkartendaten über die App. Die App speichert einen signierten Kaufbeleg und seine Signatur lokal, um einen überprüften Premiumzugang auch ohne Internet zu erhalten. Der Beleg kann Produktkennung, Paketname, Kaufzeitpunkt, Bestellkennung und Kauftoken enthalten. Erstattungen und Widerrufe werden bei der nächsten erfolgreichen Play-Abfrage berücksichtigt; der Offlinebeleg hat keine feste Ablauffrist. Google-Datenschutzerklärung: https://policies.google.com/privacy. Informationen zum Play-Kauf: https://support.google.com/googleplay/. Soweit wir Kaufdaten verarbeiten, die für die Abwicklung oder Wiederherstellung des Kaufs erforderlich sind, beruht dies auf Art. 6 Abs. 1 lit. b DSGVO."
         },
         {
           "heading": "4. Export und Wiederherstellung",
@@ -35,7 +35,7 @@
         },
         {
           "heading": "7. Deine Rechte",
-          "body": "Soweit die gesetzlichen Voraussetzungen vorliegen und wir Daten über dich verarbeiten, hast du Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch. Eine erteilte Einwilligung kannst du für die Zukunft widerrufen. Wende dich an vardholt@gmail.com. Auf die ausschließlich auf deinem Gerät gespeicherten Daten haben wir keinen Zugriff; nutze hierfür die Bearbeitungs-, Export- und Löschfunktionen bzw. die Android-App-Einstellungen. Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren, insbesondere am Ort deines Aufenthalts, Arbeitsplatzes oder des vermuteten Verstoßes. Für den Anbieter zuständig ist der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg: https://www.baden-wuerttemberg.datenschutz.de/."
+          "body": "Soweit die gesetzlichen Voraussetzungen vorliegen und wir Daten über dich verarbeiten, hast du Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch. Du kannst eine erteilte Einwilligung jederzeit widerrufen. Die Rechtmäßigkeit der Verarbeitung bis zum Widerruf bleibt unberührt. Wende dich an vardholt@gmail.com. Auf die ausschließlich auf deinem Gerät gespeicherten Daten haben wir keinen Zugriff; nutze hierfür die Bearbeitungs-, Export- und Löschfunktionen bzw. die Android-App-Einstellungen. Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren, insbesondere am Ort deines Aufenthalts, Arbeitsplatzes oder des vermuteten Verstoßes. Für den Anbieter zuständig ist der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg: https://www.baden-wuerttemberg.datenschutz.de/."
         },
         {
           "heading": "8. Rechtstexte und Änderungen",
@@ -62,7 +62,7 @@
     "privacy": {
       "schemaVersion": 1,
       "title": "Privacy policy",
-      "updated": "2026-12-11",
+      "updated": "2026-12-13",
       "sections": [
         {
           "heading": "1. App and controller",
@@ -74,7 +74,7 @@
         },
         {
           "heading": "3. Premium and Google Play",
-          "body": "Optional Premium access is a one-time purchase through Google Play Billing. On startup, purchase or restoration, the app may contact Play to request product information and purchase entitlements and acknowledge purchases. Google processes purchase, account, device and connection data under its own terms. The app does not send your child profiles or ledger records to Google for these requests. We do not operate a payment or receipt-verification server and do not receive card details through the app. A signed purchase receipt and its signature are stored locally to retain verified Premium access offline. The receipt may include the product ID, package name, purchase time, order ID and purchase token. Refunds and revocations are recognised on the next successful Play query; the offline receipt has no fixed expiry. Google privacy policy: https://policies.google.com/privacy. Play purchase information: https://support.google.com/googleplay/."
+          "body": "Optional Premium access is a one-time purchase through Google Play Billing. On startup, purchase or restoration, the app may contact Play to request product information and purchase entitlements and acknowledge purchases. Google processes purchase, account, device and connection data under its own terms. The app does not send your child profiles or ledger records to Google for these requests. We do not operate a payment or receipt-verification server and do not receive card details through the app. A signed purchase receipt and its signature are stored locally to retain verified Premium access offline. The receipt may include the product ID, package name, purchase time, order ID and purchase token. Refunds and revocations are recognised on the next successful Play query; the offline receipt has no fixed expiry. Google privacy policy: https://policies.google.com/privacy. Play purchase information: https://support.google.com/googleplay/. Where we process purchase data necessary to complete or restore the purchase, the legal basis is Article 6(1)(b) GDPR."
         },
         {
           "heading": "4. Export and restoration",
@@ -90,7 +90,7 @@
         },
         {
           "heading": "7. Your rights",
-          "body": "Where the legal requirements apply and we process data about you, you have rights of access, rectification, erasure, restriction, portability and objection. You may withdraw any consent with effect for the future. Contact vardholt@gmail.com. We cannot access records stored solely on your device; use the editing, export and deletion features or Android's app settings for those records. You may complain to a data protection supervisory authority, particularly where you live, work or believe an infringement occurred. The authority responsible for the provider is the State Commissioner for Data Protection and Freedom of Information Baden-Württemberg: https://www.baden-wuerttemberg.datenschutz.de/."
+          "body": "Where the legal requirements apply and we process data about you, you have rights of access, rectification, erasure, restriction, portability and objection. You may withdraw your consent at any time. This does not affect the lawfulness of processing before withdrawal. Contact vardholt@gmail.com. We cannot access records stored solely on your device; use the editing, export and deletion features or Android's app settings for those records. You may complain to a data protection supervisory authority, particularly where you live, work or believe an infringement occurred. The authority responsible for the provider is the State Commissioner for Data Protection and Freedom of Information Baden-Württemberg: https://www.baden-wuerttemberg.datenschutz.de/."
         },
         {
           "heading": "8. Legal documents and changes",

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "Arrowtide",
-  "stand": "11 December 2026",
+  "stand": "13 December 2026",
   "sections": [
     {
       "number": 1,
@@ -19,30 +19,35 @@
     {
       "number": 3,
       "heading": "Ads and consent",
-      "body": "Google AdMob shows occasional interstitial ads between games and optional rewarded videos for continuing, boosters or extra coins. There are no banners. Before ad requests, Google User Messaging Platform (UMP) checks whether consent is required and shows a form if necessary. The app requests ads only when UMP permits this. Google may process IP address (and approximate location inferred from it), advertising and app set IDs, app interactions and diagnostic data for advertising, measurement and fraud prevention. Privacy options appear in Settings when UMP requires them. You can reset or delete the ad ID in Android. The legal basis is consent (Art. 6(1)(a) GDPR), or legitimate interest in funding the app for permissible non-personalised ads (Art. 6(1)(f) GDPR)."
+      "body": "Google AdMob shows occasional interstitial ads between games and optional rewarded videos for continuing, boosters or extra coins. There are no banners. Before ad requests, Google User Messaging Platform (UMP) checks whether consent is required and shows a form if necessary. The app requests ads only when UMP permits this. Google may process IP address (and approximate location inferred from it), advertising and app set IDs, app interactions and diagnostic data for advertising, measurement and fraud prevention. Privacy options appear in Settings when UMP requires them. You can reset or delete the ad ID in Android. Where information is stored on or read from your device for advertising with your consent, section 25(1) TDDDG applies. Processing of personal data based on that consent is governed by Article 6(1)(a) GDPR."
     },
     {
       "number": 4,
       "heading": "Purchases and Play services",
-      "body": "The one-time Remove Ads purchase uses Google Play Billing; it removes interstitial ads, while optional rewarded videos remain available. Google processes purchase and payment data under its own terms. The app receives the purchase status and stores the entitlement locally; it receives no payment details. After suitable results, Google Play In-App Review may be opened. No game progress is sent to Google for this."
+      "body": "The one-time Remove Ads purchase uses Google Play Billing; it removes interstitial ads, while optional rewarded videos remain available. Google processes purchase and payment data under its own terms. The app receives the purchase status and stores the entitlement locally; it receives no payment details. After suitable results, Google Play In-App Review may be opened. No game progress is sent to Google for this. Where we process purchase data necessary to complete or restore the purchase, the legal basis is Article 6(1)(b) GDPR."
     },
     {
       "number": 5,
+      "heading": "Purpose of the review prompt",
+      "body": "Where we process personal data for the review prompt, our legal basis is our legitimate interest in obtaining voluntary feedback on the app (Article 6(1)(f) GDPR)."
+    },
+    {
+      "number": 6,
       "heading": "Android backup",
       "body": "Android backup and device transfer are limited to the DataStore progress file. Whether a cloud backup occurs depends on your Android and Google account settings. The app does not back up ad SDK data."
     },
     {
-      "number": 6,
+      "number": 7,
       "heading": "Deletion",
       "body": "Delete local data through Android → Apps → Arrowtide → Clear storage or by uninstalling. Manage any Android cloud backup in your Google account. Since there is no app account or own server, there is no separate deletion request for server-side game progress."
     },
     {
-      "number": 7,
+      "number": 8,
       "heading": "Your rights",
-      "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. App data is generally stored locally under your control, so you can inspect, change or delete it there. For data Google processes for advertising or backups, Google is the relevant contact."
+      "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. App data is generally stored locally under your control, so you can inspect, change or delete it there. You may withdraw your consent at any time with effect for the future. This does not affect the lawfulness of processing before withdrawal. You can contact us about processing for which we are responsible. An external provider’s privacy notice applies where that provider acts as a controller in its own right."
     },
     {
-      "number": 8,
+      "number": 9,
       "heading": "Changes to this policy",
       "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available at the linked address."
     }

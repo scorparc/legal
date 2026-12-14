@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "ConcreteCalc",
-  "stand": "11 December 2026",
+  "stand": "13 December 2026",
   "sections": [
     {
       "number": 1,
@@ -19,7 +19,7 @@
     {
       "number": 3,
       "heading": "Purchases via Google Play",
-      "body": "ConcreteCalc Pro unlocks projects and PDF export and is a one-time in-app purchase, not a subscription. You can also leave an optional tip in three tiers; it unlocks nothing and can be bought more than once. Google handles payment and account data as an independent controller. The app receives only the product ID, purchase state, acknowledgement state and a purchase token, which it uses to acknowledge the Pro purchase or to mark a tip as consumed, never payment details. The unlocked Pro status is stored locally and queried again at Google Play regularly so that refunds take effect. The app does not store tips. The Google Play Billing library included in the app may transmit operational and diagnostic data to Google."
+      "body": "ConcreteCalc Pro unlocks projects and PDF export and is a one-time in-app purchase, not a subscription. You can also leave an optional tip in three tiers; it unlocks nothing and can be bought more than once. Google handles payment and account data as an independent controller. The app receives only the product ID, purchase state, acknowledgement state and a purchase token, which it uses to acknowledge the Pro purchase or to mark a tip as consumed, never payment details. The unlocked Pro status is stored locally and queried again at Google Play regularly so that refunds take effect. The app does not store tips. The Google Play Billing library included in the app may transmit operational and diagnostic data to Google. Where we process purchase data necessary to complete or restore the purchase, the legal basis is Article 6(1)(b) GDPR."
     },
     {
       "number": 4,
@@ -33,26 +33,31 @@
     },
     {
       "number": 6,
-      "heading": "Contact by email",
-      "body": "If you tap “Privacy contact” on the privacy screen, the app opens your email program. Nothing is sent unless you send the email yourself; we then receive your email address and the content of your message in order to answer it."
+      "heading": "Purpose of the review prompt",
+      "body": "Where we process personal data for the review prompt, our legal basis is our legitimate interest in obtaining voluntary feedback on the app (Article 6(1)(f) GDPR)."
     },
     {
       "number": 7,
+      "heading": "Contact by email",
+      "body": "If you tap “Privacy contact” on the privacy screen, the app opens your email program. Nothing is sent unless you send the email yourself; we then receive your email address and the content of your message in order to answer it. The legal basis is Article 6(1)(b) GDPR for contractual enquiries and pre-contractual steps at your request. For other enquiries, it is our legitimate interest in responding to them (Article 6(1)(f) GDPR)."
+    },
+    {
+      "number": 8,
       "heading": "Deleting data",
       "body": "Delete the “Recently calculated” history with “Clear” on the home screen, and individual calculations and whole projects in the app under Projects. Remove stored settings, prices, the history, projects and the local Pro status via Android → Apps → ConcreteCalc → Clear storage, or by uninstalling. A purchased Pro entitlement stays with your Google Play account and can be restored in the app."
     },
     {
-      "number": 8,
+      "number": 9,
       "heading": "References to other apps",
       "body": "Settings show a \"More apps\" area with other apps by the same provider. The list is included in the app and, when you open Settings, refreshed from a public GitHub repository, normally at most once every 24 hours (earlier after a failed attempt). Technically, this transmits your IP address to GitHub. No entries, results or other information about you are sent, and the list is not personalised. Opening an entry launches the Google Play Store, for which Google is independently responsible. The legal basis is our legitimate interest in informing you about our own apps (Art. 6(1)(f) GDPR)."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Your rights",
-      "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. App data is generally stored locally under your control, so you can inspect, change or delete it there. For data in a Google account used voluntarily, Google is the relevant contact."
+      "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. App data is generally stored locally under your control, so you can inspect, change or delete it there. You may withdraw your consent at any time with effect for the future. This does not affect the lawfulness of processing before withdrawal. You can contact us about processing for which we are responsible. An external provider’s privacy notice applies where that provider acts as a controller in its own right."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "Changes to this policy",
       "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available at the linked address."
     }

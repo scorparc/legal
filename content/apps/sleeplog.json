@@ -3,34 +3,34 @@
   "kind": "app",
   "documents": {
     "de": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Datenschutzerklärung",
-      "stand": "11. Dezember 2026"
+      "stand": "13. Dezember 2026"
     },
     "en": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Privacy Policy",
-      "stand": "11 December 2026"
+      "stand": "13 December 2026"
     },
     "es": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Política de privacidad",
-      "stand": "11 de diciembre de 2026"
+      "stand": "13 de diciembre de 2026"
     },
     "fr": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Politique de confidentialité",
-      "stand": "11 décembre 2026"
+      "stand": "13 décembre 2026"
     },
     "it": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Informativa sulla privacy",
-      "stand": "11 dicembre 2026"
+      "stand": "13 dicembre 2026"
     },
     "pt": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Política de privacidade",
-      "stand": "11 de dezembro de 2026"
+      "stand": "13 de dezembro de 2026"
     }
   },
   "sections": [
@@ -90,27 +90,27 @@
     {
       "de": {
         "heading": "SleepLog Pro und Google Play Billing",
-        "body": "SleepLog Pro ist ein einmaliger In-App-Kauf. Die App fragt bei Google Play die Produktverfügbarkeit ab und kann Kauf- oder Wiederherstellungsvorgänge über Google Play Billing starten. Google verarbeitet die für den Kauf erforderlichen Zahlungs- und Kontodaten nach seinen eigenen Datenschutzbestimmungen. Die App speichert den Freischaltstatus lokal; ein eigener Server verarbeitet keine Zahlungsdaten."
+        "body": "SleepLog Pro ist ein einmaliger In-App-Kauf. Die App fragt bei Google Play die Produktverfügbarkeit ab und kann Kauf- oder Wiederherstellungsvorgänge über Google Play Billing starten. Google verarbeitet die für den Kauf erforderlichen Zahlungs- und Kontodaten nach seinen eigenen Datenschutzbestimmungen. Die App speichert den Freischaltstatus lokal; ein eigener Server verarbeitet keine Zahlungsdaten. Soweit wir Kaufdaten verarbeiten, die für die Abwicklung oder Wiederherstellung des Kaufs erforderlich sind, beruht dies auf Art. 6 Abs. 1 lit. b DSGVO."
       },
       "en": {
         "heading": "SleepLog Pro and Google Play Billing",
-        "body": "SleepLog Pro is a one-time in-app purchase. The app queries Google Play for product availability and can start purchase or restore processes through Google Play Billing. Google processes the payment and account data required for the purchase under its own privacy terms. The app stores the unlock state locally; no server of our own processes payment data."
+        "body": "SleepLog Pro is a one-time in-app purchase. The app queries Google Play for product availability and can start purchase or restore processes through Google Play Billing. Google processes the payment and account data required for the purchase under its own privacy terms. The app stores the unlock state locally; no server of our own processes payment data. Where we process purchase data necessary to complete or restore the purchase, the legal basis is Article 6(1)(b) GDPR."
       },
       "es": {
         "heading": "SleepLog Pro y Google Play Billing",
-        "body": "SleepLog Pro es una compra única dentro de la aplicación. La aplicación consulta a Google Play la disponibilidad del producto y puede iniciar compras o restauraciones mediante Google Play Billing. Google trata los datos de pago y cuenta requeridos según sus propias condiciones de privacidad. La aplicación guarda el estado de desbloqueo localmente; ningún servidor propio trata datos de pago."
+        "body": "SleepLog Pro es una compra única dentro de la aplicación. La aplicación consulta a Google Play la disponibilidad del producto y puede iniciar compras o restauraciones mediante Google Play Billing. Google trata los datos de pago y cuenta requeridos según sus propias condiciones de privacidad. La aplicación guarda el estado de desbloqueo localmente; ningún servidor propio trata datos de pago. Cuando tratamos datos de compra necesarios para tramitarla o restaurarla, la base jurídica es el artículo 6.1.b del RGPD."
       },
       "fr": {
         "heading": "SleepLog Pro et Google Play Billing",
-        "body": "SleepLog Pro est un achat unique intégré à l'application. L'application interroge Google Play sur la disponibilité du produit et peut lancer des achats ou restaurations par Google Play Billing. Google traite les données de paiement et de compte nécessaires selon ses propres règles de confidentialité. L'application enregistre l'état de déverrouillage localement ; aucun serveur propre ne traite de données de paiement."
+        "body": "SleepLog Pro est un achat unique intégré à l'application. L'application interroge Google Play sur la disponibilité du produit et peut lancer des achats ou restaurations par Google Play Billing. Google traite les données de paiement et de compte nécessaires selon ses propres règles de confidentialité. L'application enregistre l'état de déverrouillage localement ; aucun serveur propre ne traite de données de paiement. Lorsque nous traitons des données d’achat nécessaires pour effectuer ou restaurer l’achat, la base juridique est l’article 6, paragraphe 1, point b, du RGPD."
       },
       "it": {
         "heading": "SleepLog Pro e Google Play Billing",
-        "body": "SleepLog Pro è un acquisto una tantum in-app. L'app interroga Google Play sulla disponibilità del prodotto e può avviare acquisti o ripristini tramite Google Play Billing. Google tratta i dati di pagamento e account necessari secondo le proprie regole sulla privacy. L'app memorizza localmente lo stato di sblocco; nessun server proprio tratta dati di pagamento."
+        "body": "SleepLog Pro è un acquisto una tantum in-app. L'app interroga Google Play sulla disponibilità del prodotto e può avviare acquisti o ripristini tramite Google Play Billing. Google tratta i dati di pagamento e account necessari secondo le proprie regole sulla privacy. L'app memorizza localmente lo stato di sblocco; nessun server proprio tratta dati di pagamento. Quando trattiamo dati di acquisto necessari per completare o ripristinare l’acquisto, la base giuridica è l’art. 6, par. 1, lett. b, del GDPR."
       },
       "pt": {
         "heading": "SleepLog Pro e Google Play Billing",
-        "body": "O SleepLog Pro é uma compra única na aplicação. A aplicação consulta o Google Play sobre a disponibilidade do produto e pode iniciar compras ou restauros através do Google Play Billing. A Google trata os dados de pagamento e conta necessários segundo as suas próprias regras de privacidade. A aplicação guarda localmente o estado de desbloqueio; nenhum servidor próprio trata dados de pagamento."
+        "body": "O SleepLog Pro é uma compra única na aplicação. A aplicação consulta o Google Play sobre a disponibilidade do produto e pode iniciar compras ou restauros através do Google Play Billing. A Google trata os dados de pagamento e conta necessários segundo as suas próprias regras de privacidade. A aplicação guarda localmente o estado de desbloqueio; nenhum servidor próprio trata dados de pagamento. Quando tratamos dados de compra necessários para efetuar ou restaurar a compra, a base jurídica é o artigo 6.º, n.º 1, alínea b), do RGPD."
       }
     },
     {
@@ -139,6 +139,7 @@
         "body": "Após o 20.º registo concluído, a aplicação pode abrir uma única vez a função de avaliação fornecida pelo Google Play. É o Google Play que decide se a janela aparece. A aplicação não lhe entrega dados do diário nem das crianças. Apenas fica guardado localmente que o pedido já foi feito."
       }
     },
+    "play-review-purpose",
     {
       "de": {
         "heading": "GitHub-Abrufe, externe Links und keine Analyse",
@@ -168,27 +169,27 @@
     {
       "de": {
         "heading": "Löschung und deine Rechte",
-        "body": "Du kannst einzelne Einträge oder Kinderprofile in der App löschen und die lokalen App-Daten über die Geräteeinstellungen entfernen. Nach der DSGVO hast du insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde. Soweit Daten ausschließlich auf deinem Gerät liegen, kannst du sie dort selbst einsehen, ändern oder löschen. Für Daten, die Google im Rahmen eines Kaufs verarbeitet, ist Google der zuständige Ansprechpartner. Diese Erklärung wird bei Änderungen von Funktionen, Diensten oder Datenverarbeitungen angepasst; die aktuelle Fassung ist in der App und auf Wunsch im Browser in der gewählten Sprache verfügbar."
+        "body": "Du kannst einzelne Einträge oder Kinderprofile in der App löschen und die lokalen App-Daten über die Geräteeinstellungen entfernen. Nach der DSGVO hast du insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde. Soweit Daten ausschließlich auf deinem Gerät liegen, kannst du sie dort selbst einsehen, ändern oder löschen. Eine erteilte Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen. Die Rechtmäßigkeit der Verarbeitung bis zum Widerruf bleibt unberührt. Für Verarbeitungen, für die wir verantwortlich sind, kannst du dich an uns wenden. Für Verarbeitungen in eigener Verantwortung eines externen Anbieters gelten dessen Datenschutzhinweise. Diese Erklärung wird bei Änderungen von Funktionen, Diensten oder Datenverarbeitungen angepasst; die aktuelle Fassung ist in der App und auf Wunsch im Browser in der gewählten Sprache verfügbar."
       },
       "en": {
         "heading": "Deletion and your rights",
-        "body": "You can delete individual entries or child profiles in the app and remove local app data through device settings. Under the GDPR, you have in particular the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. Where data is stored only on your device, you can inspect, change or delete it there yourself. Google is the relevant contact for data it processes as part of a purchase. This policy is updated when functions, services or data processing change; the current version is available in the app and, if you wish, in the browser in the selected language."
+        "body": "You can delete individual entries or child profiles in the app and remove local app data through device settings. Under the GDPR, you have in particular the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. Where data is stored only on your device, you can inspect, change or delete it there yourself. You may withdraw your consent at any time with effect for the future. This does not affect the lawfulness of processing before withdrawal. You can contact us about processing for which we are responsible. An external provider’s privacy notice applies where that provider acts as a controller in its own right. This policy is updated when functions, services or data processing change; the current version is available in the app and, if you wish, in the browser in the selected language."
       },
       "es": {
         "heading": "Eliminación y tus derechos",
-        "body": "Puedes eliminar entradas individuales o perfiles infantiles en la aplicación y borrar sus datos locales mediante los ajustes del dispositivo. Conforme al RGPD tienes, en particular, derechos de acceso, rectificación, supresión, limitación, portabilidad y oposición, así como el derecho a reclamar ante una autoridad de control. Si los datos están solo en tu dispositivo, puedes consultarlos, modificarlos o eliminarlos allí. Google es el contacto competente para los datos que trata como parte de una compra. Esta política se actualiza si cambian funciones, servicios o tratamientos; la versión actual está disponible en la aplicación y, si lo deseas, en el navegador en el idioma elegido."
+        "body": "Puedes eliminar entradas individuales o perfiles infantiles en la aplicación y borrar sus datos locales mediante los ajustes del dispositivo. Conforme al RGPD tienes, en particular, derechos de acceso, rectificación, supresión, limitación, portabilidad y oposición, así como el derecho a reclamar ante una autoridad de control. Si los datos están solo en tu dispositivo, puedes consultarlos, modificarlos o eliminarlos allí. Puedes retirar tu consentimiento en cualquier momento con efectos para el futuro. Esto no afecta a la licitud del tratamiento anterior a la retirada. Puedes dirigirte a nosotros por los tratamientos de los que somos responsables. Cuando un proveedor externo actúa como responsable por cuenta propia, se aplica su información de privacidad. Esta política se actualiza si cambian funciones, servicios o tratamientos; la versión actual está disponible en la aplicación y, si lo deseas, en el navegador en el idioma elegido."
       },
       "fr": {
         "heading": "Suppression et vos droits",
-        "body": "Vous pouvez supprimer des entrées ou profils d'enfants dans l'application et supprimer les données locales dans les réglages de l'appareil. Le RGPD vous confère notamment les droits d'accès, rectification, effacement, limitation, portabilité et opposition, ainsi que le droit de réclamation auprès d'une autorité de contrôle. Si les données sont uniquement sur votre appareil, vous pouvez les consulter, modifier ou supprimer. Google est le contact compétent pour les données traitées dans le cadre d'un achat. Cette politique est mise à jour en cas de changement de fonctions, services ou traitements ; la version actuelle est disponible dans l'application et, si vous le souhaitez, dans le navigateur dans la langue choisie."
+        "body": "Vous pouvez supprimer des entrées ou profils d'enfants dans l'application et supprimer les données locales dans les réglages de l'appareil. Le RGPD vous confère notamment les droits d'accès, rectification, effacement, limitation, portabilité et opposition, ainsi que le droit de réclamation auprès d'une autorité de contrôle. Si les données sont uniquement sur votre appareil, vous pouvez les consulter, modifier ou supprimer. Tu peux retirer ton consentement à tout moment pour l’avenir. Cela ne remet pas en cause la licéité du traitement effectué avant le retrait. Tu peux nous contacter pour les traitements dont nous sommes responsables. Lorsqu’un prestataire externe agit comme responsable du traitement à part entière, sa notice de confidentialité s’applique. Cette politique est mise à jour en cas de changement de fonctions, services ou traitements ; la version actuelle est disponible dans l'application et, si vous le souhaitez, dans le navigateur dans la langue choisie."
       },
       "it": {
         "heading": "Cancellazione e diritti",
-        "body": "Puoi cancellare voci o profili di bambini nell'app e rimuovere i dati locali nelle impostazioni del dispositivo. Il GDPR ti riconosce in particolare i diritti di accesso, rettifica, cancellazione, limitazione, portabilità e opposizione, nonché il diritto di reclamo a un'autorità di controllo. Se i dati sono solo sul dispositivo, puoi consultarli, modificarli o cancellarli. Google è il contatto competente per dati trattati nell'ambito di un acquisto. Questa informativa è aggiornata quando cambiano funzioni, servizi o trattamenti; la versione attuale è disponibile nell'app e, se vuoi, nel browser nella lingua scelta."
+        "body": "Puoi cancellare voci o profili di bambini nell'app e rimuovere i dati locali nelle impostazioni del dispositivo. Il GDPR ti riconosce in particolare i diritti di accesso, rettifica, cancellazione, limitazione, portabilità e opposizione, nonché il diritto di reclamo a un'autorità di controllo. Se i dati sono solo sul dispositivo, puoi consultarli, modificarli o cancellarli. Puoi revocare il consenso in qualsiasi momento con effetto per il futuro. La revoca non pregiudica la liceità del trattamento precedente. Puoi contattarci per i trattamenti di cui siamo responsabili. Quando un fornitore esterno agisce come titolare autonomo, si applica la sua informativa sulla privacy. Questa informativa è aggiornata quando cambiano funzioni, servizi o trattamenti; la versione attuale è disponibile nell'app e, se vuoi, nel browser nella lingua scelta."
       },
       "pt": {
         "heading": "Eliminação e os seus direitos",
-        "body": "Pode eliminar entradas ou perfis de crianças na aplicação e remover dados locais nas definições do dispositivo. O RGPD confere-lhe, em particular, os direitos de acesso, retificação, apagamento, limitação, portabilidade e oposição, bem como o direito de reclamar junto de uma autoridade de controlo. Se os dados estiverem apenas no dispositivo, pode consultá-los, alterá-los ou eliminá-los. A Google é o contacto competente para dados tratados no âmbito de uma compra. Esta política é atualizada quando mudam funções, serviços ou tratamentos; a versão atual está disponível na aplicação e, se desejar, no navegador no idioma escolhido."
+        "body": "Pode eliminar entradas ou perfis de crianças na aplicação e remover dados locais nas definições do dispositivo. O RGPD confere-lhe, em particular, os direitos de acesso, retificação, apagamento, limitação, portabilidade e oposição, bem como o direito de reclamar junto de uma autoridade de controlo. Se os dados estiverem apenas no dispositivo, pode consultá-los, alterá-los ou eliminá-los. Podes retirar o teu consentimento a qualquer momento, com efeitos para o futuro. A retirada não afeta a licitude do tratamento anterior. Podes contactar-nos sobre os tratamentos pelos quais somos responsáveis. Quando um fornecedor externo atua como responsável autónomo, aplica-se o seu aviso de privacidade. Esta política é atualizada quando mudam funções, serviços ou tratamentos; a versão atual está disponível na aplicação e, se desejar, no navegador no idioma escolhido."
       }
     },
     {

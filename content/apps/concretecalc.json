@@ -3,34 +3,34 @@
   "kind": "app",
   "documents": {
     "de": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Datenschutzerklärung",
-      "stand": "11. Dezember 2026"
+      "stand": "13. Dezember 2026"
     },
     "en": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Privacy Policy",
-      "stand": "11 December 2026"
+      "stand": "13 December 2026"
     },
     "es": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Política de privacidad",
-      "stand": "11 de diciembre de 2026"
+      "stand": "13 de diciembre de 2026"
     },
     "fr": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Politique de confidentialité",
-      "stand": "11 décembre 2026"
+      "stand": "13 décembre 2026"
     },
     "it": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Informativa sulla privacy",
-      "stand": "11 dicembre 2026"
+      "stand": "13 dicembre 2026"
     },
     "pt": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Política de privacidade",
-      "stand": "11 de dezembro de 2026"
+      "stand": "13 de dezembro de 2026"
     }
   },
   "sections": [
@@ -64,27 +64,27 @@
     {
       "de": {
         "heading": "Käufe über Google Play",
-        "body": "ConcreteCalc Pro schaltet Projekte und den PDF-Export frei und ist ein einmaliger In-App-Kauf ohne Abo. Zusätzlich kannst du freiwillig ein Trinkgeld in drei Stufen geben; es schaltet nichts frei und lässt sich mehrfach kaufen. Google wickelt Zahlung und Kontodaten als eigenständiger Verantwortlicher ab. Die App erhält nur Produkt-ID, Kaufstatus, Bestätigungsstatus und einen Kauf-Token, mit dem sie den Pro-Kauf bestätigt bzw. das Trinkgeld als verbraucht meldet, keine Zahlungsdaten. Der freigeschaltete Pro-Status wird lokal gespeichert und regelmäßig erneut bei Google Play abgefragt, damit auch Erstattungen wirksam werden. Trinkgelder speichert die App nicht. Die in der App enthaltene Google-Play-Billing-Bibliothek kann Betriebs- und Diagnosedaten an Google übermitteln."
+        "body": "ConcreteCalc Pro schaltet Projekte und den PDF-Export frei und ist ein einmaliger In-App-Kauf ohne Abo. Zusätzlich kannst du freiwillig ein Trinkgeld in drei Stufen geben; es schaltet nichts frei und lässt sich mehrfach kaufen. Google wickelt Zahlung und Kontodaten als eigenständiger Verantwortlicher ab. Die App erhält nur Produkt-ID, Kaufstatus, Bestätigungsstatus und einen Kauf-Token, mit dem sie den Pro-Kauf bestätigt bzw. das Trinkgeld als verbraucht meldet, keine Zahlungsdaten. Der freigeschaltete Pro-Status wird lokal gespeichert und regelmäßig erneut bei Google Play abgefragt, damit auch Erstattungen wirksam werden. Trinkgelder speichert die App nicht. Die in der App enthaltene Google-Play-Billing-Bibliothek kann Betriebs- und Diagnosedaten an Google übermitteln. Soweit wir Kaufdaten verarbeiten, die für die Abwicklung oder Wiederherstellung des Kaufs erforderlich sind, beruht dies auf Art. 6 Abs. 1 lit. b DSGVO."
       },
       "en": {
         "heading": "Purchases via Google Play",
-        "body": "ConcreteCalc Pro unlocks projects and PDF export and is a one-time in-app purchase, not a subscription. You can also leave an optional tip in three tiers; it unlocks nothing and can be bought more than once. Google handles payment and account data as an independent controller. The app receives only the product ID, purchase state, acknowledgement state and a purchase token, which it uses to acknowledge the Pro purchase or to mark a tip as consumed, never payment details. The unlocked Pro status is stored locally and queried again at Google Play regularly so that refunds take effect. The app does not store tips. The Google Play Billing library included in the app may transmit operational and diagnostic data to Google."
+        "body": "ConcreteCalc Pro unlocks projects and PDF export and is a one-time in-app purchase, not a subscription. You can also leave an optional tip in three tiers; it unlocks nothing and can be bought more than once. Google handles payment and account data as an independent controller. The app receives only the product ID, purchase state, acknowledgement state and a purchase token, which it uses to acknowledge the Pro purchase or to mark a tip as consumed, never payment details. The unlocked Pro status is stored locally and queried again at Google Play regularly so that refunds take effect. The app does not store tips. The Google Play Billing library included in the app may transmit operational and diagnostic data to Google. Where we process purchase data necessary to complete or restore the purchase, the legal basis is Article 6(1)(b) GDPR."
       },
       "es": {
         "heading": "Compras a través de Google Play",
-        "body": "ConcreteCalc Pro desbloquea los proyectos y la exportación a PDF y es una compra única dentro de la aplicación, sin suscripción. Además, puedes dejar voluntariamente una propina en tres niveles; no desbloquea nada y se puede comprar varias veces. Google gestiona el pago y los datos de la cuenta como responsable independiente. La aplicación solo recibe el identificador del producto, el estado de la compra, el estado de confirmación y un token de compra con el que confirma la compra de Pro o marca la propina como consumida, nunca datos de pago. El estado Pro desbloqueado se guarda localmente y se vuelve a consultar en Google Play con regularidad para que también surtan efecto los reembolsos. La aplicación no guarda las propinas. La biblioteca Google Play Billing incluida en la aplicación puede transmitir a Google datos de funcionamiento y diagnóstico."
+        "body": "ConcreteCalc Pro desbloquea los proyectos y la exportación a PDF y es una compra única dentro de la aplicación, sin suscripción. Además, puedes dejar voluntariamente una propina en tres niveles; no desbloquea nada y se puede comprar varias veces. Google gestiona el pago y los datos de la cuenta como responsable independiente. La aplicación solo recibe el identificador del producto, el estado de la compra, el estado de confirmación y un token de compra con el que confirma la compra de Pro o marca la propina como consumida, nunca datos de pago. El estado Pro desbloqueado se guarda localmente y se vuelve a consultar en Google Play con regularidad para que también surtan efecto los reembolsos. La aplicación no guarda las propinas. La biblioteca Google Play Billing incluida en la aplicación puede transmitir a Google datos de funcionamiento y diagnóstico. Cuando tratamos datos de compra necesarios para tramitarla o restaurarla, la base jurídica es el artículo 6.1.b del RGPD."
       },
       "fr": {
         "heading": "Achats via Google Play",
-        "body": "ConcreteCalc Pro débloque les projets et l'export PDF et constitue un achat unique dans l'application, sans abonnement. Tu peux en outre laisser un pourboire facultatif à trois niveaux ; il ne débloque rien et peut être acheté plusieurs fois. Google gère le paiement et les données de compte en tant que responsable indépendant. L'application ne reçoit que l'identifiant du produit, l'état de l'achat, l'état de confirmation et un jeton d'achat servant à confirmer l'achat Pro ou à marquer le pourboire comme consommé, jamais de données de paiement. Le statut Pro débloqué est conservé localement et réinterrogé régulièrement auprès de Google Play afin que les remboursements prennent effet. L'application ne conserve pas les pourboires. La bibliothèque Google Play Billing intégrée à l'application peut transmettre à Google des données de fonctionnement et de diagnostic."
+        "body": "ConcreteCalc Pro débloque les projets et l'export PDF et constitue un achat unique dans l'application, sans abonnement. Tu peux en outre laisser un pourboire facultatif à trois niveaux ; il ne débloque rien et peut être acheté plusieurs fois. Google gère le paiement et les données de compte en tant que responsable indépendant. L'application ne reçoit que l'identifiant du produit, l'état de l'achat, l'état de confirmation et un jeton d'achat servant à confirmer l'achat Pro ou à marquer le pourboire comme consommé, jamais de données de paiement. Le statut Pro débloqué est conservé localement et réinterrogé régulièrement auprès de Google Play afin que les remboursements prennent effet. L'application ne conserve pas les pourboires. La bibliothèque Google Play Billing intégrée à l'application peut transmettre à Google des données de fonctionnement et de diagnostic. Lorsque nous traitons des données d’achat nécessaires pour effectuer ou restaurer l’achat, la base juridique est l’article 6, paragraphe 1, point b, du RGPD."
       },
       "it": {
         "heading": "Acquisti tramite Google Play",
-        "body": "ConcreteCalc Pro sblocca i progetti e l'esportazione PDF ed è un acquisto in-app una tantum, senza abbonamento. Inoltre puoi lasciare volontariamente una mancia in tre livelli; non sblocca nulla e può essere acquistata più volte. Google gestisce pagamento e dati dell'account come titolare autonomo. L'app riceve solo l'ID prodotto, lo stato dell'acquisto, lo stato di conferma e un token di acquisto con cui conferma l'acquisto Pro o segna la mancia come consumata, mai dati di pagamento. Lo stato Pro sbloccato viene salvato in locale e interrogato regolarmente presso Google Play, così che anche i rimborsi abbiano effetto. L'app non salva le mance. La libreria Google Play Billing inclusa nell'app può trasmettere a Google dati operativi e diagnostici."
+        "body": "ConcreteCalc Pro sblocca i progetti e l'esportazione PDF ed è un acquisto in-app una tantum, senza abbonamento. Inoltre puoi lasciare volontariamente una mancia in tre livelli; non sblocca nulla e può essere acquistata più volte. Google gestisce pagamento e dati dell'account come titolare autonomo. L'app riceve solo l'ID prodotto, lo stato dell'acquisto, lo stato di conferma e un token di acquisto con cui conferma l'acquisto Pro o segna la mancia come consumata, mai dati di pagamento. Lo stato Pro sbloccato viene salvato in locale e interrogato regolarmente presso Google Play, così che anche i rimborsi abbiano effetto. L'app non salva le mance. La libreria Google Play Billing inclusa nell'app può trasmettere a Google dati operativi e diagnostici. Quando trattiamo dati di acquisto necessari per completare o ripristinare l’acquisto, la base giuridica è l’art. 6, par. 1, lett. b, del GDPR."
       },
       "pt": {
         "heading": "Compras através do Google Play",
-        "body": "O ConcreteCalc Pro desbloqueia os projetos e a exportação PDF e é uma compra única na aplicação, sem subscrição. Além disso, podes deixar voluntariamente uma gorjeta em três níveis; não desbloqueia nada e pode ser comprada várias vezes. A Google trata o pagamento e os dados da conta como responsável autónomo. A aplicação recebe apenas o ID do produto, o estado da compra, o estado de confirmação e um token de compra com o qual confirma a compra Pro ou marca a gorjeta como consumida, nunca dados de pagamento. O estado Pro desbloqueado é guardado localmente e consultado regularmente no Google Play, para que os reembolsos também produzam efeito. A aplicação não guarda as gorjetas. A biblioteca Google Play Billing incluída na aplicação pode transmitir à Google dados operacionais e de diagnóstico."
+        "body": "O ConcreteCalc Pro desbloqueia os projetos e a exportação PDF e é uma compra única na aplicação, sem subscrição. Além disso, podes deixar voluntariamente uma gorjeta em três níveis; não desbloqueia nada e pode ser comprada várias vezes. A Google trata o pagamento e os dados da conta como responsável autónomo. A aplicação recebe apenas o ID do produto, o estado da compra, o estado de confirmação e um token de compra com o qual confirma a compra Pro ou marca a gorjeta como consumida, nunca dados de pagamento. O estado Pro desbloqueado é guardado localmente e consultado regularmente no Google Play, para que os reembolsos também produzam efeito. A aplicação não guarda as gorjetas. A biblioteca Google Play Billing incluída na aplicação pode transmitir à Google dados operacionais e de diagnóstico. Quando tratamos dados de compra necessários para efetuar ou restaurar a compra, a base jurídica é o artigo 6.º, n.º 1, alínea b), do RGPD."
       }
     },
     {
@@ -139,30 +139,31 @@
         "body": "A aplicação pode abrir a função de avaliação fornecida pelo Google Play, no máximo uma vez a cada 120 dias: depois de partilhares, guardares ou exportares um resultado em PDF, ou após vários cálculos. É o Google Play que decide se a janela aparece. A aplicação não lhe entrega dados introduzidos nem resultados. Para isso, são guardados localmente um contador e o momento do último pedido. «Avaliar a app» nas definições abre a página da aplicação no Google Play."
       }
     },
+    "play-review-purpose",
     {
       "de": {
         "heading": "Kontakt per E-Mail",
-        "body": "Tippst du im Datenschutz-Bildschirm auf „Datenschutzkontakt“, öffnet die App dein E-Mail-Programm. Gesendet wird nur, wenn du die E-Mail selbst abschickst; dann erhalten wir deine E-Mail-Adresse und den Inhalt deiner Nachricht, um sie zu beantworten."
+        "body": "Tippst du im Datenschutz-Bildschirm auf „Datenschutzkontakt“, öffnet die App dein E-Mail-Programm. Gesendet wird nur, wenn du die E-Mail selbst abschickst; dann erhalten wir deine E-Mail-Adresse und den Inhalt deiner Nachricht, um sie zu beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO bei vertragsbezogenen Anfragen und vorvertraglichen Maßnahmen auf deine Anfrage. Sonstige Anliegen bearbeiten wir auf Grundlage unseres berechtigten Interesses an ihrer Beantwortung (Art. 6 Abs. 1 lit. f DSGVO)."
       },
       "en": {
         "heading": "Contact by email",
-        "body": "If you tap “Privacy contact” on the privacy screen, the app opens your email program. Nothing is sent unless you send the email yourself; we then receive your email address and the content of your message in order to answer it."
+        "body": "If you tap “Privacy contact” on the privacy screen, the app opens your email program. Nothing is sent unless you send the email yourself; we then receive your email address and the content of your message in order to answer it. The legal basis is Article 6(1)(b) GDPR for contractual enquiries and pre-contractual steps at your request. For other enquiries, it is our legitimate interest in responding to them (Article 6(1)(f) GDPR)."
       },
       "es": {
         "heading": "Contacto por correo electrónico",
-        "body": "Si tocas «Contacto de privacidad» en la pantalla de privacidad, la aplicación abre tu programa de correo. Solo se envía si tú mandas el correo; entonces recibimos tu dirección y el contenido de tu mensaje para responderlo."
+        "body": "Si tocas «Contacto de privacidad» en la pantalla de privacidad, la aplicación abre tu programa de correo. Solo se envía si tú mandas el correo; entonces recibimos tu dirección y el contenido de tu mensaje para responderlo. La base jurídica es el artículo 6.1.b del RGPD para consultas relativas a un contrato y medidas precontractuales que solicites. Para otras consultas, es nuestro interés legítimo en responderlas (artículo 6.1.f del RGPD)."
       },
       "fr": {
         "heading": "Contact par e-mail",
-        "body": "Si tu touches « Contact pour la confidentialité » sur l'écran de confidentialité, l'application ouvre ton programme de messagerie. Rien n'est envoyé tant que tu n'envoies pas l'e-mail toi-même ; nous recevons alors ton adresse et le contenu de ton message pour y répondre."
+        "body": "Si tu touches « Contact pour la confidentialité » sur l'écran de confidentialité, l'application ouvre ton programme de messagerie. Rien n'est envoyé tant que tu n'envoies pas l'e-mail toi-même ; nous recevons alors ton adresse et le contenu de ton message pour y répondre. La base juridique est l’article 6, paragraphe 1, point b, du RGPD pour les demandes liées à un contrat et les démarches précontractuelles que tu demandes. Pour les autres demandes, c’est notre intérêt légitime à y répondre (article 6, paragraphe 1, point f, du RGPD)."
       },
       "it": {
         "heading": "Contatto via e-mail",
-        "body": "Se tocchi «Contatto privacy» nella schermata sulla privacy, l'app apre il tuo programma di posta. L'invio avviene solo se spedisci tu l'e-mail; in tal caso riceviamo il tuo indirizzo e il contenuto del messaggio per risponderti."
+        "body": "Se tocchi «Contatto privacy» nella schermata sulla privacy, l'app apre il tuo programma di posta. L'invio avviene solo se spedisci tu l'e-mail; in tal caso riceviamo il tuo indirizzo e il contenuto del messaggio per risponderti. La base giuridica è l’art. 6, par. 1, lett. b, del GDPR per le richieste contrattuali e le misure precontrattuali che richiedi. Per le altre richieste, è il nostro legittimo interesse a rispondere (art. 6, par. 1, lett. f, del GDPR)."
       },
       "pt": {
         "heading": "Contacto por e-mail",
-        "body": "Se tocares em «Contacto de privacidade» no ecrã de privacidade, a aplicação abre o teu programa de e-mail. Só é enviado se fores tu a enviar o e-mail; nesse caso, recebemos o teu endereço e o conteúdo da mensagem para te respondermos."
+        "body": "Se tocares em «Contacto de privacidade» no ecrã de privacidade, a aplicação abre o teu programa de e-mail. Só é enviado se fores tu a enviar o e-mail; nesse caso, recebemos o teu endereço e o conteúdo da mensagem para te respondermos. A base jurídica é o artigo 6.º, n.º 1, alínea b), do RGPD para pedidos contratuais e diligências pré-contratuais a teu pedido. Para outros pedidos, é o nosso interesse legítimo em responder (artigo 6.º, n.º 1, alínea f), do RGPD)."
       }
     },
     {

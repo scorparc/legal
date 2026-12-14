@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "ScootRules",
-  "stand": "11 December 2026",
+  "stand": "13 December 2026",
   "sections": [
     {
       "number": 1,
@@ -14,7 +14,7 @@
     {
       "number": 2,
       "heading": "Local settings and location search",
-      "body": "ScootRules stores the language, appearance, confirmation of the disclaimer, your travel list and travel checklist, the versions of the country rules you have already seen, and content and legal-text caches locally on the device. After location permission has been granted, the app may use Android system geocoding to turn an approximate location into a country. The app does not retain either the coordinates or the detected country. To turn it into a country, the system geocoder may transmit the approximate coordinates to Google. They are not sent to us."
+      "body": "ScootRules stores the language, appearance, confirmation of the disclaimer, your travel list and travel checklist, the versions of the country rules you have already seen, and content and legal-text caches locally on the device. To identify the country, the app provides the device’s geocoding service with the latitude and longitude of your approximate location. It uses the returned country code and, if available, the country name. To determine the country, the system geocoder may transmit the approximate coordinates to Google. The app does not retain the coordinates or result permanently or send them to us."
     },
     {
       "number": 3,
@@ -33,26 +33,31 @@
     },
     {
       "number": 6,
+      "heading": "Purpose of the review prompt",
+      "body": "Where we process personal data for the review prompt, our legal basis is our legitimate interest in obtaining voluntary feedback on the app (Article 6(1)(f) GDPR)."
+    },
+    {
+      "number": 7,
       "heading": "Requesting a country by email",
       "body": "If you tap “Request a country”, the app opens your email app with a pre-filled message to vardholt@gmail.com (country and app version). It is only sent if you send the email yourself. We then process your email address and the content to answer the request and to plan which countries to add (Art. 6(1)(f) GDPR) and delete both once they are no longer needed for this purpose."
     },
     {
-      "number": 7,
+      "number": 8,
       "heading": "Google Play: supporter purchase",
-      "body": "Via “Support ScootRules” you can voluntarily make a one-time in-app purchase through Google Play Billing. Google handles payment and processing and processes your payment and account data under its own privacy policy. We do not receive any payment data. The app only asks Google Play whether the purchase exists and stores this status locally on the device. All content remains free to use without a purchase."
+      "body": "Via “Support ScootRules” you can voluntarily make a one-time in-app purchase through Google Play Billing. Google handles payment and processing and processes your payment and account data under its own privacy policy. We do not receive any payment data. The app only asks Google Play whether the purchase exists and stores this status locally on the device. All content remains free to use without a purchase. Where we process purchase data necessary to complete or restore the purchase, the legal basis is Article 6(1)(b) GDPR."
     },
     {
-      "number": 8,
+      "number": 9,
       "heading": "Fetching and updating the legal texts",
       "body": "To keep the legal notice and privacy policy current, the app fetches the JSON versions only from raw.githubusercontent.com, normally at most once every 24 hours and stores them locally. After a failed attempt or on a manual refresh, it may fetch them earlier. This technically transmits your IP address to GitHub. No app content or usage profile is transmitted to us. Without an internet connection, the versions bundled with the app are shown. If you select “Open in browser”, the matching HTML version is opened through GitHub Pages in an external application. The fetch is based on our legitimate interest in keeping mandatory information current (Art. 6(1)(f) GDPR)."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Your rights",
-      "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. App data is generally stored locally under your control, so you can inspect, change or delete it there. Where external providers process data after you voluntarily open links, their privacy information applies."
+      "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. App data is generally stored locally under your control, so you can inspect, change or delete it there. You may withdraw your consent at any time with effect for the future. This does not affect the lawfulness of processing before withdrawal. You can contact us about processing for which we are responsible. An external provider’s privacy notice applies where that provider acts as a controller in its own right."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "Changes to this policy",
       "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available at the linked address."
     }

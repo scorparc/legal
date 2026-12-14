@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Privacy policy",
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "sections": [
     {
       "heading": "1. App and controller",
@@ -13,7 +13,7 @@
     },
     {
       "heading": "3. Premium and Google Play",
-      "body": "Optional Premium access is a one-time purchase through Google Play Billing. On startup, purchase or restoration, the app may contact Play to request product information and purchase entitlements and acknowledge purchases. Google processes purchase, account, device and connection data under its own terms. The app does not send your child profiles or ledger records to Google for these requests. We do not operate a payment or receipt-verification server and do not receive card details through the app. A signed purchase receipt and its signature are stored locally to retain verified Premium access offline. The receipt may include the product ID, package name, purchase time, order ID and purchase token. Refunds and revocations are recognised on the next successful Play query; the offline receipt has no fixed expiry. Google privacy policy: https://policies.google.com/privacy. Play purchase information: https://support.google.com/googleplay/."
+      "body": "Optional Premium access is a one-time purchase through Google Play Billing. On startup, purchase or restoration, the app may contact Play to request product information and purchase entitlements and acknowledge purchases. Google processes purchase, account, device and connection data under its own terms. The app does not send your child profiles or ledger records to Google for these requests. We do not operate a payment or receipt-verification server and do not receive card details through the app. A signed purchase receipt and its signature are stored locally to retain verified Premium access offline. The receipt may include the product ID, package name, purchase time, order ID and purchase token. Refunds and revocations are recognised on the next successful Play query; the offline receipt has no fixed expiry. Google privacy policy: https://policies.google.com/privacy. Play purchase information: https://support.google.com/googleplay/. Where we process purchase data necessary to complete or restore the purchase, the legal basis is Article 6(1)(b) GDPR."
     },
     {
       "heading": "4. Export and restoration",
@@ -29,7 +29,7 @@
     },
     {
       "heading": "7. Your rights",
-      "body": "Where the legal requirements apply and we process data about you, you have rights of access, rectification, erasure, restriction, portability and objection. You may withdraw any consent with effect for the future. Contact vardholt@gmail.com. We cannot access records stored solely on your device; use the editing, export and deletion features or Android's app settings for those records. You may complain to a data protection supervisory authority, particularly where you live, work or believe an infringement occurred. The authority responsible for the provider is the State Commissioner for Data Protection and Freedom of Information Baden-Württemberg: https://www.baden-wuerttemberg.datenschutz.de/."
+      "body": "Where the legal requirements apply and we process data about you, you have rights of access, rectification, erasure, restriction, portability and objection. You may withdraw your consent at any time. This does not affect the lawfulness of processing before withdrawal. Contact vardholt@gmail.com. We cannot access records stored solely on your device; use the editing, export and deletion features or Android's app settings for those records. You may complain to a data protection supervisory authority, particularly where you live, work or believe an infringement occurred. The authority responsible for the provider is the State Commissioner for Data Protection and Freedom of Information Baden-Württemberg: https://www.baden-wuerttemberg.datenschutz.de/."
     },
     {
       "heading": "8. Legal documents and changes",

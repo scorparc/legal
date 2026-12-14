@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "fr",
   "title": "Politique de confidentialité",
   "app": "PlakettenAlarm",
-  "stand": "11 décembre 2026",
+  "stand": "13 décembre 2026",
   "sections": [
     {
       "number": 1,
@@ -43,21 +43,26 @@
     },
     {
       "number": 8,
+      "heading": "Finalité de la demande d’évaluation",
+      "body": "Lorsque nous traitons des données personnelles pour demander une évaluation, nous nous fondons sur notre intérêt légitime à recevoir des avis volontaires sur l’application (article 6, paragraphe 1, point f, du RGPD)."
+    },
+    {
+      "number": 9,
       "heading": "Aucun outil d'analyse ni traceur publicitaire",
       "body": "L'application n'intègre aucun outil d'analyse ni SDK publicitaire et ne traite aucun identifiant publicitaire. Pour les liens d'affiliation, voir « Liens externes et identifiants partenaires »."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Suppression des données",
       "body": "Supprime les véhicules et photos de documents individuellement dans l'application. Supprime toutes les données locales en désinstallant l'application ou via l'effacement du stockage Android."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "Tes droits",
-      "body": "En vertu du RGPD, tu disposes notamment des droits d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition, ainsi que du droit d'introduire une réclamation auprès d'une autorité de contrôle. Les données de l'application sont généralement conservées localement sous ton contrôle ; tu peux donc les consulter, les modifier ou les supprimer. Lorsque des fournisseurs externes traitent des données après l'ouverture volontaire de liens, leurs informations de confidentialité s'appliquent."
+      "body": "En vertu du RGPD, tu disposes notamment des droits d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition, ainsi que du droit d'introduire une réclamation auprès d'une autorité de contrôle. Les données de l'application sont généralement conservées localement sous ton contrôle ; tu peux donc les consulter, les modifier ou les supprimer. Tu peux retirer ton consentement à tout moment pour l’avenir. Cela ne remet pas en cause la licéité du traitement effectué avant le retrait. Tu peux nous contacter pour les traitements dont nous sommes responsables. Lorsqu’un prestataire externe agit comme responsable du traitement à part entière, sa notice de confidentialité s’applique."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Modifications de cette politique",
       "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible à l'adresse indiquée."
     }

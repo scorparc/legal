@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Datenschutzerklärung",
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "sections": [
     {
       "heading": "1. App und Verantwortlicher",
@@ -13,7 +13,7 @@
     },
     {
       "heading": "3. Premium und Google Play",
-      "body": "Die optionale Premiumfreischaltung erfolgt als Einmalkauf über Google Play Billing. Die App kann beim Start und bei Kauf oder Wiederherstellung den Play-Dienst kontaktieren, um Produktinformationen und Kaufberechtigungen abzufragen sowie Käufe zu bestätigen. Dabei verarbeitet Google Kauf-, Konto-, Geräte- und Verbindungsdaten nach seinen eigenen Bestimmungen. Deine Kinder- und Buchungsdaten werden hierfür von der App nicht an Google übergeben. Wir betreiben keinen eigenen Zahlungs- oder Verifikationsserver und erhalten keine Kreditkartendaten über die App. Die App speichert einen signierten Kaufbeleg und seine Signatur lokal, um einen überprüften Premiumzugang auch ohne Internet zu erhalten. Der Beleg kann Produktkennung, Paketname, Kaufzeitpunkt, Bestellkennung und Kauftoken enthalten. Erstattungen und Widerrufe werden bei der nächsten erfolgreichen Play-Abfrage berücksichtigt; der Offlinebeleg hat keine feste Ablauffrist. Google-Datenschutzerklärung: https://policies.google.com/privacy. Informationen zum Play-Kauf: https://support.google.com/googleplay/."
+      "body": "Die optionale Premiumfreischaltung erfolgt als Einmalkauf über Google Play Billing. Die App kann beim Start und bei Kauf oder Wiederherstellung den Play-Dienst kontaktieren, um Produktinformationen und Kaufberechtigungen abzufragen sowie Käufe zu bestätigen. Dabei verarbeitet Google Kauf-, Konto-, Geräte- und Verbindungsdaten nach seinen eigenen Bestimmungen. Deine Kinder- und Buchungsdaten werden hierfür von der App nicht an Google übergeben. Wir betreiben keinen eigenen Zahlungs- oder Verifikationsserver und erhalten keine Kreditkartendaten über die App. Die App speichert einen signierten Kaufbeleg und seine Signatur lokal, um einen überprüften Premiumzugang auch ohne Internet zu erhalten. Der Beleg kann Produktkennung, Paketname, Kaufzeitpunkt, Bestellkennung und Kauftoken enthalten. Erstattungen und Widerrufe werden bei der nächsten erfolgreichen Play-Abfrage berücksichtigt; der Offlinebeleg hat keine feste Ablauffrist. Google-Datenschutzerklärung: https://policies.google.com/privacy. Informationen zum Play-Kauf: https://support.google.com/googleplay/. Soweit wir Kaufdaten verarbeiten, die für die Abwicklung oder Wiederherstellung des Kaufs erforderlich sind, beruht dies auf Art. 6 Abs. 1 lit. b DSGVO."
     },
     {
       "heading": "4. Export und Wiederherstellung",
@@ -29,7 +29,7 @@
     },
     {
       "heading": "7. Deine Rechte",
-      "body": "Soweit die gesetzlichen Voraussetzungen vorliegen und wir Daten über dich verarbeiten, hast du Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch. Eine erteilte Einwilligung kannst du für die Zukunft widerrufen. Wende dich an vardholt@gmail.com. Auf die ausschließlich auf deinem Gerät gespeicherten Daten haben wir keinen Zugriff; nutze hierfür die Bearbeitungs-, Export- und Löschfunktionen bzw. die Android-App-Einstellungen. Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren, insbesondere am Ort deines Aufenthalts, Arbeitsplatzes oder des vermuteten Verstoßes. Für den Anbieter zuständig ist der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg: https://www.baden-wuerttemberg.datenschutz.de/."
+      "body": "Soweit die gesetzlichen Voraussetzungen vorliegen und wir Daten über dich verarbeiten, hast du Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch. Du kannst eine erteilte Einwilligung jederzeit widerrufen. Die Rechtmäßigkeit der Verarbeitung bis zum Widerruf bleibt unberührt. Wende dich an vardholt@gmail.com. Auf die ausschließlich auf deinem Gerät gespeicherten Daten haben wir keinen Zugriff; nutze hierfür die Bearbeitungs-, Export- und Löschfunktionen bzw. die Android-App-Einstellungen. Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren, insbesondere am Ort deines Aufenthalts, Arbeitsplatzes oder des vermuteten Verstoßes. Für den Anbieter zuständig ist der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg: https://www.baden-wuerttemberg.datenschutz.de/."
     },
     {
       "heading": "8. Rechtstexte und Änderungen",

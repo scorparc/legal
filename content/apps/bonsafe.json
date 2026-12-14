@@ -3,34 +3,34 @@
   "kind": "app",
   "documents": {
     "de": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Datenschutzerklärung",
-      "stand": "11. Dezember 2026"
+      "stand": "13. Dezember 2026"
     },
     "en": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Privacy Policy",
-      "stand": "11 December 2026"
+      "stand": "13 December 2026"
     },
     "es": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Política de privacidad",
-      "stand": "11 de diciembre de 2026"
+      "stand": "13 de diciembre de 2026"
     },
     "fr": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Politique de confidentialité",
-      "stand": "11 décembre 2026"
+      "stand": "13 décembre 2026"
     },
     "it": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Informativa sulla privacy",
-      "stand": "11 dicembre 2026"
+      "stand": "13 dicembre 2026"
     },
     "pt": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Política de privacidade",
-      "stand": "11 de dezembro de 2026"
+      "stand": "13 de dezembro de 2026"
     }
   },
   "sections": [
@@ -66,79 +66,79 @@
     {
       "de": {
         "heading": "Optionales Google-Drive-Backup (Pro-Funktion)",
-        "body": "Wenn du die Backup-Funktion aktiv nutzt, werden deine Belege einschließlich Fotos als Sicherungsdatei in den versteckten, app-eigenen Bereich (\"appDataFolder\") deines Google-Drive-Kontos hochgeladen. Die Übertragung erfolgt verschlüsselt (TLS). Wir selbst erhalten keinen Zugriff. Google Ireland Limited verarbeitet Kontodaten als eigenständiger Verantwortlicher gemäß der Google-Datenschutzerklärung. Für die Anmeldung erhält die App deine E-Mail-Adresse zur Anzeige des verbundenen Kontos. Du kannst das Backup beenden, dich abmelden und die Sicherung löschen. Ist die Sicherung eingerichtet, aktualisiert die App sie beim Start automatisch, sobald die letzte Sicherung mehr als sieben Tage zurückliegt. Dabei wird stets dieselbe Datei überschrieben; ältere Stände werden nicht aufbewahrt."
+        "body": "Wenn du die Drive-Sicherung nutzt, überträgt die App eine Sicherungsdatei mit deinen App-Daten einschließlich Fotos verschlüsselt (TLS) in den app-eigenen Ordner (appDataFolder) deines Google Drive. Google Ireland Limited verarbeitet Kontodaten als eigenständiger Verantwortlicher gemäß der Google-Datenschutzerklärung. Die App zeigt die E-Mail-Adresse des verbundenen Google-Kontos an. Wir können die Sicherung nicht einsehen. Beim Start kann die App automatisch sichern, wenn lokale Daten vorhanden sind, ein Google-Konto verbunden ist und keine letzte Sicherung bekannt ist oder sie länger als sieben Tage zurückliegt. Dabei kann die App die vorhandene Sicherung ersetzen. Melde dich im Sicherungsbereich vom Google-Konto ab, um weitere automatische Uploads zu beenden. Die Datei in Google Drive bleibt dabei bestehen und lässt sich separat löschen. Soweit wir Daten verarbeiten, um die von dir eingerichtete Sicherung oder Wiederherstellung bereitzustellen, beruht dies auf Art. 6 Abs. 1 lit. b DSGVO."
       },
       "en": {
         "heading": "Optional Google Drive backup (Pro feature)",
-        "body": "If you actively use the backup feature, receipts including photos are uploaded as a backup file to the hidden app-specific appDataFolder of your Google Drive account. The transfer is encrypted (TLS). We have no access to the backup. Google Ireland Limited processes account data as an independent controller under Google's privacy policy. The app receives your email address to display the connected account. You can stop the backup, sign out and delete the backup. Once set up, the app refreshes the backup automatically on launch as soon as the last one is more than seven days old. It always overwrites the same file; older versions are not kept."
+        "body": "If you use Drive backup, the app transfers a backup file containing your app data, including photos, over an encrypted connection (TLS) to this app’s folder (appDataFolder) in your Google Drive. Google Ireland Limited processes account data as an independent controller under Google's privacy policy. The app displays the email address of the connected Google Account. We cannot access the backup. On startup, the app may back up automatically if local data exists, a Google Account is connected, and there is no known last backup or it is more than seven days old. The app may replace the existing backup. Sign out of the Google Account in the backup section to stop further automatic uploads. The file remains in Google Drive and can be deleted separately. Where we process data to provide the backup or restore feature you set up, the legal basis is Article 6(1)(b) GDPR."
       },
       "es": {
         "heading": "Copia opcional en Google Drive (función Pro)",
-        "body": "Si utilizas activamente la función de copia, los recibos, incluidas las fotos, se cargan como archivo de copia en el área oculta appDataFolder de tu cuenta de Google Drive. La transferencia está cifrada (TLS). No tenemos acceso a la copia. Google Ireland Limited trata los datos de la cuenta como responsable independiente según su política de privacidad. La aplicación recibe tu correo electrónico para mostrar la cuenta conectada. Puedes detener la copia, cerrar sesión y eliminarla. Una vez configurada, la aplicación actualiza la copia automáticamente al iniciarse cuando la última tiene más de siete días. Siempre se sobrescribe el mismo archivo; no se conservan versiones anteriores."
+        "body": "Si utilizas la copia en Drive, la app transfiere un archivo con los datos de la app, incluidas las fotos, mediante una conexión cifrada (TLS) a la carpeta de la app (appDataFolder) en tu Google Drive. Google Ireland Limited trata los datos de la cuenta como responsable independiente según la política de privacidad de Google. La app muestra el correo de la cuenta de Google vinculada. No podemos acceder a la copia. Al iniciarse, la app puede guardar una copia automáticamente si existen datos locales, hay una cuenta de Google vinculada y no se conoce la última copia o tiene más de siete días. La app puede reemplazar la copia existente. Cierra sesión en la cuenta de Google desde la sección de copias para detener futuras subidas automáticas. El archivo permanece en Google Drive y se puede eliminar por separado. Cuando tratamos datos para prestar el servicio de copia o restauración que has configurado, la base jurídica es el artículo 6.1.b del RGPD."
       },
       "fr": {
         "heading": "Sauvegarde Google Drive facultative (fonction Pro)",
-        "body": "Si tu utilises activement la sauvegarde, les tickets, photos comprises, sont téléversés sous forme de fichier dans la zone masquée appDataFolder de ton compte Google Drive. Le transfert est chiffré (TLS). Nous n'avons pas accès à la sauvegarde. Google Ireland Limited traite les données du compte en tant que responsable indépendant selon sa politique de confidentialité. L'application reçoit ton adresse e-mail pour afficher le compte connecté. Tu peux arrêter la sauvegarde, te déconnecter et la supprimer. Une fois configurée, l'application met à jour la sauvegarde automatiquement au démarrage dès que la dernière date de plus de sept jours. Le même fichier est toujours écrasé ; les versions antérieures ne sont pas conservées."
+        "body": "Si tu utilises la sauvegarde Drive, l’application transfère un fichier contenant les données de l’application, dont les photos, via une connexion chiffrée (TLS) vers le dossier de l’application (appDataFolder) dans ton Google Drive. Google Ireland Limited traite les données du compte en tant que responsable indépendant selon la politique de confidentialité de Google. L’application affiche l’adresse e-mail du compte Google connecté. Nous n’avons pas accès à la sauvegarde. Au démarrage, l’application peut effectuer une sauvegarde automatique si des données locales sont présentes, qu’un compte Google est connecté et que la dernière sauvegarde est inconnue ou date de plus de sept jours. Elle peut remplacer la sauvegarde existante. Déconnecte le compte Google dans la section de sauvegarde pour arrêter les prochains envois automatiques. Le fichier reste dans Google Drive et peut être supprimé séparément. Lorsque nous traitons des données pour fournir la fonction de sauvegarde ou de restauration que tu as configurée, la base juridique est l’article 6, paragraphe 1, point b, du RGPD."
       },
       "it": {
         "heading": "Backup Google Drive facoltativo (funzione Pro)",
-        "body": "Se utilizzi attivamente il backup, le ricevute, comprese le foto, vengono caricate come file nell'area nascosta appDataFolder del tuo account Google Drive. Il trasferimento è crittografato (TLS). Non abbiamo accesso al backup. Google Ireland Limited tratta i dati dell'account come titolare autonomo secondo la propria informativa. L'app riceve il tuo indirizzo e-mail per mostrare l'account collegato. Puoi interrompere il backup, disconnetterti ed eliminarlo. Una volta configurato, l'app aggiorna il backup automaticamente all'avvio quando l'ultimo risale a più di sette giorni fa. Viene sempre sovrascritto lo stesso file; le versioni precedenti non vengono conservate."
+        "body": "Se usi il backup su Drive, l’app trasferisce un file con i dati dell’app, incluse le foto, tramite connessione cifrata (TLS) nella cartella dell’app (appDataFolder) sul tuo Google Drive. Google Ireland Limited tratta i dati dell’account come titolare autonomo secondo l’informativa sulla privacy di Google. L’app mostra l’indirizzo e-mail dell’account Google collegato. Non possiamo accedere al backup. All’avvio, l’app può eseguire un backup automatico se ci sono dati locali, se è collegato un account Google e se l’ultimo backup è sconosciuto o risale a più di sette giorni prima. L’app può sostituire il backup esistente. Per interrompere i caricamenti automatici successivi, esci dall’account Google dalla sezione di backup. Il file rimane in Google Drive e può essere eliminato separatamente. Quando trattiamo dati per fornire la funzione di backup o ripristino che hai configurato, la base giuridica è l’art. 6, par. 1, lett. b, del GDPR."
       },
       "pt": {
         "heading": "Cópia opcional no Google Drive (função Pro)",
-        "body": "Se utilizares ativamente a função de cópia, os recibos, incluindo fotografias, são carregados como ficheiro para a área oculta appDataFolder da tua conta Google Drive. A transferência é cifrada (TLS). Não temos acesso à cópia. A Google Ireland Limited trata os dados da conta como responsável independente segundo a política de privacidade da Google. A aplicação recebe o teu e-mail para apresentar a conta ligada. Podes parar a cópia, terminar sessão e eliminá-la. Depois de configurada, a aplicação atualiza a cópia automaticamente ao iniciar quando a última tem mais de sete dias. É sempre substituído o mesmo ficheiro; versões anteriores não são guardadas."
+        "body": "Se usares a cópia de segurança no Drive, a aplicação transfere um ficheiro com os dados da aplicação, incluindo fotografias, através de uma ligação cifrada (TLS) para a pasta da aplicação (appDataFolder) no teu Google Drive. A Google Ireland Limited trata os dados da conta como responsável independente segundo a política de privacidade da Google. A aplicação mostra o e-mail da Conta Google associada. Não temos acesso à cópia. Ao iniciar, a aplicação pode fazer uma cópia automaticamente se houver dados locais, uma Conta Google associada e se a última cópia for desconhecida ou tiver mais de sete dias. A aplicação pode substituir a cópia existente. Termina a sessão da Conta Google na secção de cópias para impedir novos carregamentos automáticos. O ficheiro continua no Google Drive e pode ser eliminado separadamente. Quando tratamos dados para disponibilizar a cópia de segurança ou o restauro que configuraste, a base jurídica é o artigo 6.º, n.º 1, alínea b), do RGPD."
       }
     },
     {
       "de": {
         "heading": "Käufe über Google Play",
-        "body": "BonSafe Pro ist ein einmaliger In-App-Kauf. Google wickelt Zahlung und Kontodaten als eigenständiger Verantwortlicher ab. Wir erhalten keine Zahlungs- oder Identitätsdaten, sondern nur den Kaufstatus; die Freischaltung wird lokal gespeichert."
+        "body": "BonSafe Pro ist ein einmaliger In-App-Kauf. Google wickelt Zahlung und Kontodaten als eigenständiger Verantwortlicher ab. Wir erhalten keine Zahlungs- oder Identitätsdaten, sondern nur den Kaufstatus; die Freischaltung wird lokal gespeichert. Soweit wir Kaufdaten verarbeiten, die für die Abwicklung oder Wiederherstellung des Kaufs erforderlich sind, beruht dies auf Art. 6 Abs. 1 lit. b DSGVO."
       },
       "en": {
         "heading": "Purchases via Google Play",
-        "body": "BonSafe Pro is a one-time in-app purchase. Google handles payment and account data as an independent controller. We receive no payment or identity data, only the purchase status; the unlock is stored locally."
+        "body": "BonSafe Pro is a one-time in-app purchase. Google handles payment and account data as an independent controller. We receive no payment or identity data, only the purchase status; the unlock is stored locally. Where we process purchase data necessary to complete or restore the purchase, the legal basis is Article 6(1)(b) GDPR."
       },
       "es": {
         "heading": "Compras mediante Google Play",
-        "body": "BonSafe Pro es una compra única dentro de la aplicación. Google gestiona los datos de pago y de la cuenta como responsable independiente. Solo recibimos el estado de la compra; la activación se guarda localmente."
+        "body": "BonSafe Pro es una compra única dentro de la aplicación. Google gestiona los datos de pago y de la cuenta como responsable independiente. Solo recibimos el estado de la compra; la activación se guarda localmente. Cuando tratamos datos de compra necesarios para tramitarla o restaurarla, la base jurídica es el artículo 6.1.b del RGPD."
       },
       "fr": {
         "heading": "Achats via Google Play",
-        "body": "BonSafe Pro est un achat intégré unique. Google traite les données de paiement et du compte en tant que responsable indépendant. Nous ne recevons que le statut de l'achat ; l'activation est conservée en local."
+        "body": "BonSafe Pro est un achat intégré unique. Google traite les données de paiement et du compte en tant que responsable indépendant. Nous ne recevons que le statut de l'achat ; l'activation est conservée en local. Lorsque nous traitons des données d’achat nécessaires pour effectuer ou restaurer l’achat, la base juridique est l’article 6, paragraphe 1, point b, du RGPD."
       },
       "it": {
         "heading": "Acquisti tramite Google Play",
-        "body": "BonSafe Pro è un acquisto in-app una tantum. Google gestisce i dati di pagamento e dell'account come titolare autonomo. Riceviamo solo lo stato dell'acquisto; lo sblocco viene salvato localmente."
+        "body": "BonSafe Pro è un acquisto in-app una tantum. Google gestisce i dati di pagamento e dell'account come titolare autonomo. Riceviamo solo lo stato dell'acquisto; lo sblocco viene salvato localmente. Quando trattiamo dati di acquisto necessari per completare o ripristinare l’acquisto, la base giuridica è l’art. 6, par. 1, lett. b, del GDPR."
       },
       "pt": {
         "heading": "Compras através do Google Play",
-        "body": "BonSafe Pro é uma compra única na aplicação. A Google trata os dados de pagamento e da conta como responsável independente. Recebemos apenas o estado da compra; a ativação é guardada localmente."
+        "body": "BonSafe Pro é uma compra única na aplicação. A Google trata os dados de pagamento e da conta como responsável independente. Recebemos apenas o estado da compra; a ativação é guardada localmente. Quando tratamos dados de compra necessários para efetuar ou restaurar a compra, a base jurídica é o artigo 6.º, n.º 1, alínea b), do RGPD."
       }
     },
     {
       "de": {
         "heading": "Lokale Sicherung, Export und Teilen",
-        "body": "Sicherungsdateien und PDF-Exporte werden lokal erzeugt. Eine Weitergabe erfolgt nur, wenn du den System-Teilen-Dialog aktiv öffnest; du bestimmst den Empfänger. Der Kalender-Export erzeugt eine Datei mit Fristen, Händler und Artikelbezeichnung, die du selbst an eine Kalender-App weitergibst. Über „Feedback“ öffnet sich dein E-Mail-Programm; vorausgefüllt sind nur App-Version und Sprache. Wir erhalten, was du absendest, samt deiner E-Mail-Adresse, und nutzen es nur zur Bearbeitung deines Anliegens (Art. 6 Abs. 1 lit. f DSGVO)."
+        "body": "Sicherungsdateien und PDF-Exporte werden lokal erzeugt. Eine Weitergabe erfolgt nur, wenn du den System-Teilen-Dialog aktiv öffnest; du bestimmst den Empfänger. Der Kalender-Export erzeugt eine Datei mit Fristen, Händler und Artikelbezeichnung, die du selbst an eine Kalender-App weitergibst. Über „Feedback“ öffnet sich dein E-Mail-Programm; vorausgefüllt sind nur App-Version und Sprache. Wir erhalten, was du absendest, samt deiner E-Mail-Adresse, und nutzen es nur zur Bearbeitung deines Anliegens (Art. 6 Abs. 1 lit. f DSGVO). Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO bei vertragsbezogenen Anfragen und vorvertraglichen Maßnahmen auf deine Anfrage. Sonstige Anliegen bearbeiten wir auf Grundlage unseres berechtigten Interesses an ihrer Beantwortung (Art. 6 Abs. 1 lit. f DSGVO)."
       },
       "en": {
         "heading": "Local backup, export and sharing",
-        "body": "Backup files and PDF exports are created locally. They are shared only when you actively open the system share dialog; you choose the recipient. The calendar export creates a file with deadlines, retailer and item name, which you hand to a calendar app yourself. \"Feedback\" opens your email app; only the app version and language are filled in. We receive what you send, including your email address, and use it only to handle your request (Art. 6(1)(f) GDPR)."
+        "body": "Backup files and PDF exports are created locally. They are shared only when you actively open the system share dialog; you choose the recipient. The calendar export creates a file with deadlines, retailer and item name, which you hand to a calendar app yourself. \"Feedback\" opens your email app; only the app version and language are filled in. We receive what you send, including your email address, and use it only to handle your request (Art. 6(1)(f) GDPR). The legal basis is Article 6(1)(b) GDPR for contractual enquiries and pre-contractual steps at your request. For other enquiries, it is our legitimate interest in responding to them (Article 6(1)(f) GDPR)."
       },
       "es": {
         "heading": "Copia local, exportación y uso compartido",
-        "body": "Los archivos de copia y los PDF se crean localmente. Solo se comparten cuando abres activamente el diálogo del sistema; tú eliges el destinatario. La exportación al calendario crea un archivo con los plazos, el comercio y el artículo, que tú entregas a una aplicación de calendario. «Comentarios» abre tu aplicación de correo; solo se rellenan la versión de la aplicación y el idioma. Recibimos lo que envías, incluida tu dirección de correo, y lo usamos solo para atender tu consulta (art. 6.1.f RGPD)."
+        "body": "Los archivos de copia y los PDF se crean localmente. Solo se comparten cuando abres activamente el diálogo del sistema; tú eliges el destinatario. La exportación al calendario crea un archivo con los plazos, el comercio y el artículo, que tú entregas a una aplicación de calendario. «Comentarios» abre tu aplicación de correo; solo se rellenan la versión de la aplicación y el idioma. Recibimos lo que envías, incluida tu dirección de correo, y lo usamos solo para atender tu consulta (art. 6.1.f RGPD). La base jurídica es el artículo 6.1.b del RGPD para consultas relativas a un contrato y medidas precontractuales que solicites. Para otras consultas, es nuestro interés legítimo en responderlas (artículo 6.1.f del RGPD)."
       },
       "fr": {
         "heading": "Sauvegarde locale, export et partage",
-        "body": "Les fichiers de sauvegarde et les PDF sont créés en local. Ils ne sont partagés que lorsque tu ouvres activement la boîte de dialogue système ; tu choisis le destinataire. L'export vers le calendrier crée un fichier avec les délais, le commerçant et l'article, que tu transmets toi-même à une application de calendrier. « Commentaires » ouvre ton application e-mail ; seules la version de l'application et la langue sont préremplies. Nous recevons ce que tu envoies, y compris ton adresse e-mail, et l'utilisons uniquement pour traiter ta demande (art. 6, par. 1, point f, RGPD)."
+        "body": "Les fichiers de sauvegarde et les PDF sont créés en local. Ils ne sont partagés que lorsque tu ouvres activement la boîte de dialogue système ; tu choisis le destinataire. L'export vers le calendrier crée un fichier avec les délais, le commerçant et l'article, que tu transmets toi-même à une application de calendrier. « Commentaires » ouvre ton application e-mail ; seules la version de l'application et la langue sont préremplies. Nous recevons ce que tu envoies, y compris ton adresse e-mail, et l'utilisons uniquement pour traiter ta demande (art. 6, par. 1, point f, RGPD). La base juridique est l’article 6, paragraphe 1, point b, du RGPD pour les demandes liées à un contrat et les démarches précontractuelles que tu demandes. Pour les autres demandes, c’est notre intérêt légitime à y répondre (article 6, paragraphe 1, point f, du RGPD)."
       },
       "it": {
         "heading": "Backup locale, esportazione e condivisione",
-        "body": "I file di backup e i PDF vengono creati localmente. Vengono condivisi solo quando apri attivamente il dialogo di condivisione del sistema; scegli tu il destinatario. L'esportazione nel calendario crea un file con scadenze, esercente e articolo, che consegni tu a un'app di calendario. \"Feedback\" apre la tua app di posta; sono precompilate solo la versione dell'app e la lingua. Riceviamo ciò che invii, compreso il tuo indirizzo e-mail, e lo usiamo solo per gestire la tua richiesta (art. 6, par. 1, lett. f GDPR)."
+        "body": "I file di backup e i PDF vengono creati localmente. Vengono condivisi solo quando apri attivamente il dialogo di condivisione del sistema; scegli tu il destinatario. L'esportazione nel calendario crea un file con scadenze, esercente e articolo, che consegni tu a un'app di calendario. \"Feedback\" apre la tua app di posta; sono precompilate solo la versione dell'app e la lingua. Riceviamo ciò che invii, compreso il tuo indirizzo e-mail, e lo usiamo solo per gestire la tua richiesta (art. 6, par. 1, lett. f GDPR). La base giuridica è l’art. 6, par. 1, lett. b, del GDPR per le richieste contrattuali e le misure precontrattuali che richiedi. Per le altre richieste, è il nostro legittimo interesse a rispondere (art. 6, par. 1, lett. f, del GDPR)."
       },
       "pt": {
         "heading": "Cópia local, exportação e partilha",
-        "body": "Os ficheiros de cópia e os PDF são criados localmente. Só são partilhados quando abres ativamente o diálogo de partilha do sistema; escolhes o destinatário. A exportação para o calendário cria um ficheiro com os prazos, o comerciante e o artigo, que tu entregas a uma aplicação de calendário. \"Feedback\" abre a tua aplicação de e-mail; só são preenchidos a versão da aplicação e o idioma. Recebemos o que enviares, incluindo o teu endereço de e-mail, e usamo-lo apenas para tratar o teu pedido (art. 6.º, n.º 1, al. f) do RGPD)."
+        "body": "Os ficheiros de cópia e os PDF são criados localmente. Só são partilhados quando abres ativamente o diálogo de partilha do sistema; escolhes o destinatário. A exportação para o calendário cria um ficheiro com os prazos, o comerciante e o artigo, que tu entregas a uma aplicação de calendário. \"Feedback\" abre a tua aplicação de e-mail; só são preenchidos a versão da aplicação e o idioma. Recebemos o que enviares, incluindo o teu endereço de e-mail, e usamo-lo apenas para tratar o teu pedido (art. 6.º, n.º 1, al. f) do RGPD). A base jurídica é o artigo 6.º, n.º 1, alínea b), do RGPD para pedidos contratuais e diligências pré-contratuais a teu pedido. Para outros pedidos, é o nosso interesse legítimo em responder (artigo 6.º, n.º 1, alínea f), do RGPD)."
       }
     },
     {
@@ -193,6 +193,7 @@
         "body": "De vez em quando, a aplicação pede uma avaliação através da função In-App Review do Google Play. A Google apresenta-a e trata-a como responsável independente; a aplicação não fica a saber se nem como avaliaste."
       }
     },
+    "play-review-purpose",
     {
       "de": {
         "heading": "Datenlöschung",

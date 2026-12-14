@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "de",
   "title": "Datenschutzerklärung",
   "app": "PlakettenAlarm",
-  "stand": "11. Dezember 2026",
+  "stand": "13. Dezember 2026",
   "sections": [
     {
       "number": 1,
@@ -43,21 +43,26 @@
     },
     {
       "number": 8,
+      "heading": "Zweck der Bewertungsanfrage",
+      "body": "Soweit wir für die Bewertungsanfrage personenbezogene Daten verarbeiten, beruht dies auf unserem berechtigten Interesse an freiwilligen Rückmeldungen zur App (Art. 6 Abs. 1 lit. f DSGVO)."
+    },
+    {
+      "number": 9,
       "heading": "Keine Analyse- oder Werbe-Tracker",
       "body": "In der App sind keine Analyse-Tools und keine Werbe-SDKs eingebaut, und es werden keine Werbe-IDs verarbeitet. Zu Affiliate-Links siehe „Externe Links und Partner-Kennungen“."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Datenlöschung",
       "body": "Einzelne Fahrzeuge und Dokumentfotos kannst du in der App löschen. Alle lokalen Daten entfernst du durch Deinstallation oder über \"Speicher löschen\" in Android."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "Deine Rechte",
-      "body": "Du hast nach der DSGVO insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde. Da die App-Daten grundsätzlich lokal bei dir liegen, kannst du sie dort selbst einsehen, ändern oder löschen. Soweit externe Anbieter bei freiwillig geöffneten Links Daten verarbeiten, gelten deren Datenschutzhinweise."
+      "body": "Du hast nach der DSGVO insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde. Da die App-Daten grundsätzlich lokal bei dir liegen, kannst du sie dort selbst einsehen, ändern oder löschen. Eine erteilte Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen. Die Rechtmäßigkeit der Verarbeitung bis zum Widerruf bleibt unberührt. Für Verarbeitungen, für die wir verantwortlich sind, kannst du dich an uns wenden. Für Verarbeitungen in eigener Verantwortung eines externen Anbieters gelten dessen Datenschutzhinweise."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Änderungen dieser Erklärung",
       "body": "Diese Datenschutzerklärung wird bei Änderungen der App, der eingesetzten Dienste oder der Datenverarbeitung angepasst. Die jeweils aktuelle Fassung ist unter der verlinkten Adresse abrufbar."
     }

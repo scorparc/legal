@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "it",
   "title": "Informativa sulla privacy",
   "app": "FamilyBash",
-  "stand": "11 dicembre 2026",
+  "stand": "13 dicembre 2026",
   "sections": [
     {
       "number": 1,
@@ -29,7 +29,7 @@
     {
       "number": 5,
       "heading": "Acquisti tramite Google Play",
-      "body": "FamilyBash Pro è un acquisto in-app una tantum. Google Play tratta i dati di acquisto, di pagamento e dell'account. L'app utilizza solo lo stato dell'acquisto e lo salva sul dispositivo; non riceviamo dati di pagamento."
+      "body": "FamilyBash Pro è un acquisto in-app una tantum. Google Play tratta i dati di acquisto, di pagamento e dell'account. L'app utilizza solo lo stato dell'acquisto e lo salva sul dispositivo; non riceviamo dati di pagamento. Quando trattiamo dati di acquisto necessari per completare o ripristinare l’acquisto, la base giuridica è l’art. 6, par. 1, lett. b, del GDPR."
     },
     {
       "number": 6,
@@ -43,21 +43,26 @@
     },
     {
       "number": 8,
+      "heading": "Finalità della richiesta di valutazione",
+      "body": "Quando trattiamo dati personali per chiedere una valutazione, ci basiamo sul nostro legittimo interesse a ricevere pareri volontari sull’app (art. 6, par. 1, lett. f, del GDPR)."
+    },
+    {
+      "number": 9,
       "heading": "Bambini e genitori",
       "body": "FamilyBash non contiene pubblicità, tracciamento, analisi né account. I nomi dei giocatori e le fasce d'età dei bambini restano sul dispositivo. Lo lasciano solo se una persona ammessa dopo la domanda sull'età usa il backup facoltativo su Google Drive, oppure se qualcuno esporta un file di backup e lo condivide. L'accesso a Google è bloccato dopo una risposta non sufficiente. I genitori possono contattarci per domande all'indirizzo vardholt@gmail.com; possono cancellare da soli i dati sul dispositivo svuotando la memoria dell'app in Android o disinstallandola."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Recupero e aggiornamento dei testi legali",
       "body": "Per mantenere aggiornati le note legali e l'informativa sulla privacy, l'app recupera i testi legali pubblici da raw.githubusercontent.com (GitHub) di norma al massimo una volta ogni 24 ore, senza che tu debba fare nulla; prima dopo un tentativo non riuscito. Tecnicamente ciò trasmette il tuo indirizzo IP a GitHub. A noi non vengono trasmessi contenuti dell'app né profili di utilizzo. Senza connessione Internet vengono mostrate le versioni incluse nell'app. Il recupero si basa sul nostro legittimo interesse a mantenere aggiornate le informazioni obbligatorie (art. 6, par. 1, lett. f GDPR)."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "I tuoi diritti",
-      "body": "Ai sensi del GDPR hai in particolare diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità e opposizione, nonché il diritto di proporre reclamo a un'autorità di controllo. I dati dell'app sono generalmente conservati localmente sotto il tuo controllo, quindi puoi consultarli, modificarli o eliminarli lì. Per i dati di un account Google utilizzato volontariamente, il referente competente è Google."
+      "body": "Ai sensi del GDPR hai in particolare diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità e opposizione, nonché il diritto di proporre reclamo a un'autorità di controllo. I dati dell'app sono generalmente conservati localmente sotto il tuo controllo, quindi puoi consultarli, modificarli o eliminarli lì. Puoi revocare il consenso in qualsiasi momento con effetto per il futuro. La revoca non pregiudica la liceità del trattamento precedente. Puoi contattarci per i trattamenti di cui siamo responsabili. Quando un fornitore esterno agisce come titolare autonomo, si applica la sua informativa sulla privacy."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Modifiche alla presente informativa",
       "body": "La presente informativa viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione attuale è disponibile all'indirizzo indicato."
     }

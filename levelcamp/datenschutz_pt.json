@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "pt",
   "title": "Política de privacidade",
   "app": "LevelCamp",
-  "stand": "11 de dezembro de 2026",
+  "stand": "13 de dezembro de 2026",
   "sections": [
     {
       "number": 1,
@@ -44,7 +44,7 @@
     {
       "number": 8,
       "heading": "Os teus direitos",
-      "body": "Nos termos do RGPD tens, em particular, direito de acesso, retificação, apagamento, limitação do tratamento, portabilidade e oposição, bem como o direito de apresentar uma reclamação junto de uma autoridade de controlo. Como os dados da aplicação são guardados localmente sob o teu controlo, podes consultá-los, alterá-los ou eliminá-los aí. Para os dados de compra tratados pela Google, o interlocutor competente é a Google."
+      "body": "Nos termos do RGPD tens, em particular, direito de acesso, retificação, apagamento, limitação do tratamento, portabilidade e oposição, bem como o direito de apresentar uma reclamação junto de uma autoridade de controlo. Como os dados da aplicação são guardados localmente sob o teu controlo, podes consultá-los, alterá-los ou eliminá-los aí. Podes retirar o teu consentimento a qualquer momento, com efeitos para o futuro. A retirada não afeta a licitude do tratamento anterior. Podes contactar-nos sobre os tratamentos pelos quais somos responsáveis. Quando um fornecedor externo atua como responsável autónomo, aplica-se o seu aviso de privacidade."
     },
     {
       "number": 9,

@@ -3,34 +3,34 @@
   "kind": "app",
   "documents": {
     "de": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Datenschutzerklärung",
-      "stand": "11. Dezember 2026"
+      "stand": "13. Dezember 2026"
     },
     "en": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Privacy Policy",
-      "stand": "11 December 2026"
+      "stand": "13 December 2026"
     },
     "es": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Política de privacidad",
-      "stand": "11 de diciembre de 2026"
+      "stand": "13 de diciembre de 2026"
     },
     "fr": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Politique de confidentialité",
-      "stand": "11 décembre 2026"
+      "stand": "13 décembre 2026"
     },
     "it": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Informativa sulla privacy",
-      "stand": "11 dicembre 2026"
+      "stand": "13 dicembre 2026"
     },
     "pt": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Política de privacidade",
-      "stand": "11 de dezembro de 2026"
+      "stand": "13 de dezembro de 2026"
     }
   },
   "sections": [

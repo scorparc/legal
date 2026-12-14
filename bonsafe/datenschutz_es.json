@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "es",
   "title": "Política de privacidad",
   "app": "BonSafe",
-  "stand": "11 de diciembre de 2026",
+  "stand": "13 de diciembre de 2026",
   "sections": [
     {
       "number": 1,
@@ -29,17 +29,17 @@
     {
       "number": 5,
       "heading": "Copia opcional en Google Drive (función Pro)",
-      "body": "Si utilizas activamente la función de copia, los recibos, incluidas las fotos, se cargan como archivo de copia en el área oculta appDataFolder de tu cuenta de Google Drive. La transferencia está cifrada (TLS). No tenemos acceso a la copia. Google Ireland Limited trata los datos de la cuenta como responsable independiente según su política de privacidad. La aplicación recibe tu correo electrónico para mostrar la cuenta conectada. Puedes detener la copia, cerrar sesión y eliminarla. Una vez configurada, la aplicación actualiza la copia automáticamente al iniciarse cuando la última tiene más de siete días. Siempre se sobrescribe el mismo archivo; no se conservan versiones anteriores."
+      "body": "Si utilizas la copia en Drive, la app transfiere un archivo con los datos de la app, incluidas las fotos, mediante una conexión cifrada (TLS) a la carpeta de la app (appDataFolder) en tu Google Drive. Google Ireland Limited trata los datos de la cuenta como responsable independiente según la política de privacidad de Google. La app muestra el correo de la cuenta de Google vinculada. No podemos acceder a la copia. Al iniciarse, la app puede guardar una copia automáticamente si existen datos locales, hay una cuenta de Google vinculada y no se conoce la última copia o tiene más de siete días. La app puede reemplazar la copia existente. Cierra sesión en la cuenta de Google desde la sección de copias para detener futuras subidas automáticas. El archivo permanece en Google Drive y se puede eliminar por separado. Cuando tratamos datos para prestar el servicio de copia o restauración que has configurado, la base jurídica es el artículo 6.1.b del RGPD."
     },
     {
       "number": 6,
       "heading": "Compras mediante Google Play",
-      "body": "BonSafe Pro es una compra única dentro de la aplicación. Google gestiona los datos de pago y de la cuenta como responsable independiente. Solo recibimos el estado de la compra; la activación se guarda localmente."
+      "body": "BonSafe Pro es una compra única dentro de la aplicación. Google gestiona los datos de pago y de la cuenta como responsable independiente. Solo recibimos el estado de la compra; la activación se guarda localmente. Cuando tratamos datos de compra necesarios para tramitarla o restaurarla, la base jurídica es el artículo 6.1.b del RGPD."
     },
     {
       "number": 7,
       "heading": "Copia local, exportación y uso compartido",
-      "body": "Los archivos de copia y los PDF se crean localmente. Solo se comparten cuando abres activamente el diálogo del sistema; tú eliges el destinatario. La exportación al calendario crea un archivo con los plazos, el comercio y el artículo, que tú entregas a una aplicación de calendario. «Comentarios» abre tu aplicación de correo; solo se rellenan la versión de la aplicación y el idioma. Recibimos lo que envías, incluida tu dirección de correo, y lo usamos solo para atender tu consulta (art. 6.1.f RGPD)."
+      "body": "Los archivos de copia y los PDF se crean localmente. Solo se comparten cuando abres activamente el diálogo del sistema; tú eliges el destinatario. La exportación al calendario crea un archivo con los plazos, el comercio y el artículo, que tú entregas a una aplicación de calendario. «Comentarios» abre tu aplicación de correo; solo se rellenan la versión de la aplicación y el idioma. Recibimos lo que envías, incluida tu dirección de correo, y lo usamos solo para atender tu consulta (art. 6.1.f RGPD). La base jurídica es el artículo 6.1.b del RGPD para consultas relativas a un contrato y medidas precontractuales que solicites. Para otras consultas, es nuestro interés legítimo en responderlas (artículo 6.1.f del RGPD)."
     },
     {
       "number": 8,
@@ -53,26 +53,31 @@
     },
     {
       "number": 10,
+      "heading": "Finalidad de la solicitud de valoración",
+      "body": "Cuando tratamos datos personales para solicitar una valoración, nos basamos en nuestro interés legítimo en recibir opiniones voluntarias sobre la app (artículo 6.1.f del RGPD)."
+    },
+    {
+      "number": 11,
       "heading": "Eliminación de datos",
       "body": "Puedes eliminar recibos individuales en la aplicación. Elimina todos los datos locales desinstalando la aplicación o usando la opción de borrar almacenamiento de Android. Elimina la copia de Drive en la aplicación o en tu cuenta de Google, en Google Drive → Ajustes → Gestionar aplicaciones → BonSafe. Los recibos eliminados van primero a la papelera y se pueden restaurar durante 30 días; después se borran definitivamente del dispositivo junto con sus fotos. También puedes eliminarlos de forma definitiva desde la papelera."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Referencias a otras aplicaciones",
       "body": "En los ajustes puede aparecer una sección \"Más aplicaciones\". La lista utilizada se descarga junto con los textos legales desde el mismo repositorio público, normalmente como máximo una vez cada 24 horas (antes, tras un intento fallido); se aplica la misma indicación sobre tu dirección IP que en la descarga de los textos legales. No se transmite ningún dato sobre ti ni sobre tus recibos, y la lista no está personalizada. Si abres una entrada, se inicia Google Play Store, del que Google es responsable de forma independiente. La base jurídica es nuestro interés legítimo en informar sobre nuestras propias aplicaciones (art. 6(1)(f) RGPD)."
     },
     {
-      "number": 12,
+      "number": 13,
       "heading": "Consulta y actualización de los textos legales",
       "body": "Para mantener actualizado el aviso legal y la política de privacidad, la aplicación descarga las versiones JSON únicamente de raw.githubusercontent.com, normalmente como máximo una vez cada 24 horas y las guarda localmente. Tras un intento fallido o una actualización manual, la descarga puede producirse antes. Esto transmite técnicamente tu dirección IP a GitHub. No nos envías contenido de la aplicación ni un perfil de uso. Sin conexión a Internet se muestran las versiones incluidas en la aplicación. Si seleccionas «Abrir en el navegador», la versión HTML correspondiente se abre mediante GitHub Pages en una aplicación externa. La consulta se basa en nuestro interés legítimo por mantener actualizada la información obligatoria (art. 6, apdo. 1, letra f del RGPD)."
     },
     {
-      "number": 13,
+      "number": 14,
       "heading": "Tus derechos",
-      "body": "Conforme al RGPD tienes, en particular, derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición, así como derecho a presentar una reclamación ante una autoridad de control. Los datos de la aplicación se guardan normalmente de forma local bajo tu control, por lo que puedes consultarlos, modificarlos o eliminarlos allí. Para los datos de una cuenta de Google utilizada voluntariamente, el contacto competente es Google."
+      "body": "Conforme al RGPD tienes, en particular, derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición, así como derecho a presentar una reclamación ante una autoridad de control. Los datos de la aplicación se guardan normalmente de forma local bajo tu control, por lo que puedes consultarlos, modificarlos o eliminarlos allí. Puedes retirar tu consentimiento en cualquier momento con efectos para el futuro. Esto no afecta a la licitud del tratamiento anterior a la retirada. Puedes dirigirte a nosotros por los tratamientos de los que somos responsables. Cuando un proveedor externo actúa como responsable por cuenta propia, se aplica su información de privacidad."
     },
     {
-      "number": 14,
+      "number": 15,
       "heading": "Cambios de esta política",
       "body": "Esta política se actualizará cuando cambien la aplicación, los servicios utilizados o el tratamiento de datos. La versión actual está disponible en la dirección enlazada."
     }

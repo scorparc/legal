@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "it",
   "title": "Informativa sulla privacy",
   "app": "PlakettenAlarm",
-  "stand": "11 dicembre 2026",
+  "stand": "13 dicembre 2026",
   "sections": [
     {
       "number": 1,
@@ -43,21 +43,26 @@
     },
     {
       "number": 8,
+      "heading": "Finalità della richiesta di valutazione",
+      "body": "Quando trattiamo dati personali per chiedere una valutazione, ci basiamo sul nostro legittimo interesse a ricevere pareri volontari sull’app (art. 6, par. 1, lett. f, del GDPR)."
+    },
+    {
+      "number": 9,
       "heading": "Nessuna analisi o pubblicità tracciante",
       "body": "L'app non contiene strumenti di analisi né SDK pubblicitari e non tratta identificativi pubblicitari. Per i link di affiliazione, vedi «Link esterni e identificativi dei partner»."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Cancellazione dei dati",
       "body": "Elimina singolarmente veicoli e foto dei documenti nell'app. Rimuovi tutti i dati locali disinstallando l'app o usando l'opzione per cancellare lo spazio di archiviazione di Android."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "I tuoi diritti",
-      "body": "Ai sensi del GDPR hai in particolare diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità e opposizione, nonché il diritto di proporre reclamo a un'autorità di controllo. I dati dell'app sono generalmente conservati localmente sotto il tuo controllo, quindi puoi consultarli, modificarli o eliminarli lì. Se fornitori esterni trattano dati dopo l'apertura volontaria di link, si applicano le loro informazioni sulla privacy."
+      "body": "Ai sensi del GDPR hai in particolare diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità e opposizione, nonché il diritto di proporre reclamo a un'autorità di controllo. I dati dell'app sono generalmente conservati localmente sotto il tuo controllo, quindi puoi consultarli, modificarli o eliminarli lì. Puoi revocare il consenso in qualsiasi momento con effetto per il futuro. La revoca non pregiudica la liceità del trattamento precedente. Puoi contattarci per i trattamenti di cui siamo responsabili. Quando un fornitore esterno agisce come titolare autonomo, si applica la sua informativa sulla privacy."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Modifiche alla presente informativa",
       "body": "La presente informativa viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione attuale è disponibile all'indirizzo indicato."
     }

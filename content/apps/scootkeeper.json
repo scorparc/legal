@@ -3,34 +3,34 @@
   "kind": "app",
   "documents": {
     "de": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Datenschutzerklärung",
-      "stand": "11. Dezember 2026"
+      "stand": "13. Dezember 2026"
     },
     "en": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Privacy Policy",
-      "stand": "11 December 2026"
+      "stand": "13 December 2026"
     },
     "es": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Política de privacidad",
-      "stand": "11 de diciembre de 2026"
+      "stand": "13 de diciembre de 2026"
     },
     "fr": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Politique de confidentialité",
-      "stand": "11 décembre 2026"
+      "stand": "13 décembre 2026"
     },
     "it": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Informativa sulla privacy",
-      "stand": "11 dicembre 2026"
+      "stand": "13 dicembre 2026"
     },
     "pt": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Política de privacidade",
-      "stand": "11 de dezembro de 2026"
+      "stand": "13 de dezembro de 2026"
     }
   },
   "sections": [
@@ -66,27 +66,27 @@
     {
       "de": {
         "heading": "Optionales Google-Drive-Backup (Pro-Funktion)",
-        "body": "Wenn du die Backup-Funktion aktiv nutzt, werden deine App-Daten einschließlich Fotos als Sicherungsdatei in den versteckten, app-eigenen Bereich (\"appDataFolder\") deines Google-Drive-Kontos hochgeladen. Die Übertragung erfolgt verschlüsselt (TLS). Wir erhalten keinen Zugriff auf die Sicherung. Google Ireland Limited verarbeitet Kontodaten als eigenständiger Verantwortlicher. Für die Anmeldung nutzt du Google Sign-In; deine Google-E-Mail-Adresse wird nur zur Anzeige des verbundenen Kontos verwendet. Ist das Backup eingerichtet, aktualisiert die App es beim Start automatisch, sobald das letzte älter als sieben Tage ist. Du kannst das Backup beenden und dich abmelden."
+        "body": "Wenn du die Drive-Sicherung nutzt, überträgt die App eine Sicherungsdatei mit deinen App-Daten einschließlich Fotos verschlüsselt (TLS) in den app-eigenen Ordner (appDataFolder) deines Google Drive. Google Ireland Limited verarbeitet Kontodaten als eigenständiger Verantwortlicher gemäß der Google-Datenschutzerklärung. Die App zeigt die E-Mail-Adresse des verbundenen Google-Kontos an. Wir können die Sicherung nicht einsehen. Beim Start kann die App automatisch sichern, wenn lokale Daten vorhanden sind, ein Google-Konto verbunden ist und keine letzte Sicherung bekannt ist oder sie länger als sieben Tage zurückliegt. Dabei kann die App die vorhandene Sicherung ersetzen. Melde dich im Sicherungsbereich vom Google-Konto ab, um weitere automatische Uploads zu beenden. Die Datei in Google Drive bleibt dabei bestehen und lässt sich separat löschen. Die automatische Sicherung setzt außerdem die Freischaltung der Cloud-Sicherung voraus. Soweit wir Daten verarbeiten, um die von dir eingerichtete Sicherung oder Wiederherstellung bereitzustellen, beruht dies auf Art. 6 Abs. 1 lit. b DSGVO."
       },
       "en": {
         "heading": "Optional Google Drive backup (Pro feature)",
-        "body": "If you actively use the backup feature, app data including photos is uploaded as a backup file to the hidden app-specific appDataFolder of your Google Drive account. The transfer is encrypted (TLS). We have no access to the backup. Google Ireland Limited processes account data as an independent controller. You sign in with Google Sign-In; your Google email address is used only to display the connected account. Once set up, the app refreshes the backup automatically on launch as soon as the last one is more than seven days old. You can stop the backup and sign out."
+        "body": "If you use Drive backup, the app transfers a backup file containing your app data, including photos, over an encrypted connection (TLS) to this app’s folder (appDataFolder) in your Google Drive. Google Ireland Limited processes account data as an independent controller under Google's privacy policy. The app displays the email address of the connected Google Account. We cannot access the backup. On startup, the app may back up automatically if local data exists, a Google Account is connected, and there is no known last backup or it is more than seven days old. The app may replace the existing backup. Sign out of the Google Account in the backup section to stop further automatic uploads. The file remains in Google Drive and can be deleted separately. Automatic backup also requires the cloud backup feature to be unlocked. Where we process data to provide the backup or restore feature you set up, the legal basis is Article 6(1)(b) GDPR."
       },
       "es": {
         "heading": "Copia opcional en Google Drive (función Pro)",
-        "body": "Si utilizas activamente la copia, los datos de la aplicación, incluidas las fotos, se cargan como archivo en el área oculta appDataFolder de tu cuenta de Google Drive. La transferencia está cifrada (TLS). No tenemos acceso a la copia. Google Ireland Limited trata los datos de la cuenta como responsable independiente. Inicias sesión con Google Sign-In; tu dirección de correo de Google se usa solo para mostrar la cuenta conectada. Una vez configurada, la aplicación actualiza la copia automáticamente al iniciarse cuando la última tiene más de siete días. Puedes detener la copia y cerrar sesión."
+        "body": "Si utilizas la copia en Drive, la app transfiere un archivo con los datos de la app, incluidas las fotos, mediante una conexión cifrada (TLS) a la carpeta de la app (appDataFolder) en tu Google Drive. Google Ireland Limited trata los datos de la cuenta como responsable independiente según la política de privacidad de Google. La app muestra el correo de la cuenta de Google vinculada. No podemos acceder a la copia. Al iniciarse, la app puede guardar una copia automáticamente si existen datos locales, hay una cuenta de Google vinculada y no se conoce la última copia o tiene más de siete días. La app puede reemplazar la copia existente. Cierra sesión en la cuenta de Google desde la sección de copias para detener futuras subidas automáticas. El archivo permanece en Google Drive y se puede eliminar por separado. La copia automática requiere también que esté activada la función de copia en la nube. Cuando tratamos datos para prestar el servicio de copia o restauración que has configurado, la base jurídica es el artículo 6.1.b del RGPD."
       },
       "fr": {
         "heading": "Sauvegarde Google Drive facultative (fonction Pro)",
-        "body": "Si tu utilises activement la sauvegarde, les données de l'application, photos comprises, sont téléversées dans la zone masquée appDataFolder de ton compte Google Drive. Le transfert est chiffré (TLS). Nous n'avons pas accès à la sauvegarde. Google Ireland Limited traite les données du compte en tant que responsable indépendant. Tu te connectes avec Google Sign-In ; ton adresse e-mail Google sert uniquement à afficher le compte connecté. Une fois configurée, l'application met à jour la sauvegarde automatiquement au démarrage dès que la dernière date de plus de sept jours. Tu peux arrêter la sauvegarde et te déconnecter."
+        "body": "Si tu utilises la sauvegarde Drive, l’application transfère un fichier contenant les données de l’application, dont les photos, via une connexion chiffrée (TLS) vers le dossier de l’application (appDataFolder) dans ton Google Drive. Google Ireland Limited traite les données du compte en tant que responsable indépendant selon la politique de confidentialité de Google. L’application affiche l’adresse e-mail du compte Google connecté. Nous n’avons pas accès à la sauvegarde. Au démarrage, l’application peut effectuer une sauvegarde automatique si des données locales sont présentes, qu’un compte Google est connecté et que la dernière sauvegarde est inconnue ou date de plus de sept jours. Elle peut remplacer la sauvegarde existante. Déconnecte le compte Google dans la section de sauvegarde pour arrêter les prochains envois automatiques. Le fichier reste dans Google Drive et peut être supprimé séparément. La sauvegarde automatique nécessite aussi le déblocage de la fonction de sauvegarde dans le cloud. Lorsque nous traitons des données pour fournir la fonction de sauvegarde ou de restauration que tu as configurée, la base juridique est l’article 6, paragraphe 1, point b, du RGPD."
       },
       "it": {
         "heading": "Backup Google Drive facoltativo (funzione Pro)",
-        "body": "Se utilizzi attivamente il backup, i dati dell'app, comprese le foto, vengono caricati nell'area nascosta appDataFolder del tuo account Google Drive. Il trasferimento è crittografato (TLS). Non abbiamo accesso al backup. Google Ireland Limited tratta i dati dell'account come titolare autonomo. Accedi con Google Sign-In; il tuo indirizzo email Google viene usato solo per mostrare l'account collegato. Una volta configurato, l'app aggiorna il backup automaticamente all'avvio quando l'ultimo risale a più di sette giorni fa. Puoi interrompere il backup e disconnetterti."
+        "body": "Se usi il backup su Drive, l’app trasferisce un file con i dati dell’app, incluse le foto, tramite connessione cifrata (TLS) nella cartella dell’app (appDataFolder) sul tuo Google Drive. Google Ireland Limited tratta i dati dell’account come titolare autonomo secondo l’informativa sulla privacy di Google. L’app mostra l’indirizzo e-mail dell’account Google collegato. Non possiamo accedere al backup. All’avvio, l’app può eseguire un backup automatico se ci sono dati locali, se è collegato un account Google e se l’ultimo backup è sconosciuto o risale a più di sette giorni prima. L’app può sostituire il backup esistente. Per interrompere i caricamenti automatici successivi, esci dall’account Google dalla sezione di backup. Il file rimane in Google Drive e può essere eliminato separatamente. Il backup automatico richiede anche lo sblocco della funzione di backup nel cloud. Quando trattiamo dati per fornire la funzione di backup o ripristino che hai configurato, la base giuridica è l’art. 6, par. 1, lett. b, del GDPR."
       },
       "pt": {
         "heading": "Cópia opcional no Google Drive (função Pro)",
-        "body": "Se utilizares ativamente a cópia, os dados da aplicação, incluindo fotografias, são carregados para a área oculta appDataFolder da tua conta Google Drive. A transferência é cifrada (TLS). Não temos acesso à cópia. A Google Ireland Limited trata os dados da conta como responsável independente. Inicias sessão com o Google Sign-In; o teu endereço de email Google é usado apenas para mostrar a conta associada. Depois de configurada, a aplicação atualiza a cópia automaticamente ao iniciar, assim que a última tiver mais de sete dias. Podes parar a cópia e terminar sessão."
+        "body": "Se usares a cópia de segurança no Drive, a aplicação transfere um ficheiro com os dados da aplicação, incluindo fotografias, através de uma ligação cifrada (TLS) para a pasta da aplicação (appDataFolder) no teu Google Drive. A Google Ireland Limited trata os dados da conta como responsável independente segundo a política de privacidade da Google. A aplicação mostra o e-mail da Conta Google associada. Não temos acesso à cópia. Ao iniciar, a aplicação pode fazer uma cópia automaticamente se houver dados locais, uma Conta Google associada e se a última cópia for desconhecida ou tiver mais de sete dias. A aplicação pode substituir a cópia existente. Termina a sessão da Conta Google na secção de cópias para impedir novos carregamentos automáticos. O ficheiro continua no Google Drive e pode ser eliminado separadamente. A cópia automática também exige que a função de cópia na nuvem esteja desbloqueada. Quando tratamos dados para disponibilizar a cópia de segurança ou o restauro que configuraste, a base jurídica é o artigo 6.º, n.º 1, alínea b), do RGPD."
       }
     },
     {
@@ -118,29 +118,30 @@
     {
       "de": {
         "heading": "Google Play: Kauf und Bewertung",
-        "body": "Pro ist ein einmaliger In-App-Kauf über Google Play Billing. Google verarbeitet Zahlungs- und Kontodaten; wir erhalten nur den Kaufstatus. Nachdem du eine Wartung erfasst oder eine Erinnerung erledigt hast, kann die App direkt danach höchstens alle 120 Tage die von Google Play bereitgestellte Bewertungsfunktion öffnen. Ob der Dialog tatsächlich erscheint, entscheidet Google Play. Lokal gespeichert werden dafür nur ein Zähler und der Zeitpunkt der letzten Anfrage. Tippst du in den Einstellungen auf „App bewerten“, öffnet die App die ScootKeeper-Seite in Google Play; dort gelten die Datenschutzhinweise von Google. Die App übermittelt dabei keine Fahrzeug-, Wartungs- oder Backupdaten."
+        "body": "Pro ist ein einmaliger In-App-Kauf über Google Play Billing. Google verarbeitet Zahlungs- und Kontodaten; wir erhalten nur den Kaufstatus. Nachdem du eine Wartung erfasst oder eine Erinnerung erledigt hast, kann die App direkt danach höchstens alle 120 Tage die von Google Play bereitgestellte Bewertungsfunktion öffnen. Ob der Dialog tatsächlich erscheint, entscheidet Google Play. Lokal gespeichert werden dafür nur ein Zähler und der Zeitpunkt der letzten Anfrage. Tippst du in den Einstellungen auf „App bewerten“, öffnet die App die ScootKeeper-Seite in Google Play; dort gelten die Datenschutzhinweise von Google. Die App übermittelt dabei keine Fahrzeug-, Wartungs- oder Backupdaten. Soweit wir Kaufdaten verarbeiten, die für die Abwicklung oder Wiederherstellung des Kaufs erforderlich sind, beruht dies auf Art. 6 Abs. 1 lit. b DSGVO."
       },
       "en": {
         "heading": "Google Play: purchase and review",
-        "body": "Pro is a one-time in-app purchase through Google Play Billing. Google processes payment and account data; we receive only the purchase status. After you log a maintenance entry or complete a reminder, the app may open the review feature provided by Google Play right afterwards, at most once every 120 days. Google Play decides whether the dialog actually appears. For this, the app stores locally only a counter and the time of the last request. If you tap “Rate the app” in Settings, the app opens the ScootKeeper page on Google Play, where Google's privacy notices apply. The app does not transmit vehicle, maintenance or backup data through it."
+        "body": "Pro is a one-time in-app purchase through Google Play Billing. Google processes payment and account data; we receive only the purchase status. After you log a maintenance entry or complete a reminder, the app may open the review feature provided by Google Play right afterwards, at most once every 120 days. Google Play decides whether the dialog actually appears. For this, the app stores locally only a counter and the time of the last request. If you tap “Rate the app” in Settings, the app opens the ScootKeeper page on Google Play, where Google's privacy notices apply. The app does not transmit vehicle, maintenance or backup data through it. Where we process purchase data necessary to complete or restore the purchase, the legal basis is Article 6(1)(b) GDPR."
       },
       "es": {
         "heading": "Google Play: compra y valoración",
-        "body": "Pro es una compra única dentro de la aplicación mediante Google Play Billing. Google trata los datos de pago y de la cuenta; solo recibimos el estado de compra. Después de que registres un mantenimiento o completes un recordatorio, la aplicación puede abrir justo después, como máximo una vez cada 120 días, la función de valoración proporcionada por Google Play. Google Play decide si el diálogo aparece realmente. Para ello, la aplicación guarda localmente solo un contador y el momento de la última solicitud. Si tocas «Valorar la app» en los ajustes, la aplicación abre la página de ScootKeeper en Google Play, donde se aplican los avisos de privacidad de Google. La aplicación no transmite datos de vehículo, mantenimiento ni copia de seguridad a través de ella."
+        "body": "Pro es una compra única dentro de la aplicación mediante Google Play Billing. Google trata los datos de pago y de la cuenta; solo recibimos el estado de compra. Después de que registres un mantenimiento o completes un recordatorio, la aplicación puede abrir justo después, como máximo una vez cada 120 días, la función de valoración proporcionada por Google Play. Google Play decide si el diálogo aparece realmente. Para ello, la aplicación guarda localmente solo un contador y el momento de la última solicitud. Si tocas «Valorar la app» en los ajustes, la aplicación abre la página de ScootKeeper en Google Play, donde se aplican los avisos de privacidad de Google. La aplicación no transmite datos de vehículo, mantenimiento ni copia de seguridad a través de ella. Cuando tratamos datos de compra necesarios para tramitarla o restaurarla, la base jurídica es el artículo 6.1.b del RGPD."
       },
       "fr": {
         "heading": "Google Play : achat et évaluation",
-        "body": "Pro est un achat intégré unique via Google Play Billing. Google traite les données de paiement et du compte ; nous recevons uniquement le statut d'achat. Après que tu as enregistré un entretien ou effectué un rappel, l'application peut ouvrir juste après, au maximum une fois tous les 120 jours, la fonction d'évaluation fournie par Google Play. C'est Google Play qui décide si la boîte de dialogue s'affiche réellement. Pour cela, l'application enregistre localement uniquement un compteur et l'heure de la dernière demande. Si tu touches « Noter l'app » dans les paramètres, l'application ouvre la page ScootKeeper sur Google Play, où s'appliquent les règles de confidentialité de Google. L'application ne transmet aucune donnée de véhicule, d'entretien ou de sauvegarde par ce biais."
+        "body": "Pro est un achat intégré unique via Google Play Billing. Google traite les données de paiement et du compte ; nous recevons uniquement le statut d'achat. Après que tu as enregistré un entretien ou effectué un rappel, l'application peut ouvrir juste après, au maximum une fois tous les 120 jours, la fonction d'évaluation fournie par Google Play. C'est Google Play qui décide si la boîte de dialogue s'affiche réellement. Pour cela, l'application enregistre localement uniquement un compteur et l'heure de la dernière demande. Si tu touches « Noter l'app » dans les paramètres, l'application ouvre la page ScootKeeper sur Google Play, où s'appliquent les règles de confidentialité de Google. L'application ne transmet aucune donnée de véhicule, d'entretien ou de sauvegarde par ce biais. Lorsque nous traitons des données d’achat nécessaires pour effectuer ou restaurer l’achat, la base juridique est l’article 6, paragraphe 1, point b, du RGPD."
       },
       "it": {
         "heading": "Google Play: acquisto e valutazione",
-        "body": "Pro è un acquisto in-app una tantum tramite Google Play Billing. Google tratta i dati di pagamento e dell'account; riceviamo solo lo stato dell'acquisto. Dopo che hai registrato una manutenzione o completato un promemoria, subito dopo l'app può aprire, al massimo una volta ogni 120 giorni, la funzione di valutazione fornita da Google Play. È Google Play a decidere se la finestra compare davvero. A tal fine l'app salva localmente solo un contatore e il momento dell'ultima richiesta. Se tocchi «Valuta l'app» nelle impostazioni, l'app apre la pagina di ScootKeeper su Google Play, dove valgono le informative sulla privacy di Google. L'app non trasmette dati di veicolo, manutenzione o backup tramite tale funzione."
+        "body": "Pro è un acquisto in-app una tantum tramite Google Play Billing. Google tratta i dati di pagamento e dell'account; riceviamo solo lo stato dell'acquisto. Dopo che hai registrato una manutenzione o completato un promemoria, subito dopo l'app può aprire, al massimo una volta ogni 120 giorni, la funzione di valutazione fornita da Google Play. È Google Play a decidere se la finestra compare davvero. A tal fine l'app salva localmente solo un contatore e il momento dell'ultima richiesta. Se tocchi «Valuta l'app» nelle impostazioni, l'app apre la pagina di ScootKeeper su Google Play, dove valgono le informative sulla privacy di Google. L'app non trasmette dati di veicolo, manutenzione o backup tramite tale funzione. Quando trattiamo dati di acquisto necessari per completare o ripristinare l’acquisto, la base giuridica è l’art. 6, par. 1, lett. b, del GDPR."
       },
       "pt": {
         "heading": "Google Play: compra e avaliação",
-        "body": "O Pro é uma compra única na aplicação através do Google Play Billing. A Google trata os dados de pagamento e da conta; recebemos apenas o estado da compra. Depois de registares uma manutenção ou concluíres um lembrete, a aplicação pode abrir logo a seguir, no máximo uma vez a cada 120 dias, a função de avaliação fornecida pelo Google Play. É o Google Play que decide se o diálogo aparece efetivamente. Para isso, a aplicação guarda localmente apenas um contador e o momento do último pedido. Se tocares em «Avaliar a app» nas definições, a aplicação abre a página do ScootKeeper no Google Play, onde se aplicam os avisos de privacidade da Google. A aplicação não transmite dados de veículo, manutenção ou cópia de segurança através dela."
+        "body": "O Pro é uma compra única na aplicação através do Google Play Billing. A Google trata os dados de pagamento e da conta; recebemos apenas o estado da compra. Depois de registares uma manutenção ou concluíres um lembrete, a aplicação pode abrir logo a seguir, no máximo uma vez a cada 120 dias, a função de avaliação fornecida pelo Google Play. É o Google Play que decide se o diálogo aparece efetivamente. Para isso, a aplicação guarda localmente apenas um contador e o momento do último pedido. Se tocares em «Avaliar a app» nas definições, a aplicação abre a página do ScootKeeper no Google Play, onde se aplicam os avisos de privacidade da Google. A aplicação não transmite dados de veículo, manutenção ou cópia de segurança através dela. Quando tratamos dados de compra necessários para efetuar ou restaurar a compra, a base jurídica é o artigo 6.º, n.º 1, alínea b), do RGPD."
       }
     },
+    "play-review-purpose",
     {
       "de": {
         "heading": "Optionale App-Sperre",

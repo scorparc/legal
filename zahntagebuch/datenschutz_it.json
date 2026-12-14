@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "it",
   "title": "Informativa sulla privacy",
   "app": "ZahnTagebuch",
-  "stand": "11 dicembre 2026",
+  "stand": "13 dicembre 2026",
   "sections": [
     {
       "number": 1,
@@ -34,35 +34,40 @@
     {
       "number": 6,
       "heading": "Google Play: acquisto e valutazione",
-      "body": "ZahnTagebuch Pro è un acquisto in-app una tantum. Google Play tratta i dati di pagamento e dell'account; l'app memorizza solo lo stato dell'acquisto. Quando sono registrati almeno due denti, l'app può aprire dopo un inserimento la funzione di valutazione fornita da Google Play, al massimo una volta ogni 120 giorni. È Google Play a decidere se la finestra compare davvero. A tal fine viene salvato localmente il momento dell'ultima richiesta. Se tocchi la voce per valutare l'app nelle impostazioni, si apre la pagina dell'app su Google Play. L'app non trasmette dati dentali, di profilo o di backup tramite tale funzione."
+      "body": "ZahnTagebuch Pro è un acquisto in-app una tantum. Google Play tratta i dati di pagamento e dell'account; l'app memorizza solo lo stato dell'acquisto. Quando sono registrati almeno due denti, l'app può aprire dopo un inserimento la funzione di valutazione fornita da Google Play, al massimo una volta ogni 120 giorni. È Google Play a decidere se la finestra compare davvero. A tal fine viene salvato localmente il momento dell'ultima richiesta. Se tocchi la voce per valutare l'app nelle impostazioni, si apre la pagina dell'app su Google Play. L'app non trasmette dati dentali, di profilo o di backup tramite tale funzione. Quando trattiamo dati di acquisto necessari per completare o ripristinare l’acquisto, la base giuridica è l’art. 6, par. 1, lett. b, del GDPR."
     },
     {
       "number": 7,
+      "heading": "Finalità della richiesta di valutazione",
+      "body": "Quando trattiamo dati personali per chiedere una valutazione, ci basiamo sul nostro legittimo interesse a ricevere pareri volontari sull’app (art. 6, par. 1, lett. f, del GDPR)."
+    },
+    {
+      "number": 8,
       "heading": "Cancellazione dei dati",
       "body": "Elimina singole registrazioni o profili dei bambini nell'app. Un profilo bambino eliminato resta dapprima salvato per intero nel cestino per 30 giorni. Lì puoi ripristinarlo o eliminarlo subito in modo definitivo; trascorsi 30 giorni, l'app lo elimina definitivamente all'avvio successivo. I profili nel cestino non fanno parte dei backup. Rimuovi tutti i dati locali disinstallando l'app o usando l'opzione per cancellare lo spazio di archiviazione di Android. Elimina un backup Drive nell'app o nel tuo account Google."
     },
     {
-      "number": 8,
+      "number": 9,
       "heading": "Blocco app facoltativo",
       "body": "Puoi attivare un blocco e poi sbloccare l'app con impronta digitale, volto o PIN del dispositivo. La verifica è eseguita da Android; l'app riceve solo il risultato, né dati biometrici né il PIN. Viene salvato localmente se il blocco è attivo."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Riferimenti ad altre app",
       "body": "Nelle impostazioni può comparire una sezione \"Altre app\". L'elenco utilizzato viene scaricato insieme ai testi legali dallo stesso repository pubblico, di norma al massimo una volta ogni 24 ore (prima, dopo un tentativo non riuscito); vale la stessa indicazione sull'indirizzo IP prevista per il recupero dei testi legali. Non vengono trasmessi dati su di te, sui tuoi figli o sui loro denti e l'elenco non è personalizzato. Aprendo una voce si avvia il Google Play Store, di cui Google è titolare autonomo. La base giuridica è il nostro legittimo interesse a informare sulle nostre app (art. 6, par. 1, lett. f, GDPR)."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "Recupero e aggiornamento dei testi legali",
       "body": "Per mantenere aggiornati le note legali e l'informativa sulla privacy, l'app scarica le versioni JSON esclusivamente da raw.githubusercontent.com, di norma al massimo una volta ogni 24 ore e le conserva in locale. Dopo un tentativo non riuscito o un aggiornamento manuale, il recupero può avvenire prima. Tecnicamente ciò trasmette il tuo indirizzo IP a GitHub. A noi non vengono trasmessi contenuti dell'app né profili di utilizzo. Senza connessione Internet vengono mostrate le versioni incluse nell'app. Se selezioni « Apri nel browser », la corrispondente versione HTML viene aperta tramite GitHub Pages in un'applicazione esterna. Il recupero si basa sul nostro legittimo interesse a mantenere aggiornate le informazioni obbligatorie (art. 6, par. 1, lett. f GDPR)."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "I tuoi diritti",
-      "body": "Ai sensi del GDPR hai in particolare diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità e opposizione, nonché il diritto di proporre reclamo a un'autorità di controllo. I dati dell'app sono generalmente conservati localmente sotto il tuo controllo, quindi puoi consultarli, modificarli o eliminarli lì. Per i dati di un account Google utilizzato volontariamente, il referente competente è Google."
+      "body": "Ai sensi del GDPR hai in particolare diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità e opposizione, nonché il diritto di proporre reclamo a un'autorità di controllo. I dati dell'app sono generalmente conservati localmente sotto il tuo controllo, quindi puoi consultarli, modificarli o eliminarli lì. Puoi revocare il consenso in qualsiasi momento con effetto per il futuro. La revoca non pregiudica la liceità del trattamento precedente. Puoi contattarci per i trattamenti di cui siamo responsabili. Quando un fornitore esterno agisce come titolare autonomo, si applica la sua informativa sulla privacy."
     },
     {
-      "number": 12,
+      "number": 13,
       "heading": "Modifiche alla presente informativa",
       "body": "La presente informativa viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione attuale è disponibile all'indirizzo indicato."
     }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "pt",
   "title": "Política de privacidade",
   "app": "ZahnTagebuch",
-  "stand": "11 de dezembro de 2026",
+  "stand": "13 de dezembro de 2026",
   "sections": [
     {
       "number": 1,
@@ -34,35 +34,40 @@
     {
       "number": 6,
       "heading": "Google Play: compra e avaliação",
-      "body": "ZahnTagebuch Pro é uma compra única na aplicação. O Google Play trata os dados de pagamento e da conta; a aplicação guarda apenas o estado da compra. Quando estiverem registados pelo menos dois dentes, a aplicação pode abrir, após um registo, a função de avaliação fornecida pelo Google Play, no máximo uma vez a cada 120 dias. É o Google Play que decide se a janela aparece de facto. Para isso, é guardado localmente o momento do último pedido. Se tocares na opção para avaliar a aplicação nas definições, abre-se a página da aplicação no Google Play. A aplicação não transmite dados dentários, de perfil ou de cópia através dessa função."
+      "body": "ZahnTagebuch Pro é uma compra única na aplicação. O Google Play trata os dados de pagamento e da conta; a aplicação guarda apenas o estado da compra. Quando estiverem registados pelo menos dois dentes, a aplicação pode abrir, após um registo, a função de avaliação fornecida pelo Google Play, no máximo uma vez a cada 120 dias. É o Google Play que decide se a janela aparece de facto. Para isso, é guardado localmente o momento do último pedido. Se tocares na opção para avaliar a aplicação nas definições, abre-se a página da aplicação no Google Play. A aplicação não transmite dados dentários, de perfil ou de cópia através dessa função. Quando tratamos dados de compra necessários para efetuar ou restaurar a compra, a base jurídica é o artigo 6.º, n.º 1, alínea b), do RGPD."
     },
     {
       "number": 7,
+      "heading": "Finalidade do pedido de avaliação",
+      "body": "Quando tratamos dados pessoais para pedir uma avaliação, a base é o nosso interesse legítimo em receber opiniões voluntárias sobre a aplicação (artigo 6.º, n.º 1, alínea f), do RGPD)."
+    },
+    {
+      "number": 8,
       "heading": "Eliminação de dados",
       "body": "Elimina registos individuais ou perfis de crianças na aplicação. Um perfil de criança eliminado fica primeiro guardado na íntegra no lixo durante 30 dias. Aí podes restaurá-lo ou eliminá-lo de imediato definitivamente; passados 30 dias, a aplicação elimina-o definitivamente no arranque seguinte. Os perfis no lixo não fazem parte das cópias de segurança. Remove todos os dados locais desinstalando a aplicação ou usando a opção de limpar o armazenamento do Android. Elimina uma cópia do Drive na aplicação ou na tua conta Google."
     },
     {
-      "number": 8,
+      "number": 9,
       "heading": "Bloqueio opcional da aplicação",
       "body": "Podes ativar um bloqueio e desbloquear a aplicação com impressão digital, rosto ou PIN do dispositivo. A verificação é feita pelo Android; a aplicação recebe apenas o resultado, nem dados biométricos nem o PIN. Fica guardado localmente se o bloqueio está ativo."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Referências a outras aplicações",
       "body": "Nas definições pode surgir uma secção «Mais aplicações». A lista utilizada é transferida juntamente com os textos legais a partir do mesmo repositório público, normalmente no máximo uma vez a cada 24 horas (mais cedo após uma tentativa falhada); aplica-se a mesma indicação sobre o teu endereço IP que na transferência dos textos legais. Não são transmitidos dados sobre ti, as tuas crianças nem os seus dentes e a lista não é personalizada. Ao abrires uma entrada, é iniciada a Google Play Store, pela qual a Google é responsável de forma independente. A base jurídica é o nosso interesse legítimo em informar sobre as nossas aplicações (art. 6.º, n.º 1, al. f), RGPD)."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "Consulta e atualização dos textos legais",
       "body": "Para manter atualizados o aviso legal e a política de privacidade, a aplicação transfere as versões JSON apenas de raw.githubusercontent.com, normalmente no máximo uma vez a cada 24 horas e guarda-as localmente. Após uma tentativa falhada ou numa atualização manual, a transferência pode ocorrer mais cedo. Tecnicamente, isto transmite o teu endereço IP ao GitHub. Não nos são enviados conteúdos da aplicação nem um perfil de utilização. Sem ligação à Internet são apresentadas as versões incluídas na aplicação. Se selecionares « Abrir no navegador », a versão HTML correspondente é aberta através do GitHub Pages numa aplicação externa. A consulta baseia-se no nosso interesse legítimo em manter atualizada a informação obrigatória (art. 6.º, n.º 1, alínea f, do RGPD)."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Os teus direitos",
-      "body": "Nos termos do RGPD tens, em particular, direito de acesso, retificação, apagamento, limitação do tratamento, portabilidade e oposição, bem como o direito de apresentar uma reclamação junto de uma autoridade de controlo. Os dados da aplicação são geralmente guardados localmente sob o teu controlo, pelo que podes consultá-los, alterá-los ou eliminá-los aí. Para os dados de uma conta Google utilizada voluntariamente, o contacto competente é o Google."
+      "body": "Nos termos do RGPD tens, em particular, direito de acesso, retificação, apagamento, limitação do tratamento, portabilidade e oposição, bem como o direito de apresentar uma reclamação junto de uma autoridade de controlo. Os dados da aplicação são geralmente guardados localmente sob o teu controlo, pelo que podes consultá-los, alterá-los ou eliminá-los aí. Podes retirar o teu consentimento a qualquer momento, com efeitos para o futuro. A retirada não afeta a licitude do tratamento anterior. Podes contactar-nos sobre os tratamentos pelos quais somos responsáveis. Quando um fornecedor externo atua como responsável autónomo, aplica-se o seu aviso de privacidade."
     },
     {
-      "number": 12,
+      "number": 13,
       "heading": "Alterações a esta política",
       "body": "Esta política é atualizada quando mudam a aplicação, os serviços utilizados ou o tratamento de dados. A versão atual está disponível no endereço indicado."
     }

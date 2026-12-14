@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "de",
   "title": "Datenschutzerklärung",
   "app": "BonSafe",
-  "stand": "11. Dezember 2026",
+  "stand": "13. Dezember 2026",
   "sections": [
     {
       "number": 1,
@@ -29,17 +29,17 @@
     {
       "number": 5,
       "heading": "Optionales Google-Drive-Backup (Pro-Funktion)",
-      "body": "Wenn du die Backup-Funktion aktiv nutzt, werden deine Belege einschließlich Fotos als Sicherungsdatei in den versteckten, app-eigenen Bereich (\"appDataFolder\") deines Google-Drive-Kontos hochgeladen. Die Übertragung erfolgt verschlüsselt (TLS). Wir selbst erhalten keinen Zugriff. Google Ireland Limited verarbeitet Kontodaten als eigenständiger Verantwortlicher gemäß der Google-Datenschutzerklärung. Für die Anmeldung erhält die App deine E-Mail-Adresse zur Anzeige des verbundenen Kontos. Du kannst das Backup beenden, dich abmelden und die Sicherung löschen. Ist die Sicherung eingerichtet, aktualisiert die App sie beim Start automatisch, sobald die letzte Sicherung mehr als sieben Tage zurückliegt. Dabei wird stets dieselbe Datei überschrieben; ältere Stände werden nicht aufbewahrt."
+      "body": "Wenn du die Drive-Sicherung nutzt, überträgt die App eine Sicherungsdatei mit deinen App-Daten einschließlich Fotos verschlüsselt (TLS) in den app-eigenen Ordner (appDataFolder) deines Google Drive. Google Ireland Limited verarbeitet Kontodaten als eigenständiger Verantwortlicher gemäß der Google-Datenschutzerklärung. Die App zeigt die E-Mail-Adresse des verbundenen Google-Kontos an. Wir können die Sicherung nicht einsehen. Beim Start kann die App automatisch sichern, wenn lokale Daten vorhanden sind, ein Google-Konto verbunden ist und keine letzte Sicherung bekannt ist oder sie länger als sieben Tage zurückliegt. Dabei kann die App die vorhandene Sicherung ersetzen. Melde dich im Sicherungsbereich vom Google-Konto ab, um weitere automatische Uploads zu beenden. Die Datei in Google Drive bleibt dabei bestehen und lässt sich separat löschen. Soweit wir Daten verarbeiten, um die von dir eingerichtete Sicherung oder Wiederherstellung bereitzustellen, beruht dies auf Art. 6 Abs. 1 lit. b DSGVO."
     },
     {
       "number": 6,
       "heading": "Käufe über Google Play",
-      "body": "BonSafe Pro ist ein einmaliger In-App-Kauf. Google wickelt Zahlung und Kontodaten als eigenständiger Verantwortlicher ab. Wir erhalten keine Zahlungs- oder Identitätsdaten, sondern nur den Kaufstatus; die Freischaltung wird lokal gespeichert."
+      "body": "BonSafe Pro ist ein einmaliger In-App-Kauf. Google wickelt Zahlung und Kontodaten als eigenständiger Verantwortlicher ab. Wir erhalten keine Zahlungs- oder Identitätsdaten, sondern nur den Kaufstatus; die Freischaltung wird lokal gespeichert. Soweit wir Kaufdaten verarbeiten, die für die Abwicklung oder Wiederherstellung des Kaufs erforderlich sind, beruht dies auf Art. 6 Abs. 1 lit. b DSGVO."
     },
     {
       "number": 7,
       "heading": "Lokale Sicherung, Export und Teilen",
-      "body": "Sicherungsdateien und PDF-Exporte werden lokal erzeugt. Eine Weitergabe erfolgt nur, wenn du den System-Teilen-Dialog aktiv öffnest; du bestimmst den Empfänger. Der Kalender-Export erzeugt eine Datei mit Fristen, Händler und Artikelbezeichnung, die du selbst an eine Kalender-App weitergibst. Über „Feedback“ öffnet sich dein E-Mail-Programm; vorausgefüllt sind nur App-Version und Sprache. Wir erhalten, was du absendest, samt deiner E-Mail-Adresse, und nutzen es nur zur Bearbeitung deines Anliegens (Art. 6 Abs. 1 lit. f DSGVO)."
+      "body": "Sicherungsdateien und PDF-Exporte werden lokal erzeugt. Eine Weitergabe erfolgt nur, wenn du den System-Teilen-Dialog aktiv öffnest; du bestimmst den Empfänger. Der Kalender-Export erzeugt eine Datei mit Fristen, Händler und Artikelbezeichnung, die du selbst an eine Kalender-App weitergibst. Über „Feedback“ öffnet sich dein E-Mail-Programm; vorausgefüllt sind nur App-Version und Sprache. Wir erhalten, was du absendest, samt deiner E-Mail-Adresse, und nutzen es nur zur Bearbeitung deines Anliegens (Art. 6 Abs. 1 lit. f DSGVO). Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO bei vertragsbezogenen Anfragen und vorvertraglichen Maßnahmen auf deine Anfrage. Sonstige Anliegen bearbeiten wir auf Grundlage unseres berechtigten Interesses an ihrer Beantwortung (Art. 6 Abs. 1 lit. f DSGVO)."
     },
     {
       "number": 8,
@@ -53,26 +53,31 @@
     },
     {
       "number": 10,
+      "heading": "Zweck der Bewertungsanfrage",
+      "body": "Soweit wir für die Bewertungsanfrage personenbezogene Daten verarbeiten, beruht dies auf unserem berechtigten Interesse an freiwilligen Rückmeldungen zur App (Art. 6 Abs. 1 lit. f DSGVO)."
+    },
+    {
+      "number": 11,
       "heading": "Datenlöschung",
       "body": "Einzelne Belege löschst du in der App. Alle lokalen Daten entfernst du durch Deinstallation oder über \"Speicher löschen\" in Android. Ein Drive-Backup löschst du in der App oder in deinem Google-Konto unter Google Drive → Einstellungen → Apps verwalten → BonSafe. Gelöschte Belege wandern zunächst in den Papierkorb und bleiben dort 30 Tage lang wiederherstellbar; danach werden sie samt ihren Fotos endgültig vom Gerät entfernt. Im Papierkorb kannst du sie auch sofort endgültig löschen."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Hinweise auf weitere Apps",
       "body": "In den Einstellungen kann ein Bereich \"Weitere Apps\" erscheinen. Die dafür verwendete Liste wird zusammen mit den Rechtstexten aus demselben öffentlichen Repository geladen, normalerweise höchstens einmal alle 24 Stunden (nach einem fehlgeschlagenen Versuch auch früher); es gilt derselbe Hinweis zur IP-Adresse wie beim Abruf der Rechtstexte. Es werden keine Angaben über dich oder deine Belege übertragen, und die Liste wird nicht personalisiert. Öffnest du einen Eintrag, wird der Google-Play-Store aufgerufen; dafür ist Google eigenständig verantwortlich. Rechtsgrundlage ist unser berechtigtes Interesse an der Information über eigene Apps (Art. 6 Abs. 1 lit. f DSGVO)."
     },
     {
-      "number": 12,
+      "number": 13,
       "heading": "Abruf und Aktualisierung der Rechtstexte",
       "body": "Damit Impressum und Datenschutzerklärung aktuell bleiben, lädt die App die JSON-Fassungen ausschließlich von raw.githubusercontent.com, normalerweise höchstens einmal alle 24 Stunden und speichert sie lokal. Nach einem fehlgeschlagenen Versuch oder bei einer manuellen Aktualisierung kann der Abruf auch früher erfolgen. Dabei wird technisch bedingt deine IP-Adresse an GitHub übertragen. Es werden keine App-Inhalte oder Nutzungsprofile an uns übermittelt. Ohne Internetverbindung zeigt die App die mitgelieferten Fassungen. Wenn du „Im Browser öffnen“ auswählst, wird die entsprechende HTML-Fassung über GitHub Pages in einer externen Anwendung geöffnet. Der Abruf erfolgt in unserem berechtigten Interesse an aktuellen Pflichtinformationen (Art. 6 Abs. 1 lit. f DSGVO)."
     },
     {
-      "number": 13,
+      "number": 14,
       "heading": "Deine Rechte",
-      "body": "Du hast nach der DSGVO insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde. Da die App-Daten grundsätzlich lokal bei dir liegen, kannst du sie dort selbst einsehen, ändern oder löschen. Für Daten in einem freiwillig genutzten Google-Konto ist Google der zuständige Ansprechpartner."
+      "body": "Du hast nach der DSGVO insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde. Da die App-Daten grundsätzlich lokal bei dir liegen, kannst du sie dort selbst einsehen, ändern oder löschen. Eine erteilte Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen. Die Rechtmäßigkeit der Verarbeitung bis zum Widerruf bleibt unberührt. Für Verarbeitungen, für die wir verantwortlich sind, kannst du dich an uns wenden. Für Verarbeitungen in eigener Verantwortung eines externen Anbieters gelten dessen Datenschutzhinweise."
     },
     {
-      "number": 14,
+      "number": 15,
       "heading": "Änderungen dieser Erklärung",
       "body": "Diese Datenschutzerklärung wird bei Änderungen der App, der eingesetzten Dienste oder der Datenverarbeitung angepasst. Die jeweils aktuelle Fassung ist unter der verlinkten Adresse abrufbar."
     }

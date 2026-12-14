@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "FamilyBash",
-  "stand": "11 December 2026",
+  "stand": "13 December 2026",
   "sections": [
     {
       "number": 1,
@@ -29,7 +29,7 @@
     {
       "number": 5,
       "heading": "Purchases through Google Play",
-      "body": "FamilyBash Pro is a one-time in-app purchase. Google Play processes the purchase, payment and account data. The app only uses the purchase status and stores it on the device; we do not receive payment data."
+      "body": "FamilyBash Pro is a one-time in-app purchase. Google Play processes the purchase, payment and account data. The app only uses the purchase status and stores it on the device; we do not receive payment data. Where we process purchase data necessary to complete or restore the purchase, the legal basis is Article 6(1)(b) GDPR."
     },
     {
       "number": 6,
@@ -43,21 +43,26 @@
     },
     {
       "number": 8,
+      "heading": "Purpose of the review prompt",
+      "body": "Where we process personal data for the review prompt, our legal basis is our legitimate interest in obtaining voluntary feedback on the app (Article 6(1)(f) GDPR)."
+    },
+    {
+      "number": 9,
       "heading": "Children and parents",
       "body": "FamilyBash contains no advertising, no tracking, no analytics and no accounts. Player names and age groups of children stay on the device. They only leave it if a person admitted after the age question uses the optional Google Drive backup, or if someone exports a backup file and shares it. Google sign-in is blocked after an answer that does not qualify. Parents can contact us with questions at vardholt@gmail.com; they can delete the data on the device themselves by clearing the app storage in Android or uninstalling the app."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Fetching and updating the legal texts",
       "body": "To keep the legal notice and privacy policy current, the app fetches the public legal texts from raw.githubusercontent.com (GitHub) normally at most once every 24 hours, without you having to do anything; earlier after a failed attempt. This technically transmits your IP address to GitHub. No app content or usage profile is transmitted to us. Without an internet connection, the versions bundled with the app are shown. The fetch is based on our legitimate interest in keeping mandatory information current (Art. 6(1)(f) GDPR)."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "Your rights",
-      "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. App data is generally stored locally under your control, so you can inspect, change or delete it there. For data in a Google account used voluntarily, Google is the relevant contact."
+      "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. App data is generally stored locally under your control, so you can inspect, change or delete it there. You may withdraw your consent at any time with effect for the future. This does not affect the lawfulness of processing before withdrawal. You can contact us about processing for which we are responsible. An external provider’s privacy notice applies where that provider acts as a controller in its own right."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Changes to this policy",
       "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available at the linked address."
     }

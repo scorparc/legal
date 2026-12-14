@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "de",
   "title": "Datenschutzerklärung",
   "app": "MyBuildquarters",
-  "stand": "11. Dezember 2026",
+  "stand": "13. Dezember 2026",
   "sections": [
     {
       "number": 1,
@@ -84,7 +84,7 @@
     {
       "number": 16,
       "heading": "Deine Rechte",
-      "body": "Du hast nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Wende dich dazu an support@mybuildquarters.com. Du hast außerdem das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde, zum Beispiel beim Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg."
+      "body": "Du hast nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Wende dich dazu an support@mybuildquarters.com. Du hast außerdem das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde, zum Beispiel beim Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg. Eine erteilte Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen. Die Rechtmäßigkeit der Verarbeitung bis zum Widerruf bleibt unberührt."
     },
     {
       "number": 17,

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "de",
   "title": "Datenschutzerklärung",
   "app": "BabyLog",
-  "stand": "11. Dezember 2026",
+  "stand": "13. Dezember 2026",
   "sections": [
     {
       "number": 1,
@@ -19,7 +19,7 @@
     {
       "number": 3,
       "heading": "Pro, Sicherung und Löschung",
-      "body": "BabyLog Pro wird einmalig über Google Play gekauft; Google verarbeitet Zahlungs- und Kontodaten. CSV/PDF-Exporte, lokale Sicherungen und das Teilen erfolgen nur auf deine aktive Auswahl. Lösche Einträge in der App oder alle lokalen Daten über Android.\nDie Sicherungsdatei enthält die Kinderprofile, Einträge, Erinnerungen und Fotos. Die Partner-Datei zum Abgleich mit einem zweiten Handy enthält Namen und Geburtsdaten aller Kinder sowie alle abgeschlossenen Einträge einschließlich der Gesundheitsangaben. Beide Dateien sind nicht verschlüsselt (JSON); gib sie nur an Personen und Dienste weiter, denen du vertraust. Zum Teilen legt die App Exportdateien in ihrem Cache ab. Bis einschließlich Version 1.9.2 bleiben sie dort, bis sie überschrieben werden oder Android oder du den Cache leert; neuere Versionen entfernen sie beim App-Start, wenn sie älter als einen Tag sind.\nLöschst du ein Kinderprofil, werden das Profil, sein Foto und seine Einträge entfernt. Zugehörige Erinnerungen bleiben ohne Zuordnung bestehen, bis du sie löschst. Versionen nach 1.9.2 speichern außerdem eine zufällige Kennung des gelöschten Profils, damit eine Partner-Datei es nicht wiederherstellt."
+      "body": "BabyLog Pro wird einmalig über Google Play gekauft; Google verarbeitet Zahlungs- und Kontodaten. CSV/PDF-Exporte, lokale Sicherungen und das Teilen erfolgen nur auf deine aktive Auswahl. Lösche Einträge in der App oder alle lokalen Daten über Android.\nDie Sicherungsdatei enthält die Kinderprofile, Einträge, Erinnerungen und Fotos. Die Partner-Datei zum Abgleich mit einem zweiten Handy enthält Namen und Geburtsdaten aller Kinder sowie alle abgeschlossenen Einträge einschließlich der Gesundheitsangaben. Beide Dateien sind nicht verschlüsselt (JSON); gib sie nur an Personen und Dienste weiter, denen du vertraust. Zum Teilen legt die App Exportdateien in ihrem Cache ab. Bis einschließlich Version 1.9.2 bleiben sie dort, bis sie überschrieben werden oder Android oder du den Cache leert; neuere Versionen entfernen sie beim App-Start, wenn sie älter als einen Tag sind.\nLöschst du ein Kinderprofil, werden das Profil, sein Foto und seine Einträge entfernt. Zugehörige Erinnerungen bleiben ohne Zuordnung bestehen, bis du sie löschst. Versionen nach 1.9.2 speichern außerdem eine zufällige Kennung des gelöschten Profils, damit eine Partner-Datei es nicht wiederherstellt. Soweit wir Kaufdaten verarbeiten, die für die Abwicklung oder Wiederherstellung des Kaufs erforderlich sind, beruht dies auf Art. 6 Abs. 1 lit. b DSGVO. Die Partnerdatei enthält außerdem lokale Profilkennungen und Profilfarben sowie Löschmerkmale für zuvor entfernte Einträge."
     },
     {
       "number": 4,
@@ -38,21 +38,26 @@
     },
     {
       "number": 7,
+      "heading": "Zweck der Bewertungsanfrage",
+      "body": "Soweit wir für die Bewertungsanfrage personenbezogene Daten verarbeiten, beruht dies auf unserem berechtigten Interesse an freiwilligen Rückmeldungen zur App (Art. 6 Abs. 1 lit. f DSGVO)."
+    },
+    {
+      "number": 8,
       "heading": "Hinweise auf weitere Apps",
       "body": "Im Bereich „Mehr“ kann ein Abschnitt „Weitere Apps“ erscheinen. Die dafür verwendete Liste wird zusammen mit den Rechtstexten aus demselben öffentlichen Repository geladen, normalerweise höchstens einmal alle 24 Stunden (nach einem fehlgeschlagenen Versuch auch früher); es gilt derselbe Hinweis zur IP-Adresse wie beim Abruf der Rechtstexte. Es werden keine Angaben über dich oder die Einträge zu deinem Kind übertragen, und die Liste wird nicht personalisiert. Öffnest du einen Eintrag, wird der Google-Play-Store aufgerufen; dafür ist Google eigenständig verantwortlich. Rechtsgrundlage ist unser berechtigtes Interesse an der Information über eigene Apps (Art. 6 Abs. 1 lit. f DSGVO)."
     },
     {
-      "number": 8,
+      "number": 9,
       "heading": "Abruf und Aktualisierung der Rechtstexte",
       "body": "Damit Impressum und Datenschutzerklärung aktuell bleiben, lädt die App die JSON-Fassungen ausschließlich von raw.githubusercontent.com, normalerweise höchstens einmal alle 24 Stunden und speichert sie lokal. Nach einem fehlgeschlagenen Versuch oder bei einer manuellen Aktualisierung kann der Abruf auch früher erfolgen. Dabei wird technisch bedingt deine IP-Adresse an GitHub übertragen. Es werden keine App-Inhalte oder Nutzungsprofile an uns übermittelt. Ohne Internetverbindung zeigt die App die mitgelieferten Fassungen. Wenn du „Im Browser öffnen“ auswählst, wird die entsprechende HTML-Fassung über GitHub Pages in einer externen Anwendung geöffnet. Der Abruf erfolgt in unserem berechtigten Interesse an aktuellen Pflichtinformationen (Art. 6 Abs. 1 lit. f DSGVO)."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Deine Rechte",
-      "body": "Du hast nach der DSGVO insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde. Da die App-Daten grundsätzlich lokal bei dir liegen, kannst du sie dort selbst einsehen, ändern oder löschen. Für Daten in einem freiwillig genutzten Google-Konto ist Google der zuständige Ansprechpartner."
+      "body": "Du hast nach der DSGVO insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde. Da die App-Daten grundsätzlich lokal bei dir liegen, kannst du sie dort selbst einsehen, ändern oder löschen. Eine erteilte Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen. Die Rechtmäßigkeit der Verarbeitung bis zum Widerruf bleibt unberührt. Für Verarbeitungen, für die wir verantwortlich sind, kannst du dich an uns wenden. Für Verarbeitungen in eigener Verantwortung eines externen Anbieters gelten dessen Datenschutzhinweise."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "Änderungen dieser Erklärung",
       "body": "Diese Datenschutzerklärung wird bei Änderungen der App, der eingesetzten Dienste oder der Datenverarbeitung angepasst. Die jeweils aktuelle Fassung ist unter der verlinkten Adresse abrufbar."
     }

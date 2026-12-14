@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "ZahnTagebuch",
-  "stand": "11 December 2026",
+  "stand": "13 December 2026",
   "sections": [
     {
       "number": 1,
@@ -34,35 +34,40 @@
     {
       "number": 6,
       "heading": "Google Play: purchase and review",
-      "body": "ZahnTagebuch Pro is a one-time in-app purchase. Google Play processes payment and account data; the app stores only the purchase status. Once at least two teeth are recorded, the app may open the review feature provided by Google Play after an entry, at most once every 120 days. Google Play decides whether the dialog actually appears. The time of the last request is stored locally for this. Tapping “Rate the app” in the settings opens the app's page on Google Play. The app does not transmit tooth, profile or backup data through it."
+      "body": "ZahnTagebuch Pro is a one-time in-app purchase. Google Play processes payment and account data; the app stores only the purchase status. Once at least two teeth are recorded, the app may open the review feature provided by Google Play after an entry, at most once every 120 days. Google Play decides whether the dialog actually appears. The time of the last request is stored locally for this. Tapping “Rate the app” in the settings opens the app's page on Google Play. The app does not transmit tooth, profile or backup data through it. Where we process purchase data necessary to complete or restore the purchase, the legal basis is Article 6(1)(b) GDPR."
     },
     {
       "number": 7,
+      "heading": "Purpose of the review prompt",
+      "body": "Where we process personal data for the review prompt, our legal basis is our legitimate interest in obtaining voluntary feedback on the app (Article 6(1)(f) GDPR)."
+    },
+    {
+      "number": 8,
       "heading": "Deleting data",
       "body": "Delete individual entries or child profiles in the app. A deleted child profile first remains stored in full in the trash for 30 days. There you can restore it or delete it permanently right away; after 30 days the app deletes it permanently at its next start. Profiles in the trash are not part of a backup. Remove all local data by uninstalling the app or using Android's Clear storage option. Delete a Drive backup in the app or in your Google account."
     },
     {
-      "number": 8,
+      "number": 9,
       "heading": "Optional app lock",
       "body": "You can switch on an app lock and then unlock the app with your fingerprint, face or device PIN. Android performs the check; the app receives only the result, no biometric data and no PIN. Whether the lock is switched on is stored locally."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "References to other apps",
       "body": "Settings may show a \"More apps\" area. The list used for it is fetched together with the legal texts from the same public repository, normally at most once every 24 hours (earlier after a failed attempt); the same note about your IP address applies as for fetching the legal texts. No information about you, your children or their teeth is transmitted, and the list is not personalised. Opening an entry launches the Google Play Store, for which Google is independently responsible. The legal basis is our legitimate interest in informing you about our own apps (Art. 6(1)(f) GDPR)."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "Fetching and updating the legal texts",
       "body": "To keep the legal notice and privacy policy current, the app fetches the JSON versions only from raw.githubusercontent.com, normally at most once every 24 hours and stores them locally. After a failed attempt or on a manual refresh, it may fetch them earlier. This technically transmits your IP address to GitHub. No app content or usage profile is transmitted to us. Without an internet connection, the versions bundled with the app are shown. If you select “Open in browser”, the matching HTML version is opened through GitHub Pages in an external application. The fetch is based on our legitimate interest in keeping mandatory information current (Art. 6(1)(f) GDPR)."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Your rights",
-      "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. App data is generally stored locally under your control, so you can inspect, change or delete it there. For data in a Google account used voluntarily, Google is the relevant contact."
+      "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. App data is generally stored locally under your control, so you can inspect, change or delete it there. You may withdraw your consent at any time with effect for the future. This does not affect the lawfulness of processing before withdrawal. You can contact us about processing for which we are responsible. An external provider’s privacy notice applies where that provider acts as a controller in its own right."
     },
     {
-      "number": 12,
+      "number": 13,
       "heading": "Changes to this policy",
       "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available at the linked address."
     }

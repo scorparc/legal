@@ -3,34 +3,34 @@
   "kind": "app",
   "documents": {
     "de": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Datenschutzerklärung",
-      "stand": "11. Dezember 2026"
+      "stand": "13. Dezember 2026"
     },
     "en": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Privacy Policy",
-      "stand": "11 December 2026"
+      "stand": "13 December 2026"
     },
     "es": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Política de privacidad",
-      "stand": "11 de diciembre de 2026"
+      "stand": "13 de diciembre de 2026"
     },
     "fr": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Politique de confidentialité",
-      "stand": "11 décembre 2026"
+      "stand": "13 décembre 2026"
     },
     "it": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Informativa sulla privacy",
-      "stand": "11 dicembre 2026"
+      "stand": "13 dicembre 2026"
     },
     "pt": {
-      "version": "2026-12-11.1",
+      "version": "2026-12-13.1",
       "title": "Política de privacidade",
-      "stand": "11 de dezembro de 2026"
+      "stand": "13 de dezembro de 2026"
     }
   },
   "sections": [
@@ -38,27 +38,27 @@
     {
       "de": {
         "heading": "Lokale Einstellungen und Standortsuche",
-        "body": "ScootRules speichert Sprache, Darstellung, die Bestätigung des Haftungshinweises, deine Reiseliste und Reise-Checkliste, die bereits gesehenen Stände der Länderregeln sowie Inhalts- und Rechtstext-Caches lokal auf dem Gerät. Nach erteilter Standortberechtigung kann die App einen ungefähren Standort über die Android-Systemgeocodierung in ein Land umwandeln. Die App speichert weder die Koordinaten noch das erkannte Land dauerhaft. Für die Umwandlung in ein Land können die ungefähren Koordinaten über den System-Geocoder an Google übermittelt werden. An uns werden sie nicht gesendet."
+        "body": "ScootRules speichert Sprache, Darstellung, die Bestätigung des Haftungshinweises, deine Reiseliste und Reise-Checkliste, die bereits gesehenen Stände der Länderregeln sowie Inhalts- und Rechtstext-Caches lokal auf dem Gerät. Für die Ländererkennung übergibt die App Breitengrad und Längengrad des ungefähren Standorts an die Geocodierung des Geräts. Sie verwendet den zurückgegebenen Ländercode und, falls verfügbar, den Ländernamen. Für die Umwandlung in ein Land können die ungefähren Koordinaten über den System-Geocoder an Google übermittelt werden. Die App speichert weder die Koordinaten noch das Ergebnis dauerhaft und sendet sie nicht an uns."
       },
       "en": {
         "heading": "Local settings and location search",
-        "body": "ScootRules stores the language, appearance, confirmation of the disclaimer, your travel list and travel checklist, the versions of the country rules you have already seen, and content and legal-text caches locally on the device. After location permission has been granted, the app may use Android system geocoding to turn an approximate location into a country. The app does not retain either the coordinates or the detected country. To turn it into a country, the system geocoder may transmit the approximate coordinates to Google. They are not sent to us."
+        "body": "ScootRules stores the language, appearance, confirmation of the disclaimer, your travel list and travel checklist, the versions of the country rules you have already seen, and content and legal-text caches locally on the device. To identify the country, the app provides the device’s geocoding service with the latitude and longitude of your approximate location. It uses the returned country code and, if available, the country name. To determine the country, the system geocoder may transmit the approximate coordinates to Google. The app does not retain the coordinates or result permanently or send them to us."
       },
       "es": {
         "heading": "Ajustes locales y búsqueda de ubicación",
-        "body": "ScootRules guarda localmente en el dispositivo el idioma, la apariencia, la confirmación del aviso de responsabilidad, tu lista de viaje y tu lista de comprobación de viaje, las versiones de las normas por país que ya has visto y las cachés de contenidos y textos legales. Tras conceder el permiso de ubicación, la aplicación puede usar la geocodificación del sistema Android para convertir una ubicación aproximada en un país. La aplicación no conserva ni las coordenadas ni el país detectado. Para convertirla en un país, el geocodificador del sistema puede transmitir las coordenadas aproximadas a Google. No se nos envían."
+        "body": "ScootRules guarda localmente en el dispositivo el idioma, la apariencia, la confirmación del aviso de responsabilidad, tu lista de viaje y tu lista de comprobación de viaje, las versiones de las normas por país que ya has visto y las cachés de contenidos y textos legales. Para identificar el país, la app facilita a la geocodificación del dispositivo la latitud y longitud de tu ubicación aproximada. Utiliza el código de país devuelto y, si está disponible, su nombre. Para determinar el país, el geocodificador del sistema puede transmitir las coordenadas aproximadas a Google. No guarda las coordenadas ni el resultado de forma permanente ni nos los envía."
       },
       "fr": {
         "heading": "Réglages locaux et recherche de localisation",
-        "body": "ScootRules conserve localement sur l'appareil la langue, l'apparence, la confirmation de l'avertissement de responsabilité, ta liste de voyage et ta liste de contrôle de voyage, les versions des règles par pays déjà consultées ainsi que les caches de contenu et de textes juridiques. Après l'octroi de l'autorisation de localisation, l'application peut utiliser le géocodage du système Android pour convertir une position approximative en pays. L'application ne conserve ni les coordonnées ni le pays détecté. Pour la convertir en pays, le géocodeur du système peut transmettre les coordonnées approximatives à Google. Elles ne nous sont pas envoyées."
+        "body": "ScootRules conserve localement sur l'appareil la langue, l'apparence, la confirmation de l'avertissement de responsabilité, ta liste de voyage et ta liste de contrôle de voyage, les versions des règles par pays déjà consultées ainsi que les caches de contenu et de textes juridiques. Pour identifier le pays, l’application transmet la latitude et la longitude de ta position approximative au service de géocodage de l’appareil. Elle utilise le code pays renvoyé et, si disponible, le nom du pays. Pour déterminer le pays, le géocodeur du système peut transmettre les coordonnées approximatives à Google. Elle ne conserve pas durablement les coordonnées ni le résultat et ne nous les transmet pas."
       },
       "it": {
         "heading": "Impostazioni locali e ricerca della posizione",
-        "body": "ScootRules salva localmente sul dispositivo la lingua, l'aspetto, la conferma dell'avvertenza di responsabilità, la tua lista di viaggio e la checklist di viaggio, le versioni delle regole per Paese già viste e le cache dei contenuti e dei testi legali. Dopo la concessione dell'autorizzazione alla posizione, l'app può usare la geocodifica di sistema Android per convertire una posizione approssimativa in un Paese. L'app non conserva né le coordinate né il Paese rilevato. Per convertirla in un Paese, il geocodificatore di sistema può trasmettere le coordinate approssimative a Google. A noi non vengono inviate."
+        "body": "ScootRules salva localmente sul dispositivo la lingua, l'aspetto, la conferma dell'avvertenza di responsabilità, la tua lista di viaggio e la checklist di viaggio, le versioni delle regole per Paese già viste e le cache dei contenuti e dei testi legali. Per individuare il Paese, l’app passa la latitudine e la longitudine della posizione approssimativa al servizio di geocodifica del dispositivo. Usa il codice del Paese restituito e, se disponibile, il nome. Per determinare il Paese, il geocodificatore di sistema può trasmettere le coordinate approssimative a Google. L’app non conserva in modo permanente le coordinate o il risultato e non ce li invia."
       },
       "pt": {
         "heading": "Definições locais e pesquisa de localização",
-        "body": "ScootRules guarda localmente no dispositivo o idioma, a aparência, a confirmação do aviso de responsabilidade, a tua lista de viagem e a lista de verificação de viagem, as versões das regras por país já vistas e as caches de conteúdos e de textos legais. Depois de concedida a permissão de localização, a aplicação pode usar a geocodificação do sistema Android para converter uma localização aproximada num país. A aplicação não conserva nem as coordenadas nem o país detetado. Para a converter num país, o geocodificador do sistema pode transmitir as coordenadas aproximadas à Google. Não nos são enviadas."
+        "body": "ScootRules guarda localmente no dispositivo o idioma, a aparência, a confirmação do aviso de responsabilidade, a tua lista de viagem e a lista de verificação de viagem, as versões das regras por país já vistas e as caches de conteúdos e de textos legais. Para identificar o país, a aplicação fornece a latitude e a longitude da localização aproximada à geocodificação do dispositivo. Utiliza o código do país devolvido e, se disponível, o nome. Para determinar o país, o geocodificador do sistema pode transmitir as coordenadas aproximadas à Google. A aplicação não guarda permanentemente as coordenadas nem o resultado e não nos envia esses dados."
       }
     },
     {
@@ -139,6 +139,7 @@
         "body": "Quando tiveres consultado dois países diferentes, ou um país em dois dias diferentes, ou usares a tua lista de viagem, a aplicação pode abrir a função de avaliação disponibilizada pelo Google Play no máximo uma vez a cada 120 dias. É o Google Play que decide se o diálogo aparece efetivamente. A aplicação não transmite dados de localização nem de utilização. Apenas os códigos dos países consultados, no máximo dois dias de calendário com consultas de países e a data do último pedido são guardados localmente. Se tocares em «Avaliar a app» nas definições, a aplicação abre a página do ScootRules no Google Play; aí aplicam-se as informações de privacidade da Google."
       }
     },
+    "play-review-purpose",
     {
       "de": {
         "heading": "Land wünschen per E-Mail",
@@ -168,27 +169,27 @@
     {
       "de": {
         "heading": "Google Play: Unterstützer-Kauf",
-        "body": "Über „ScootRules unterstützen“ kannst du freiwillig einen einmaligen In-App-Kauf über Google Play Billing tätigen. Zahlung und Abwicklung übernimmt Google; dabei verarbeitet Google deine Zahlungs- und Kontodaten nach den eigenen Datenschutzbestimmungen. Wir erhalten keine Zahlungsdaten. Die App fragt bei Google Play nur ab, ob der Kauf besteht, und speichert diesen Status lokal auf dem Gerät. Alle Inhalte bleiben auch ohne Kauf kostenlos nutzbar."
+        "body": "Über „ScootRules unterstützen“ kannst du freiwillig einen einmaligen In-App-Kauf über Google Play Billing tätigen. Zahlung und Abwicklung übernimmt Google; dabei verarbeitet Google deine Zahlungs- und Kontodaten nach den eigenen Datenschutzbestimmungen. Wir erhalten keine Zahlungsdaten. Die App fragt bei Google Play nur ab, ob der Kauf besteht, und speichert diesen Status lokal auf dem Gerät. Alle Inhalte bleiben auch ohne Kauf kostenlos nutzbar. Soweit wir Kaufdaten verarbeiten, die für die Abwicklung oder Wiederherstellung des Kaufs erforderlich sind, beruht dies auf Art. 6 Abs. 1 lit. b DSGVO."
       },
       "en": {
         "heading": "Google Play: supporter purchase",
-        "body": "Via “Support ScootRules” you can voluntarily make a one-time in-app purchase through Google Play Billing. Google handles payment and processing and processes your payment and account data under its own privacy policy. We do not receive any payment data. The app only asks Google Play whether the purchase exists and stores this status locally on the device. All content remains free to use without a purchase."
+        "body": "Via “Support ScootRules” you can voluntarily make a one-time in-app purchase through Google Play Billing. Google handles payment and processing and processes your payment and account data under its own privacy policy. We do not receive any payment data. The app only asks Google Play whether the purchase exists and stores this status locally on the device. All content remains free to use without a purchase. Where we process purchase data necessary to complete or restore the purchase, the legal basis is Article 6(1)(b) GDPR."
       },
       "es": {
         "heading": "Google Play: compra de apoyo",
-        "body": "Con «Apoyar ScootRules» puedes realizar voluntariamente una compra única en la aplicación mediante Google Play Billing. Google gestiona el pago y la tramitación y trata tus datos de pago y de cuenta según su propia política de privacidad. No recibimos ningún dato de pago. La aplicación solo consulta a Google Play si la compra existe y guarda este estado localmente en el dispositivo. Todo el contenido sigue siendo gratuito sin compra."
+        "body": "Con «Apoyar ScootRules» puedes realizar voluntariamente una compra única en la aplicación mediante Google Play Billing. Google gestiona el pago y la tramitación y trata tus datos de pago y de cuenta según su propia política de privacidad. No recibimos ningún dato de pago. La aplicación solo consulta a Google Play si la compra existe y guarda este estado localmente en el dispositivo. Todo el contenido sigue siendo gratuito sin compra. Cuando tratamos datos de compra necesarios para tramitarla o restaurarla, la base jurídica es el artículo 6.1.b del RGPD."
       },
       "fr": {
         "heading": "Google Play : achat de soutien",
-        "body": "Avec « Soutenir ScootRules », tu peux effectuer volontairement un achat intégré unique via Google Play Billing. Google gère le paiement et son traitement et traite tes données de paiement et de compte selon sa propre politique de confidentialité. Nous ne recevons aucune donnée de paiement. L'application demande uniquement à Google Play si l'achat existe et conserve ce statut en local sur l'appareil. Tout le contenu reste gratuit sans achat."
+        "body": "Avec « Soutenir ScootRules », tu peux effectuer volontairement un achat intégré unique via Google Play Billing. Google gère le paiement et son traitement et traite tes données de paiement et de compte selon sa propre politique de confidentialité. Nous ne recevons aucune donnée de paiement. L'application demande uniquement à Google Play si l'achat existe et conserve ce statut en local sur l'appareil. Tout le contenu reste gratuit sans achat. Lorsque nous traitons des données d’achat nécessaires pour effectuer ou restaurer l’achat, la base juridique est l’article 6, paragraphe 1, point b, du RGPD."
       },
       "it": {
         "heading": "Google Play: acquisto di sostegno",
-        "body": "Con «Sostieni ScootRules» puoi effettuare volontariamente un acquisto in-app unico tramite Google Play Billing. Google gestisce il pagamento e la relativa elaborazione e tratta i tuoi dati di pagamento e dell'account secondo la propria informativa sulla privacy. Non riceviamo alcun dato di pagamento. L'app chiede a Google Play solo se l'acquisto esiste e salva questo stato in locale sul dispositivo. Tutti i contenuti restano gratuiti anche senza acquisto."
+        "body": "Con «Sostieni ScootRules» puoi effettuare volontariamente un acquisto in-app unico tramite Google Play Billing. Google gestisce il pagamento e la relativa elaborazione e tratta i tuoi dati di pagamento e dell'account secondo la propria informativa sulla privacy. Non riceviamo alcun dato di pagamento. L'app chiede a Google Play solo se l'acquisto esiste e salva questo stato in locale sul dispositivo. Tutti i contenuti restano gratuiti anche senza acquisto. Quando trattiamo dati di acquisto necessari per completare o ripristinare l’acquisto, la base giuridica è l’art. 6, par. 1, lett. b, del GDPR."
       },
       "pt": {
         "heading": "Google Play: compra de apoio",
-        "body": "Através de «Apoiar o ScootRules» podes fazer voluntariamente uma compra única na aplicação através do Google Play Billing. A Google trata do pagamento e do processamento e trata os teus dados de pagamento e de conta segundo a sua própria política de privacidade. Não recebemos quaisquer dados de pagamento. A aplicação apenas pergunta ao Google Play se a compra existe e guarda este estado localmente no dispositivo. Todo o conteúdo continua gratuito sem compra."
+        "body": "Através de «Apoiar o ScootRules» podes fazer voluntariamente uma compra única na aplicação através do Google Play Billing. A Google trata do pagamento e do processamento e trata os teus dados de pagamento e de conta segundo a sua própria política de privacidade. Não recebemos quaisquer dados de pagamento. A aplicação apenas pergunta ao Google Play se a compra existe e guarda este estado localmente no dispositivo. Todo o conteúdo continua gratuito sem compra. Quando tratamos dados de compra necessários para efetuar ou restaurar a compra, a base jurídica é o artigo 6.º, n.º 1, alínea b), do RGPD."
       }
     },
     "legal-sync",

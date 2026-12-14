@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "it",
   "title": "Informativa sulla privacy",
   "app": "ConcreteCalc",
-  "stand": "11 dicembre 2026",
+  "stand": "13 dicembre 2026",
   "sections": [
     {
       "number": 1,
@@ -19,7 +19,7 @@
     {
       "number": 3,
       "heading": "Acquisti tramite Google Play",
-      "body": "ConcreteCalc Pro sblocca i progetti e l'esportazione PDF ed è un acquisto in-app una tantum, senza abbonamento. Inoltre puoi lasciare volontariamente una mancia in tre livelli; non sblocca nulla e può essere acquistata più volte. Google gestisce pagamento e dati dell'account come titolare autonomo. L'app riceve solo l'ID prodotto, lo stato dell'acquisto, lo stato di conferma e un token di acquisto con cui conferma l'acquisto Pro o segna la mancia come consumata, mai dati di pagamento. Lo stato Pro sbloccato viene salvato in locale e interrogato regolarmente presso Google Play, così che anche i rimborsi abbiano effetto. L'app non salva le mance. La libreria Google Play Billing inclusa nell'app può trasmettere a Google dati operativi e diagnostici."
+      "body": "ConcreteCalc Pro sblocca i progetti e l'esportazione PDF ed è un acquisto in-app una tantum, senza abbonamento. Inoltre puoi lasciare volontariamente una mancia in tre livelli; non sblocca nulla e può essere acquistata più volte. Google gestisce pagamento e dati dell'account come titolare autonomo. L'app riceve solo l'ID prodotto, lo stato dell'acquisto, lo stato di conferma e un token di acquisto con cui conferma l'acquisto Pro o segna la mancia come consumata, mai dati di pagamento. Lo stato Pro sbloccato viene salvato in locale e interrogato regolarmente presso Google Play, così che anche i rimborsi abbiano effetto. L'app non salva le mance. La libreria Google Play Billing inclusa nell'app può trasmettere a Google dati operativi e diagnostici. Quando trattiamo dati di acquisto necessari per completare o ripristinare l’acquisto, la base giuridica è l’art. 6, par. 1, lett. b, del GDPR."
     },
     {
       "number": 4,
@@ -33,26 +33,31 @@
     },
     {
       "number": 6,
-      "heading": "Contatto via e-mail",
-      "body": "Se tocchi «Contatto privacy» nella schermata sulla privacy, l'app apre il tuo programma di posta. L'invio avviene solo se spedisci tu l'e-mail; in tal caso riceviamo il tuo indirizzo e il contenuto del messaggio per risponderti."
+      "heading": "Finalità della richiesta di valutazione",
+      "body": "Quando trattiamo dati personali per chiedere una valutazione, ci basiamo sul nostro legittimo interesse a ricevere pareri volontari sull’app (art. 6, par. 1, lett. f, del GDPR)."
     },
     {
       "number": 7,
+      "heading": "Contatto via e-mail",
+      "body": "Se tocchi «Contatto privacy» nella schermata sulla privacy, l'app apre il tuo programma di posta. L'invio avviene solo se spedisci tu l'e-mail; in tal caso riceviamo il tuo indirizzo e il contenuto del messaggio per risponderti. La base giuridica è l’art. 6, par. 1, lett. b, del GDPR per le richieste contrattuali e le misure precontrattuali che richiedi. Per le altre richieste, è il nostro legittimo interesse a rispondere (art. 6, par. 1, lett. f, del GDPR)."
+    },
+    {
+      "number": 8,
       "heading": "Cancellazione dei dati",
       "body": "Cancelli la cronologia «Calcoli recenti» con «Cancella» nella schermata iniziale; calcoli e progetti salvati li elimini nell'app, in Progetti. Rimuovi le impostazioni salvate, i prezzi, la cronologia, i progetti e lo stato Pro locale tramite Android → App → ConcreteCalc → Cancella archiviazione oppure disinstallando l'app. Il diritto Pro acquistato resta associato al tuo account Google Play e può essere ripristinato nell'app."
     },
     {
-      "number": 8,
+      "number": 9,
       "heading": "Riferimenti ad altre app",
       "body": "Nelle impostazioni compare una sezione \"Altre app\" con altre app dello stesso fornitore. L'elenco è incluso nell'app e, all'apertura delle impostazioni, viene aggiornato da un repository pubblico di GitHub, di norma al massimo una volta ogni 24 ore (prima, dopo un tentativo non riuscito). Tecnicamente, ciò trasmette il tuo indirizzo IP a GitHub. Non vengono trasmessi dati inseriti, risultati o altre informazioni su di te e l'elenco non è personalizzato. Aprendo una voce si avvia il Google Play Store, di cui Google è titolare autonomo. La base giuridica è il nostro legittimo interesse a informare sulle nostre app (art. 6, par. 1, lett. f, GDPR)."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "I tuoi diritti",
-      "body": "Ai sensi del GDPR hai in particolare diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità e opposizione, nonché il diritto di proporre reclamo a un'autorità di controllo. I dati dell'app sono generalmente conservati localmente sotto il tuo controllo, quindi puoi consultarli, modificarli o eliminarli lì. Per i dati di un account Google utilizzato volontariamente, il referente competente è Google."
+      "body": "Ai sensi del GDPR hai in particolare diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità e opposizione, nonché il diritto di proporre reclamo a un'autorità di controllo. I dati dell'app sono generalmente conservati localmente sotto il tuo controllo, quindi puoi consultarli, modificarli o eliminarli lì. Puoi revocare il consenso in qualsiasi momento con effetto per il futuro. La revoca non pregiudica la liceità del trattamento precedente. Puoi contattarci per i trattamenti di cui siamo responsabili. Quando un fornitore esterno agisce come titolare autonomo, si applica la sua informativa sulla privacy."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "Modifiche alla presente informativa",
       "body": "La presente informativa viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione attuale è disponibile all'indirizzo indicato."
     }

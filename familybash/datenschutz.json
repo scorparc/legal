@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "de",
   "title": "Datenschutzerklärung",
   "app": "FamilyBash",
-  "stand": "11. Dezember 2026",
+  "stand": "13. Dezember 2026",
   "sections": [
     {
       "number": 1,
@@ -29,7 +29,7 @@
     {
       "number": 5,
       "heading": "Käufe über Google Play",
-      "body": "FamilyBash Pro ist ein einmaliger In-App-Kauf. Google Play verarbeitet die Kauf-, Zahlungs- und Kontodaten. Die App nutzt davon nur den Kaufstatus und speichert ihn auf dem Gerät; Zahlungsdaten erhalten wir nicht."
+      "body": "FamilyBash Pro ist ein einmaliger In-App-Kauf. Google Play verarbeitet die Kauf-, Zahlungs- und Kontodaten. Die App nutzt davon nur den Kaufstatus und speichert ihn auf dem Gerät; Zahlungsdaten erhalten wir nicht. Soweit wir Kaufdaten verarbeiten, die für die Abwicklung oder Wiederherstellung des Kaufs erforderlich sind, beruht dies auf Art. 6 Abs. 1 lit. b DSGVO."
     },
     {
       "number": 6,
@@ -43,21 +43,26 @@
     },
     {
       "number": 8,
+      "heading": "Zweck der Bewertungsanfrage",
+      "body": "Soweit wir für die Bewertungsanfrage personenbezogene Daten verarbeiten, beruht dies auf unserem berechtigten Interesse an freiwilligen Rückmeldungen zur App (Art. 6 Abs. 1 lit. f DSGVO)."
+    },
+    {
+      "number": 9,
       "heading": "Kinder und Eltern",
       "body": "FamilyBash enthält keine Werbung, kein Tracking, keine Analyse und keine Konten. Spielernamen und Altersgruppen von Kindern bleiben auf dem Gerät. Sie verlassen es nur, wenn eine nach der Altersabfrage zugelassene Person die optionale Google-Drive-Sicherung nutzt oder selbst eine Sicherungsdatei exportiert und weitergibt. Die Google-Anmeldung ist nach einer nicht ausreichenden Antwort gesperrt. Eltern erreichen uns bei Fragen unter vardholt@gmail.com; die Daten auf dem Gerät können sie selbst löschen, indem sie den App-Speicher in Android löschen oder die App deinstallieren."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Abruf und Aktualisierung der Rechtstexte",
       "body": "Damit Impressum und Datenschutzerklärung aktuell bleiben, ruft die App die öffentlichen Rechtstexte von raw.githubusercontent.com (GitHub) normalerweise höchstens einmal alle 24 Stunden ab, ohne dass du etwas auslösen musst; nach einem fehlgeschlagenen Versuch auch früher. Dabei wird technisch bedingt deine IP-Adresse an GitHub übertragen. Es werden keine App-Inhalte oder Nutzungsprofile an uns übermittelt. Ohne Internetverbindung werden die mit der App ausgelieferten Fassungen angezeigt. Der Abruf erfolgt in unserem berechtigten Interesse an aktuellen Pflichtinformationen (Art. 6 Abs. 1 lit. f DSGVO)."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "Deine Rechte",
-      "body": "Du hast nach der DSGVO insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde. Da die App-Daten grundsätzlich lokal bei dir liegen, kannst du sie dort selbst einsehen, ändern oder löschen. Für Daten in einem freiwillig genutzten Google-Konto ist Google der zuständige Ansprechpartner."
+      "body": "Du hast nach der DSGVO insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde. Da die App-Daten grundsätzlich lokal bei dir liegen, kannst du sie dort selbst einsehen, ändern oder löschen. Eine erteilte Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen. Die Rechtmäßigkeit der Verarbeitung bis zum Widerruf bleibt unberührt. Für Verarbeitungen, für die wir verantwortlich sind, kannst du dich an uns wenden. Für Verarbeitungen in eigener Verantwortung eines externen Anbieters gelten dessen Datenschutzhinweise."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Änderungen dieser Erklärung",
       "body": "Diese Datenschutzerklärung wird bei Änderungen der App, der eingesetzten Dienste oder der Datenverarbeitung angepasst. Die jeweils aktuelle Fassung ist unter der verlinkten Adresse abrufbar."
     }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "fr",
   "title": "Politique de confidentialité",
   "app": "ZahnTagebuch",
-  "stand": "11 décembre 2026",
+  "stand": "13 décembre 2026",
   "sections": [
     {
       "number": 1,
@@ -34,35 +34,40 @@
     {
       "number": 6,
       "heading": "Google Play : achat et évaluation",
-      "body": "ZahnTagebuch Pro est un achat intégré unique. Google Play traite les données de paiement et du compte ; l'application ne conserve que le statut de l'achat. Dès qu'au moins deux dents sont enregistrées, l'application peut ouvrir après une saisie la fonction d'évaluation fournie par Google Play, au maximum une fois tous les 120 jours. Google Play décide si la boîte de dialogue s'affiche réellement. La date de la dernière demande est enregistrée localement à cette fin. Si tu touches l'option d'évaluation de l'application dans les paramètres, la page de l'application s'ouvre sur Google Play. L'application ne transmet aucune donnée dentaire, de profil ou de sauvegarde par cette fonction."
+      "body": "ZahnTagebuch Pro est un achat intégré unique. Google Play traite les données de paiement et du compte ; l'application ne conserve que le statut de l'achat. Dès qu'au moins deux dents sont enregistrées, l'application peut ouvrir après une saisie la fonction d'évaluation fournie par Google Play, au maximum une fois tous les 120 jours. Google Play décide si la boîte de dialogue s'affiche réellement. La date de la dernière demande est enregistrée localement à cette fin. Si tu touches l'option d'évaluation de l'application dans les paramètres, la page de l'application s'ouvre sur Google Play. L'application ne transmet aucune donnée dentaire, de profil ou de sauvegarde par cette fonction. Lorsque nous traitons des données d’achat nécessaires pour effectuer ou restaurer l’achat, la base juridique est l’article 6, paragraphe 1, point b, du RGPD."
     },
     {
       "number": 7,
+      "heading": "Finalité de la demande d’évaluation",
+      "body": "Lorsque nous traitons des données personnelles pour demander une évaluation, nous nous fondons sur notre intérêt légitime à recevoir des avis volontaires sur l’application (article 6, paragraphe 1, point f, du RGPD)."
+    },
+    {
+      "number": 8,
       "heading": "Suppression des données",
       "body": "Supprime les entrées ou profils d'enfants individuels dans l'application. Un profil d'enfant supprimé reste d'abord entièrement conservé dans la corbeille pendant 30 jours. Tu peux l'y restaurer ou le supprimer définitivement tout de suite ; après 30 jours, l'application le supprime définitivement au démarrage suivant. Les profils de la corbeille ne font pas partie des sauvegardes. Supprime toutes les données locales en désinstallant l'application ou via l'effacement du stockage Android. Supprime une sauvegarde Drive dans l'application ou dans ton compte Google."
     },
     {
-      "number": 8,
+      "number": 9,
       "heading": "Verrouillage facultatif de l'application",
       "body": "Tu peux activer un verrouillage et déverrouiller ensuite l'application par empreinte digitale, reconnaissance faciale ou code de l'appareil. Android effectue la vérification ; l'application ne reçoit que le résultat, ni données biométriques ni code. Il est enregistré localement si le verrouillage est activé."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Références à d'autres applications",
       "body": "Les paramètres peuvent afficher une rubrique « Autres applications ». La liste utilisée est téléchargée avec les textes juridiques depuis le même dépôt public, normalement au maximum une fois toutes les 24 heures (plus tôt après une tentative échouée) ; la même remarque concernant ton adresse IP s'applique que pour le téléchargement des textes juridiques. Aucune information te concernant, concernant tes enfants ou leurs dents n'est transmise, et la liste n'est pas personnalisée. L'ouverture d'une entrée lance le Google Play Store, dont Google est responsable de manière indépendante. La base légale est notre intérêt légitime à informer sur nos propres applications (art. 6, § 1, point f, RGPD)."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "Consultation et mise à jour des textes légaux",
       "body": "Pour maintenir à jour les mentions légales et la politique de confidentialité, l'application télécharge les versions JSON uniquement depuis raw.githubusercontent.com, normalement au maximum une fois toutes les 24 heures et les conserve localement. Après une tentative échouée ou lors d'une actualisation manuelle, le téléchargement peut avoir lieu plus tôt. Cette opération transmet techniquement ton adresse IP à GitHub. Aucun contenu de l'application ni profil d'utilisation ne nous est transmis. Sans connexion Internet, les versions intégrées à l'application sont affichées. Si tu sélectionnes « Ouvrir dans le navigateur », la version HTML correspondante est ouverte via GitHub Pages dans une application externe. La consultation repose sur notre intérêt légitime à maintenir à jour les informations obligatoires (art. 6, par. 1, point f du RGPD)."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Tes droits",
-      "body": "En vertu du RGPD, tu disposes notamment des droits d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition, ainsi que du droit d'introduire une réclamation auprès d'une autorité de contrôle. Les données de l'application sont généralement conservées localement sous ton contrôle ; tu peux donc les consulter, les modifier ou les supprimer. Pour les données d'un compte Google utilisé volontairement, Google est l'interlocuteur compétent."
+      "body": "En vertu du RGPD, tu disposes notamment des droits d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition, ainsi que du droit d'introduire une réclamation auprès d'une autorité de contrôle. Les données de l'application sont généralement conservées localement sous ton contrôle ; tu peux donc les consulter, les modifier ou les supprimer. Tu peux retirer ton consentement à tout moment pour l’avenir. Cela ne remet pas en cause la licéité du traitement effectué avant le retrait. Tu peux nous contacter pour les traitements dont nous sommes responsables. Lorsqu’un prestataire externe agit comme responsable du traitement à part entière, sa notice de confidentialité s’applique."
     },
     {
-      "number": 12,
+      "number": 13,
       "heading": "Modifications de cette politique",
       "body": "Cette politique est mise à jour lorsque l'application, les services utilisés ou le traitement des données changent. La version actuelle est disponible à l'adresse indiquée."
     }

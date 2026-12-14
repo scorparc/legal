@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "es",
   "title": "Política de privacidad",
   "app": "ConcreteCalc",
-  "stand": "11 de diciembre de 2026",
+  "stand": "13 de diciembre de 2026",
   "sections": [
     {
       "number": 1,
@@ -19,7 +19,7 @@
     {
       "number": 3,
       "heading": "Compras a través de Google Play",
-      "body": "ConcreteCalc Pro desbloquea los proyectos y la exportación a PDF y es una compra única dentro de la aplicación, sin suscripción. Además, puedes dejar voluntariamente una propina en tres niveles; no desbloquea nada y se puede comprar varias veces. Google gestiona el pago y los datos de la cuenta como responsable independiente. La aplicación solo recibe el identificador del producto, el estado de la compra, el estado de confirmación y un token de compra con el que confirma la compra de Pro o marca la propina como consumida, nunca datos de pago. El estado Pro desbloqueado se guarda localmente y se vuelve a consultar en Google Play con regularidad para que también surtan efecto los reembolsos. La aplicación no guarda las propinas. La biblioteca Google Play Billing incluida en la aplicación puede transmitir a Google datos de funcionamiento y diagnóstico."
+      "body": "ConcreteCalc Pro desbloquea los proyectos y la exportación a PDF y es una compra única dentro de la aplicación, sin suscripción. Además, puedes dejar voluntariamente una propina en tres niveles; no desbloquea nada y se puede comprar varias veces. Google gestiona el pago y los datos de la cuenta como responsable independiente. La aplicación solo recibe el identificador del producto, el estado de la compra, el estado de confirmación y un token de compra con el que confirma la compra de Pro o marca la propina como consumida, nunca datos de pago. El estado Pro desbloqueado se guarda localmente y se vuelve a consultar en Google Play con regularidad para que también surtan efecto los reembolsos. La aplicación no guarda las propinas. La biblioteca Google Play Billing incluida en la aplicación puede transmitir a Google datos de funcionamiento y diagnóstico. Cuando tratamos datos de compra necesarios para tramitarla o restaurarla, la base jurídica es el artículo 6.1.b del RGPD."
     },
     {
       "number": 4,
@@ -33,26 +33,31 @@
     },
     {
       "number": 6,
-      "heading": "Contacto por correo electrónico",
-      "body": "Si tocas «Contacto de privacidad» en la pantalla de privacidad, la aplicación abre tu programa de correo. Solo se envía si tú mandas el correo; entonces recibimos tu dirección y el contenido de tu mensaje para responderlo."
+      "heading": "Finalidad de la solicitud de valoración",
+      "body": "Cuando tratamos datos personales para solicitar una valoración, nos basamos en nuestro interés legítimo en recibir opiniones voluntarias sobre la app (artículo 6.1.f del RGPD)."
     },
     {
       "number": 7,
+      "heading": "Contacto por correo electrónico",
+      "body": "Si tocas «Contacto de privacidad» en la pantalla de privacidad, la aplicación abre tu programa de correo. Solo se envía si tú mandas el correo; entonces recibimos tu dirección y el contenido de tu mensaje para responderlo. La base jurídica es el artículo 6.1.b del RGPD para consultas relativas a un contrato y medidas precontractuales que solicites. Para otras consultas, es nuestro interés legítimo en responderlas (artículo 6.1.f del RGPD)."
+    },
+    {
+      "number": 8,
       "heading": "Eliminación de datos",
       "body": "El historial «Calculado recientemente» se borra con «Borrar» en la pantalla de inicio; los cálculos y proyectos guardados se eliminan en la aplicación, en Proyectos. Elimina los ajustes guardados, los precios, el historial, los proyectos y el estado Pro local en Android → Aplicaciones → ConcreteCalc → Borrar almacenamiento, o desinstalando la aplicación. El derecho Pro adquirido permanece en tu cuenta de Google Play y puede restaurarse en la aplicación."
     },
     {
-      "number": 8,
+      "number": 9,
       "heading": "Referencias a otras aplicaciones",
       "body": "En los ajustes aparece una sección «Más aplicaciones» con otras aplicaciones del mismo proveedor. La lista está incluida en la aplicación y, al abrir los ajustes, se actualiza desde un repositorio público de GitHub, normalmente como máximo una vez cada 24 horas (antes, tras un intento fallido). Técnicamente, esto transmite tu dirección IP a GitHub. No se envían datos introducidos, resultados ni otra información sobre ti, y la lista no está personalizada. Al abrir una entrada se inicia Google Play Store, del que Google es responsable de forma independiente. La base jurídica es nuestro interés legítimo en informar sobre nuestras propias aplicaciones (art. 6.1.f del RGPD)."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Tus derechos",
-      "body": "Conforme al RGPD tienes, en particular, derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición, así como derecho a presentar una reclamación ante una autoridad de control. Los datos de la aplicación se guardan normalmente de forma local bajo tu control, por lo que puedes consultarlos, modificarlos o eliminarlos allí. Para los datos de una cuenta de Google utilizada voluntariamente, el contacto competente es Google."
+      "body": "Conforme al RGPD tienes, en particular, derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición, así como derecho a presentar una reclamación ante una autoridad de control. Los datos de la aplicación se guardan normalmente de forma local bajo tu control, por lo que puedes consultarlos, modificarlos o eliminarlos allí. Puedes retirar tu consentimiento en cualquier momento con efectos para el futuro. Esto no afecta a la licitud del tratamiento anterior a la retirada. Puedes dirigirte a nosotros por los tratamientos de los que somos responsables. Cuando un proveedor externo actúa como responsable por cuenta propia, se aplica su información de privacidad."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "Cambios de esta política",
       "body": "Esta política se actualizará cuando cambien la aplicación, los servicios utilizados o el tratamiento de datos. La versión actual está disponible en la dirección enlazada."
     }

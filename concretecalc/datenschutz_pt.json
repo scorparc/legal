@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11.1",
+  "version": "2026-12-13.1",
   "language": "pt",
   "title": "Política de privacidade",
   "app": "ConcreteCalc",
-  "stand": "11 de dezembro de 2026",
+  "stand": "13 de dezembro de 2026",
   "sections": [
     {
       "number": 1,
@@ -19,7 +19,7 @@
     {
       "number": 3,
       "heading": "Compras através do Google Play",
-      "body": "O ConcreteCalc Pro desbloqueia os projetos e a exportação PDF e é uma compra única na aplicação, sem subscrição. Além disso, podes deixar voluntariamente uma gorjeta em três níveis; não desbloqueia nada e pode ser comprada várias vezes. A Google trata o pagamento e os dados da conta como responsável autónomo. A aplicação recebe apenas o ID do produto, o estado da compra, o estado de confirmação e um token de compra com o qual confirma a compra Pro ou marca a gorjeta como consumida, nunca dados de pagamento. O estado Pro desbloqueado é guardado localmente e consultado regularmente no Google Play, para que os reembolsos também produzam efeito. A aplicação não guarda as gorjetas. A biblioteca Google Play Billing incluída na aplicação pode transmitir à Google dados operacionais e de diagnóstico."
+      "body": "O ConcreteCalc Pro desbloqueia os projetos e a exportação PDF e é uma compra única na aplicação, sem subscrição. Além disso, podes deixar voluntariamente uma gorjeta em três níveis; não desbloqueia nada e pode ser comprada várias vezes. A Google trata o pagamento e os dados da conta como responsável autónomo. A aplicação recebe apenas o ID do produto, o estado da compra, o estado de confirmação e um token de compra com o qual confirma a compra Pro ou marca a gorjeta como consumida, nunca dados de pagamento. O estado Pro desbloqueado é guardado localmente e consultado regularmente no Google Play, para que os reembolsos também produzam efeito. A aplicação não guarda as gorjetas. A biblioteca Google Play Billing incluída na aplicação pode transmitir à Google dados operacionais e de diagnóstico. Quando tratamos dados de compra necessários para efetuar ou restaurar a compra, a base jurídica é o artigo 6.º, n.º 1, alínea b), do RGPD."
     },
     {
       "number": 4,
@@ -33,26 +33,31 @@
     },
     {
       "number": 6,
-      "heading": "Contacto por e-mail",
-      "body": "Se tocares em «Contacto de privacidade» no ecrã de privacidade, a aplicação abre o teu programa de e-mail. Só é enviado se fores tu a enviar o e-mail; nesse caso, recebemos o teu endereço e o conteúdo da mensagem para te respondermos."
+      "heading": "Finalidade do pedido de avaliação",
+      "body": "Quando tratamos dados pessoais para pedir uma avaliação, a base é o nosso interesse legítimo em receber opiniões voluntárias sobre a aplicação (artigo 6.º, n.º 1, alínea f), do RGPD)."
     },
     {
       "number": 7,
+      "heading": "Contacto por e-mail",
+      "body": "Se tocares em «Contacto de privacidade» no ecrã de privacidade, a aplicação abre o teu programa de e-mail. Só é enviado se fores tu a enviar o e-mail; nesse caso, recebemos o teu endereço e o conteúdo da mensagem para te respondermos. A base jurídica é o artigo 6.º, n.º 1, alínea b), do RGPD para pedidos contratuais e diligências pré-contratuais a teu pedido. Para outros pedidos, é o nosso interesse legítimo em responder (artigo 6.º, n.º 1, alínea f), do RGPD)."
+    },
+    {
+      "number": 8,
       "heading": "Eliminação de dados",
       "body": "Apagas o histórico «Calculados recentemente» com «Limpar» no ecrã inicial; os cálculos e projetos guardados eliminas na aplicação, em Projetos. Remove as definições guardadas, os preços, o histórico, os projetos e o estado Pro local em Android → Aplicações → ConcreteCalc → Limpar armazenamento ou desinstalando a aplicação. Um direito Pro adquirido permanece na tua conta Google Play e pode ser restaurado na aplicação."
     },
     {
-      "number": 8,
+      "number": 9,
       "heading": "Referências a outras aplicações",
       "body": "Nas definições aparece uma secção «Mais aplicações» com outras aplicações do mesmo fornecedor. A lista está incluída na aplicação e, ao abrir as definições, é atualizada a partir de um repositório público do GitHub, normalmente no máximo uma vez a cada 24 horas (mais cedo após uma tentativa falhada). Tecnicamente, isto transmite o teu endereço IP ao GitHub. Não são enviados dados introduzidos, resultados nem outras informações sobre ti, e a lista não é personalizada. Ao abrir uma entrada, é iniciada a Google Play Store, pela qual a Google é responsável de forma independente. A base jurídica é o nosso interesse legítimo em informar sobre as nossas próprias aplicações (art. 6.º, n.º 1, alínea f, do RGPD)."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Os teus direitos",
-      "body": "Nos termos do RGPD tens, em particular, direito de acesso, retificação, apagamento, limitação do tratamento, portabilidade e oposição, bem como o direito de apresentar uma reclamação junto de uma autoridade de controlo. Os dados da aplicação são geralmente guardados localmente sob o teu controlo, pelo que podes consultá-los, alterá-los ou eliminá-los aí. Para os dados de uma conta Google utilizada voluntariamente, o contacto competente é o Google."
+      "body": "Nos termos do RGPD tens, em particular, direito de acesso, retificação, apagamento, limitação do tratamento, portabilidade e oposição, bem como o direito de apresentar uma reclamação junto de uma autoridade de controlo. Os dados da aplicação são geralmente guardados localmente sob o teu controlo, pelo que podes consultá-los, alterá-los ou eliminá-los aí. Podes retirar o teu consentimento a qualquer momento, com efeitos para o futuro. A retirada não afeta a licitude do tratamento anterior. Podes contactar-nos sobre os tratamentos pelos quais somos responsáveis. Quando um fornecedor externo atua como responsável autónomo, aplica-se o seu aviso de privacidade."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "Alterações a esta política",
       "body": "Esta política é atualizada quando mudam a aplicação, os serviços utilizados ou o tratamento de dados. A versão atual está disponível no endereço indicado."
     }
