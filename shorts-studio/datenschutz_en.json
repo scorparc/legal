@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "version": "2026-12-24.1",
+  "language": "en",
+  "title": "Privacy policy",
+  "app": "Shorts Studio",
+  "stand": "24 December 2026",
+  "sections": [
+    {
+      "number": 1,
+      "heading": "Controller",
+      "body": "Marc Neumann – postal address: see legal notice: https://legal.vardholt.com/impressum_en.html\nEmail: vardholt@gmail.com"
+    },
+    {
+      "number": 2,
+      "heading": "What this is",
+      "body": "Shorts Studio is an internal tool that runs on the operator's own computer. It uploads the operator's own videos to the operator's own YouTube channels, schedules their publication and retrieves the figures for these videos. It is not a public service: other people cannot sign up, and no third-party accounts are connected. There is no advertising and no tracking."
+    },
+    {
+      "number": 3,
+      "heading": "Access to Google and YouTube data",
+      "body": "Shorts Studio uses the YouTube API Services. After explicit consent in the Google sign-in window it uses three permissions:\n– Upload videos: video file, title, description, tags and publication time.\n– View the YouTube account: ID and name of the operator's own channel, to avoid mixing up channels.\n– View YouTube Analytics reports: aggregated figures per own video, such as views, watch time, shares and new subscribers.\nInformation about individual viewers, comments or private messages is not retrieved."
+    },
+    {
+      "number": 4,
+      "heading": "Use and disclosure",
+      "body": "The retrieved data is used only to publish and evaluate the operator's own videos. It is not sold, not used for advertising and not used to train generalised AI models. The operator uses an AI assistant provided by Anthropic PBC (USA) to run and evaluate the tool; video titles, video IDs and the aggregated figures may be processed there. Access keys are not passed on.\nShorts Studio's use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements: https://developers.google.com/terms/api-services-user-data-policy"
+    },
+    {
+      "number": 5,
+      "heading": "Storage, deletion and withdrawal",
+      "body": "Access keys, video IDs and figures are stored locally on the operator's computer and deleted there once they are no longer needed. Access can be revoked at any time at https://myaccount.google.com/permissions; no further retrieval is possible after that."
+    },
+    {
+      "number": 6,
+      "heading": "YouTube and Google",
+      "body": "YouTube is subject to the YouTube Terms of Service (https://www.youtube.com/t/terms) and the Google Privacy Policy (https://policies.google.com/privacy)."
+    },
+    {
+      "number": 7,
+      "heading": "This website",
+      "body": "This page is delivered via GitHub Pages by GitHub, Inc. (USA). For technical reasons, GitHub processes your IP address. The page sets no cookies of its own and contains no analytics tools. The legal basis is Art. 6(1)(f) GDPR (providing this information)."
+    },
+    {
+      "number": 8,
+      "heading": "Your rights",
+      "body": "Under the GDPR you have, in particular, the rights of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a data protection supervisory authority. App data is generally stored locally under your control, so you can inspect, change or delete it there. You may withdraw your consent at any time with effect for the future. This does not affect the lawfulness of processing before withdrawal. You can contact us about processing for which we are responsible. An external provider’s privacy notice applies where that provider acts as a controller in its own right."
+    },
+    {
+      "number": 9,
+      "heading": "Changes to this policy",
+      "body": "This privacy policy is updated when the app, the services used or the data processing changes. The current version is available at the linked address."
+    }
+  ]
+}

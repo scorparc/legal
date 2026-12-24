@@ -15,7 +15,8 @@
     "levelcamp": "2026-12-13.1",
     "concretecalc": "2026-12-13.1",
     "papersnap": "2026-12-13.1",
-    "baupilot": "2026-12-13.1"
+    "baupilot": "2026-12-13.1",
+    "shorts-studio": "2026-12-24.1"
   },
   "version": "2026-12-13.1",
   "effective": "2026-12-13",
@@ -44,7 +45,8 @@
     "concretecalc": "concretecalc/datenschutz.json",
     "papersnap": "papersnap/datenschutz.json",
     "baupilot": "baupilot/datenschutz.json",
-    "kidcento": "kidcento/de/privacy.json"
+    "kidcento": "kidcento/de/privacy.json",
+    "shorts-studio": "shorts-studio/datenschutz.json"
   },
   "sync": {
     "intervalHours": 24,

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "version": "2026-12-24.1",
+  "language": "de",
+  "title": "Datenschutzerklärung",
+  "app": "Shorts Studio",
+  "stand": "24. Dezember 2026",
+  "sections": [
+    {
+      "number": 1,
+      "heading": "Verantwortlicher",
+      "body": "Marc Neumann – Anschrift siehe Impressum: https://legal.vardholt.com/impressum.html\nE-Mail: vardholt@gmail.com"
+    },
+    {
+      "number": 2,
+      "heading": "Worum es geht",
+      "body": "Shorts Studio ist ein internes Werkzeug auf dem Computer des Betreibers. Es lädt eigene Videos auf eigene YouTube-Kanäle hoch, plant deren Veröffentlichung und ruft die Zahlen dieser Videos ab. Es ist kein öffentliches Angebot: Andere Personen können sich nicht registrieren, und es werden keine fremden Konten verbunden. Es gibt keine Werbung und kein Tracking."
+    },
+    {
+      "number": 3,
+      "heading": "Zugriff auf Google- und YouTube-Daten",
+      "body": "Shorts Studio nutzt die YouTube API Services. Nach ausdrücklicher Zustimmung im Google-Anmeldefenster verwendet es drei Berechtigungen:\n– Videos hochladen: Videodatei, Titel, Beschreibung, Schlagwörter und Veröffentlichungstermin.\n– YouTube-Konto ansehen: Kennung und Name des eigenen Kanals, um eine Verwechslung der Kanäle auszuschließen.\n– YouTube-Analytics-Berichte ansehen: zusammengefasste Zahlen je eigenem Video, etwa Aufrufe, Wiedergabedauer, geteilte Videos und neue Abonnenten.\nAngaben zu einzelnen Zuschauern, Kommentare oder private Nachrichten werden nicht abgerufen."
+    },
+    {
+      "number": 4,
+      "heading": "Verwendung und Weitergabe",
+      "body": "Die abgerufenen Daten dienen nur dazu, die eigenen Videos zu veröffentlichen und auszuwerten. Sie werden nicht verkauft, nicht für Werbung genutzt und nicht zum Training allgemeiner KI-Modelle verwendet. Zur Bedienung und Auswertung setzt der Betreiber einen KI-Assistenten der Anthropic PBC (USA) ein; dabei können Videotitel, Videokennungen und die zusammengefassten Zahlen dort verarbeitet werden. Zugangsschlüssel werden nicht weitergegeben.\nDie Nutzung und Übertragung von Informationen, die Shorts Studio über Google-APIs erhält, entspricht der Richtlinie zu Nutzerdaten für Google-API-Dienste einschließlich der Anforderungen zur eingeschränkten Nutzung: https://developers.google.com/terms/api-services-user-data-policy"
+    },
+    {
+      "number": 5,
+      "heading": "Speicherung, Löschung und Widerruf",
+      "body": "Zugangsschlüssel, Videokennungen und Zahlen werden lokal auf dem Computer des Betreibers gespeichert und dort gelöscht, sobald sie nicht mehr gebraucht werden. Der Zugriff kann jederzeit unter https://myaccount.google.com/permissions widerrufen werden; danach ist kein weiterer Abruf möglich."
+    },
+    {
+      "number": 6,
+      "heading": "YouTube und Google",
+      "body": "Für YouTube gelten die Nutzungsbedingungen von YouTube (https://www.youtube.com/t/terms) und die Datenschutzerklärung von Google (https://policies.google.com/privacy)."
+    },
+    {
+      "number": 7,
+      "heading": "Diese Webseite",
+      "body": "Diese Seite wird über GitHub Pages der GitHub, Inc. (USA) ausgeliefert. Dabei verarbeitet GitHub technisch bedingt deine IP-Adresse. Die Seite setzt keine eigenen Cookies und bindet keine Analysewerkzeuge ein. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (Bereitstellung dieser Informationen)."
+    },
+    {
+      "number": 8,
+      "heading": "Deine Rechte",
+      "body": "Du hast nach der DSGVO insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde. Da die App-Daten grundsätzlich lokal bei dir liegen, kannst du sie dort selbst einsehen, ändern oder löschen. Eine erteilte Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen. Die Rechtmäßigkeit der Verarbeitung bis zum Widerruf bleibt unberührt. Für Verarbeitungen, für die wir verantwortlich sind, kannst du dich an uns wenden. Für Verarbeitungen in eigener Verantwortung eines externen Anbieters gelten dessen Datenschutzhinweise."
+    },
+    {
+      "number": 9,
+      "heading": "Änderungen dieser Erklärung",
+      "body": "Diese Datenschutzerklärung wird bei Änderungen der App, der eingesetzten Dienste oder der Datenverarbeitung angepasst. Die jeweils aktuelle Fassung ist unter der verlinkten Adresse abrufbar."
+    }
+  ]
+}
