@@ -4,7 +4,7 @@
   "language": "de",
   "title": "Datenschutzerklärung",
   "app": "MyBuildquarters",
-  "stand": "13. Dezember 2026",
+  "stand": "24. Dezember 2026",
   "sections": [
     {
       "number": 1,
@@ -54,7 +54,7 @@
     {
       "number": 10,
       "heading": "Abrufe bei Google beim Laden der Web-App",
-      "body": "Beim Laden der Web-App ruft dein Browser derzeit Programmdateien (die Darstellungskomponente CanvasKit und das Firebase-SDK) von www.gstatic.com sowie Schriftarten von fonts.gstatic.com ab, also von Servern von Google. Dabei wird technisch bedingt deine IP-Adresse an Google übertragen. Das geschieht bereits beim Aufruf der Seite, vor der Anmeldung und unabhängig davon, ob du Push-Nachrichten erlaubst."
+      "body": "CanvasKit und die Hauptschrift Roboto l?dt dein Browser von unserem Server. Beim Laden der Web-App ruft er derzeit das Firebase-SDK f?r Push-Nachrichten von www.gstatic.com ab, vor der Anmeldung und unabh?ngig davon, ob du Push-Nachrichten erlaubst. Beim direkten Aufruf des ?ffentlichen Beispielprojekts entf?llt dieser Abruf. Fehlen in Roboto Zeichen wie Pfeile, Symbole oder Emojis, l?dt dein Browser erg?nzende Schriftarten von fonts.gstatic.com nach. Das kann auch im Beispielprojekt und schon vor der Anmeldung passieren. Bei Abrufen von www.gstatic.com und fonts.gstatic.com wird technisch bedingt deine IP-Adresse an Google ?bertragen."
     },
     {
       "number": 11,
