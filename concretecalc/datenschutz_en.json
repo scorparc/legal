@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-13.1",
+  "version": "2026-12-25.1",
   "language": "en",
   "title": "Privacy Policy",
   "app": "ConcreteCalc",
-  "stand": "13 December 2026",
+  "stand": "25 December 2026",
   "sections": [
     {
       "number": 1,
@@ -14,17 +14,17 @@
     {
       "number": 2,
       "heading": "Core principle: your entries stay on your device",
-      "body": "ConcreteCalc calculates concrete volumes, bags, mixes, screed, bulk materials, block quantities and material costs entirely on your device. From version 1.6.0 the app also stores on your device the last five calculations (entries, results and time saved) for “Recently calculated”, and the prices and currency last used in the cost calculator. From version 1.7.0 it also records there whether the one-time free PDF export has been used, and stores the PDF letterhead you can optionally enter with ConcreteCalc Pro. It appears on the PDFs you create; you delete it by emptying the field. Stored permanently are the selected appearance, the default reserve, the last confirmed Pro status and – with Pro only – the projects you create (project name, entries, results and time saved). The app also stores the selected unit system, the last chosen units and a counter for the rating request. To choose metric or imperial units automatically, it reads the country of the SIM card, otherwise the country of the mobile network or the region from the device settings; this information never leaves the device. There is no user account, no own server, no advertising and no analytics or crash-reporting SDK. Android backups are disabled."
+      "body": "ConcreteCalc calculates concrete volumes, bags, mixes, screed, bulk materials, block quantities and material costs entirely on your device. From version 1.6.0 the app also stores on your device the last five calculations (entries, results and time saved) for “Recently calculated”, and the prices and currency last used in the cost calculator. From version 1.7.0 it also records there whether the one-time free PDF export has been used, and stores the PDF letterhead you can optionally enter. It appears on the PDFs you create; you delete it by emptying the field. Stored permanently are the selected appearance, the default reserve, the last confirmed Pro status and the projects you create (project name, entries, results and time saved). From version 1.10.0 you can create a customer quote for a project. For this the app stores on your device what you enter: the customer's name and address, quote number, date, items, prices, markup, tax, deposit and notes, as well as your own details, a logo you choose (as a reduced copy) and, with Pro, your price list. The app does not gain access to your other photos. We do not receive this data; you are responsible for the information about your customers. The app also stores the selected unit system, the last chosen units and a counter for the rating request. To choose metric or imperial units automatically, it reads the country of the SIM card, otherwise the country of the mobile network or the region from the device settings; this information never leaves the device. There is no user account, no own server, no advertising and no analytics or crash-reporting SDK. Android backups are disabled."
     },
     {
       "number": 3,
       "heading": "Purchases via Google Play",
-      "body": "ConcreteCalc Pro unlocks projects and PDF export and is a one-time in-app purchase, not a subscription. You can also leave an optional tip in three tiers; it unlocks nothing and can be bought more than once. Google handles payment and account data as an independent controller. The app receives only the product ID, purchase state, acknowledgement state and a purchase token, which it uses to acknowledge the Pro purchase or to mark a tip as consumed, never payment details. The unlocked Pro status is stored locally and queried again at Google Play regularly so that refunds take effect. The app does not store tips. The Google Play Billing library included in the app may transmit operational and diagnostic data to Google. Where we process purchase data necessary to complete or restore the purchase, the legal basis is Article 6(1)(b) GDPR."
+      "body": "ConcreteCalc Pro unlocks additional projects, PDF export, sharing customer quotes and the price list and is a one-time in-app purchase, not a subscription. You can also leave an optional tip in three tiers; it unlocks nothing and can be bought more than once. Google handles payment and account data as an independent controller. The app receives only the product ID, purchase state, acknowledgement state and a purchase token, which it uses to acknowledge the Pro purchase or to mark a tip as consumed, never payment details. The unlocked Pro status is stored locally and queried again at Google Play regularly so that refunds take effect. The app does not store tips. The Google Play Billing library included in the app may transmit operational and diagnostic data to Google. Where we process purchase data necessary to complete or restore the purchase, the legal basis is Article 6(1)(b) GDPR."
     },
     {
       "number": 4,
       "heading": "Sharing results and PDF export",
-      "body": "Only when you choose Share result does the app hand the displayed result text including your entries to the Android share dialog. You choose the receiving app; its own privacy policy applies to what it does with the text. With Pro you can also share a result or an entire project as a PDF. The file is created in the app's cache and handed only to the app you choose. PDF files older than 24 hours are deleted by the app at the next export."
+      "body": "Only when you choose Share result does the app hand the displayed result text including your entries to the Android share dialog. You choose the receiving app; its own privacy policy applies to what it does with the text. With Pro you can also share a result, an entire project or a customer quote as a PDF; one result PDF is free without Pro. The file is created in the app's cache, for quotes also when you open the preview, and handed only to the app you choose. PDF files older than 24 hours are deleted by the app at the next export."
     },
     {
       "number": 5,
@@ -44,7 +44,7 @@
     {
       "number": 8,
       "heading": "Deleting data",
-      "body": "Delete the “Recently calculated” history with “Clear” on the home screen, and individual calculations and whole projects in the app under Projects. Remove stored settings, prices, the history, projects and the local Pro status via Android → Apps → ConcreteCalc → Clear storage, or by uninstalling. A purchased Pro entitlement stays with your Google Play account and can be restored in the app."
+      "body": "Delete the “Recently calculated” history with “Clear” on the home screen, and individual calculations and whole projects in the app under Projects. There you can also delete a customer quote including the customer details, the logo and price list entries; deleting a project also deletes its quote. Remove stored settings, prices, the history, projects and the local Pro status via Android → Apps → ConcreteCalc → Clear storage, or by uninstalling. A purchased Pro entitlement stays with your Google Play account and can be restored in the app."
     },
     {
       "number": 9,

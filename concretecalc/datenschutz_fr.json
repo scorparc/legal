@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-13.1",
+  "version": "2026-12-25.1",
   "language": "fr",
   "title": "Politique de confidentialité",
   "app": "ConcreteCalc",
-  "stand": "13 décembre 2026",
+  "stand": "25 décembre 2026",
   "sections": [
     {
       "number": 1,
@@ -14,17 +14,17 @@
     {
       "number": 2,
       "heading": "Principe de base : tes saisies restent sur ton appareil",
-      "body": "ConcreteCalc calcule les volumes de béton, les sacs, les dosages, les chapes, les matériaux en vrac, les quantités de blocs et les coûts de matériaux entièrement sur l'appareil. À partir de la version 1.6.0, l'application conserve aussi sur l'appareil les cinq derniers calculs (saisies, résultats et date d'enregistrement) pour « Calculs récents », ainsi que les derniers prix et la devise utilisés dans le calcul des coûts. À partir de la version 1.7.0, elle y note aussi si l'export PDF offert a été utilisé et enregistre l'en-tête PDF que tu peux saisir librement avec ConcreteCalc Pro. Il figure sur les PDF que tu crées ; pour le supprimer, vide le champ. Sont conservés durablement l'apparence choisie, la réserve par défaut, le dernier statut Pro confirmé et, uniquement avec Pro, les projets que tu crées (nom du projet, saisies, résultats et date d'enregistrement). L'application conserve aussi le système d'unités choisi, les dernières unités sélectionnées et un compteur pour la demande d'évaluation. Pour choisir automatiquement entre unités métriques et impériales, elle lit le pays de la carte SIM ou, à défaut, le pays du réseau mobile ou la région dans les paramètres de l'appareil ; cette information ne quitte pas l'appareil. Il n'y a ni compte, ni serveur propre, ni publicité, ni SDK d'analyse ou de rapport de plantage. Les sauvegardes Android sont désactivées."
+      "body": "ConcreteCalc calcule les volumes de béton, les sacs, les dosages, les chapes, les matériaux en vrac, les quantités de blocs et les coûts de matériaux entièrement sur l'appareil. À partir de la version 1.6.0, l'application conserve aussi sur l'appareil les cinq derniers calculs (saisies, résultats et date d'enregistrement) pour « Calculs récents », ainsi que les derniers prix et la devise utilisés dans le calcul des coûts. À partir de la version 1.7.0, elle y note aussi si l'export PDF offert a été utilisé et enregistre l'en-tête PDF que tu peux saisir librement. Il figure sur les PDF que tu crées ; pour le supprimer, vide le champ. Sont conservés durablement l'apparence choisie, la réserve par défaut, le dernier statut Pro confirmé et les projets que tu crées (nom du projet, saisies, résultats et date d'enregistrement). À partir de la version 1.10.0, tu peux créer un devis client à partir d'un projet. L'application conserve alors sur l'appareil ce que tu saisis : nom et adresse du client, numéro de devis, date, lignes, prix, marge, taxe, acompte et remarques, ainsi que tes propres coordonnées, un logo de ton choix (en copie réduite) et, avec Pro, ta liste de prix. L'application n'obtient pas accès à tes autres photos. Nous ne recevons pas ces données ; tu es responsable des informations concernant tes clients. L'application conserve aussi le système d'unités choisi, les dernières unités sélectionnées et un compteur pour la demande d'évaluation. Pour choisir automatiquement entre unités métriques et impériales, elle lit le pays de la carte SIM ou, à défaut, le pays du réseau mobile ou la région dans les paramètres de l'appareil ; cette information ne quitte pas l'appareil. Il n'y a ni compte, ni serveur propre, ni publicité, ni SDK d'analyse ou de rapport de plantage. Les sauvegardes Android sont désactivées."
     },
     {
       "number": 3,
       "heading": "Achats via Google Play",
-      "body": "ConcreteCalc Pro débloque les projets et l'export PDF et constitue un achat unique dans l'application, sans abonnement. Tu peux en outre laisser un pourboire facultatif à trois niveaux ; il ne débloque rien et peut être acheté plusieurs fois. Google gère le paiement et les données de compte en tant que responsable indépendant. L'application ne reçoit que l'identifiant du produit, l'état de l'achat, l'état de confirmation et un jeton d'achat servant à confirmer l'achat Pro ou à marquer le pourboire comme consommé, jamais de données de paiement. Le statut Pro débloqué est conservé localement et réinterrogé régulièrement auprès de Google Play afin que les remboursements prennent effet. L'application ne conserve pas les pourboires. La bibliothèque Google Play Billing intégrée à l'application peut transmettre à Google des données de fonctionnement et de diagnostic. Lorsque nous traitons des données d’achat nécessaires pour effectuer ou restaurer l’achat, la base juridique est l’article 6, paragraphe 1, point b, du RGPD."
+      "body": "ConcreteCalc Pro débloque d'autres projets, l'export PDF, le partage de devis clients et la liste de prix et constitue un achat unique dans l'application, sans abonnement. Tu peux en outre laisser un pourboire facultatif à trois niveaux ; il ne débloque rien et peut être acheté plusieurs fois. Google gère le paiement et les données de compte en tant que responsable indépendant. L'application ne reçoit que l'identifiant du produit, l'état de l'achat, l'état de confirmation et un jeton d'achat servant à confirmer l'achat Pro ou à marquer le pourboire comme consommé, jamais de données de paiement. Le statut Pro débloqué est conservé localement et réinterrogé régulièrement auprès de Google Play afin que les remboursements prennent effet. L'application ne conserve pas les pourboires. La bibliothèque Google Play Billing intégrée à l'application peut transmettre à Google des données de fonctionnement et de diagnostic. Lorsque nous traitons des données d’achat nécessaires pour effectuer ou restaurer l’achat, la base juridique est l’article 6, paragraphe 1, point b, du RGPD."
     },
     {
       "number": 4,
       "heading": "Partager des résultats et export PDF",
-      "body": "Ce n'est que lorsque tu choisis « Partager le résultat » que l'application transmet le texte affiché et tes saisies à la boîte de dialogue de partage d'Android. Tu choisis l'application destinataire ; sa propre politique de confidentialité s'applique. Avec Pro, tu peux aussi partager un résultat ou un projet complet en PDF. Le fichier est créé dans le cache de l'application et transmis uniquement à l'application que tu choisis. L'application supprime lors de l'export suivant les fichiers PDF datant de plus de 24 heures."
+      "body": "Ce n'est que lorsque tu choisis « Partager le résultat » que l'application transmet le texte affiché et tes saisies à la boîte de dialogue de partage d'Android. Tu choisis l'application destinataire ; sa propre politique de confidentialité s'applique. Avec Pro, tu peux aussi partager un résultat, un projet complet ou un devis client en PDF ; un PDF de résultat est offert sans Pro. Le fichier est créé dans le cache de l'application, pour les devis dès l'ouverture de l'aperçu, et transmis uniquement à l'application que tu choisis. L'application supprime lors de l'export suivant les fichiers PDF datant de plus de 24 heures."
     },
     {
       "number": 5,
@@ -44,7 +44,7 @@
     {
       "number": 8,
       "heading": "Suppression des données",
-      "body": "Tu effaces l'historique « Calculs récents » avec « Effacer » sur l'écran d'accueil, et les calculs et projets enregistrés dans l'application, sous Projets. Supprime les réglages enregistrés, les prix, l'historique, les projets et le statut Pro local via Android → Applications → ConcreteCalc → Effacer le stockage, ou en désinstallant l'application. Un droit Pro acheté reste associé à ton compte Google Play et peut être restauré dans l'application."
+      "body": "Tu effaces l'historique « Calculs récents » avec « Effacer » sur l'écran d'accueil, et les calculs et projets enregistrés dans l'application, sous Projets. Tu peux y supprimer aussi un devis avec les données du client, le logo et les entrées de la liste de prix ; supprimer un projet supprime aussi son devis. Supprime les réglages enregistrés, les prix, l'historique, les projets et le statut Pro local via Android → Applications → ConcreteCalc → Effacer le stockage, ou en désinstallant l'application. Un droit Pro acheté reste associé à ton compte Google Play et peut être restauré dans l'application."
     },
     {
       "number": 9,

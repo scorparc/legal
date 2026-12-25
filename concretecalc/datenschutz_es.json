@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-13.1",
+  "version": "2026-12-25.1",
   "language": "es",
   "title": "Política de privacidad",
   "app": "ConcreteCalc",
-  "stand": "13 de diciembre de 2026",
+  "stand": "25 de diciembre de 2026",
   "sections": [
     {
       "number": 1,
@@ -14,17 +14,17 @@
     {
       "number": 2,
       "heading": "Principio básico: tus datos permanecen en tu dispositivo",
-      "body": "ConcreteCalc calcula volúmenes de hormigón, sacos, mezclas, soleras, áridos, cantidades de bloques y costes de material íntegramente en el dispositivo. A partir de la versión 1.6.0, la aplicación también guarda en el dispositivo los cinco últimos cálculos (datos introducidos, resultados y fecha de guardado) para «Calculado recientemente», así como los últimos precios y la moneda usados en la calculadora de costes. A partir de la versión 1.7.0 también anota allí si se ha usado la exportación PDF gratuita única y guarda el membrete PDF que puedes introducir opcionalmente con ConcreteCalc Pro. Aparece en los PDF que creas; para borrarlo, vacía el campo. De forma permanente se guardan la apariencia elegida, la reserva predeterminada, el último estado Pro confirmado y, solo con Pro, los proyectos que crees (nombre del proyecto, datos introducidos, resultados y fecha de guardado). La aplicación también guarda el sistema de unidades elegido, las últimas unidades seleccionadas y un contador para la solicitud de valoración. Para elegir automáticamente unidades métricas o imperiales lee el país de la tarjeta SIM o, en su defecto, el país de la red móvil o la región de los ajustes del dispositivo; este dato no sale del dispositivo. No hay cuenta de usuario, ni servidor propio, ni publicidad, ni SDK de análisis o informes de fallos. Las copias de seguridad de Android están desactivadas."
+      "body": "ConcreteCalc calcula volúmenes de hormigón, sacos, mezclas, soleras, áridos, cantidades de bloques y costes de material íntegramente en el dispositivo. A partir de la versión 1.6.0, la aplicación también guarda en el dispositivo los cinco últimos cálculos (datos introducidos, resultados y fecha de guardado) para «Calculado recientemente», así como los últimos precios y la moneda usados en la calculadora de costes. A partir de la versión 1.7.0 también anota allí si se ha usado la exportación PDF gratuita única y guarda el membrete PDF que puedes introducir opcionalmente. Aparece en los PDF que creas; para borrarlo, vacía el campo. De forma permanente se guardan la apariencia elegida, la reserva predeterminada, el último estado Pro confirmado y los proyectos que crees (nombre del proyecto, datos introducidos, resultados y fecha de guardado). A partir de la versión 1.10.0 puedes crear un presupuesto para un cliente a partir de un proyecto. Para ello la aplicación guarda en el dispositivo lo que introduces: nombre y dirección del cliente, número de presupuesto, fecha, partidas, precios, recargo, impuesto, anticipo y notas, además de tus propios datos, un logotipo que elijas (como copia reducida) y, con Pro, tu lista de precios. La aplicación no obtiene acceso a tus demás fotos. Nosotros no recibimos estos datos; tú eres responsable de los datos de tus clientes. La aplicación también guarda el sistema de unidades elegido, las últimas unidades seleccionadas y un contador para la solicitud de valoración. Para elegir automáticamente unidades métricas o imperiales lee el país de la tarjeta SIM o, en su defecto, el país de la red móvil o la región de los ajustes del dispositivo; este dato no sale del dispositivo. No hay cuenta de usuario, ni servidor propio, ni publicidad, ni SDK de análisis o informes de fallos. Las copias de seguridad de Android están desactivadas."
     },
     {
       "number": 3,
       "heading": "Compras a través de Google Play",
-      "body": "ConcreteCalc Pro desbloquea los proyectos y la exportación a PDF y es una compra única dentro de la aplicación, sin suscripción. Además, puedes dejar voluntariamente una propina en tres niveles; no desbloquea nada y se puede comprar varias veces. Google gestiona el pago y los datos de la cuenta como responsable independiente. La aplicación solo recibe el identificador del producto, el estado de la compra, el estado de confirmación y un token de compra con el que confirma la compra de Pro o marca la propina como consumida, nunca datos de pago. El estado Pro desbloqueado se guarda localmente y se vuelve a consultar en Google Play con regularidad para que también surtan efecto los reembolsos. La aplicación no guarda las propinas. La biblioteca Google Play Billing incluida en la aplicación puede transmitir a Google datos de funcionamiento y diagnóstico. Cuando tratamos datos de compra necesarios para tramitarla o restaurarla, la base jurídica es el artículo 6.1.b del RGPD."
+      "body": "ConcreteCalc Pro desbloquea más proyectos, la exportación a PDF, el envío de presupuestos y la lista de precios y es una compra única dentro de la aplicación, sin suscripción. Además, puedes dejar voluntariamente una propina en tres niveles; no desbloquea nada y se puede comprar varias veces. Google gestiona el pago y los datos de la cuenta como responsable independiente. La aplicación solo recibe el identificador del producto, el estado de la compra, el estado de confirmación y un token de compra con el que confirma la compra de Pro o marca la propina como consumida, nunca datos de pago. El estado Pro desbloqueado se guarda localmente y se vuelve a consultar en Google Play con regularidad para que también surtan efecto los reembolsos. La aplicación no guarda las propinas. La biblioteca Google Play Billing incluida en la aplicación puede transmitir a Google datos de funcionamiento y diagnóstico. Cuando tratamos datos de compra necesarios para tramitarla o restaurarla, la base jurídica es el artículo 6.1.b del RGPD."
     },
     {
       "number": 4,
       "heading": "Compartir resultados y exportar a PDF",
-      "body": "Solo cuando eliges «Compartir resultado» la aplicación entrega el texto del resultado junto con tus datos al diálogo de compartir de Android. Tú eliges la aplicación receptora; a su tratamiento se aplica su propia política de privacidad. Con Pro también puedes compartir un resultado o un proyecto completo como PDF. El archivo se crea en la caché de la aplicación y solo se entrega a la aplicación que elijas. La aplicación elimina en la siguiente exportación los archivos PDF de más de 24 horas."
+      "body": "Solo cuando eliges «Compartir resultado» la aplicación entrega el texto del resultado junto con tus datos al diálogo de compartir de Android. Tú eliges la aplicación receptora; a su tratamiento se aplica su propia política de privacidad. Con Pro también puedes compartir un resultado, un proyecto completo o un presupuesto como PDF; un PDF de resultado es gratis sin Pro. El archivo se crea en la caché de la aplicación, en los presupuestos también al abrir la vista previa, y solo se entrega a la aplicación que elijas. La aplicación elimina en la siguiente exportación los archivos PDF de más de 24 horas."
     },
     {
       "number": 5,
@@ -44,7 +44,7 @@
     {
       "number": 8,
       "heading": "Eliminación de datos",
-      "body": "El historial «Calculado recientemente» se borra con «Borrar» en la pantalla de inicio; los cálculos y proyectos guardados se eliminan en la aplicación, en Proyectos. Elimina los ajustes guardados, los precios, el historial, los proyectos y el estado Pro local en Android → Aplicaciones → ConcreteCalc → Borrar almacenamiento, o desinstalando la aplicación. El derecho Pro adquirido permanece en tu cuenta de Google Play y puede restaurarse en la aplicación."
+      "body": "El historial «Calculado recientemente» se borra con «Borrar» en la pantalla de inicio; los cálculos y proyectos guardados se eliminan en la aplicación, en Proyectos. Allí también puedes borrar un presupuesto con los datos del cliente, el logotipo y las entradas de la lista de precios; al borrar un proyecto se borra también su presupuesto. Elimina los ajustes guardados, los precios, el historial, los proyectos y el estado Pro local en Android → Aplicaciones → ConcreteCalc → Borrar almacenamiento, o desinstalando la aplicación. El derecho Pro adquirido permanece en tu cuenta de Google Play y puede restaurarse en la aplicación."
     },
     {
       "number": 9,
