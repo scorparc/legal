@@ -128,6 +128,7 @@ def render_kidcento(document: dict, language: str, page: str, source: dict) -> s
     return (
         f'<!doctype html><html lang="{language}"><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width,initial-scale=1">'
+        '<meta name="robots" content="noindex, nofollow, noarchive">'
         f"<title>KidCento – {title}</title><style>{KIDCENTO_STYLE}</style></head><body>"
         f'<nav><a href="../{other}/{page}.html">{other.upper()}</a>'
         f'<a href="privacy.html">{nav["privacy"]}</a>'
