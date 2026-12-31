@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-25.1",
+  "version": "2026-12-30.1",
   "language": "it",
   "title": "Informativa sulla privacy",
   "app": "ConcreteCalc",
-  "stand": "25 dicembre 2026",
+  "stand": "30 dicembre 2026",
   "sections": [
     {
       "number": 1,
@@ -14,12 +14,12 @@
     {
       "number": 2,
       "heading": "Principio di base: i tuoi dati restano sul dispositivo",
-      "body": "ConcreteCalc calcola volumi di calcestruzzo, sacchi, impasti, massetti, materiali sfusi, quantità di blocchi e costi dei materiali interamente sul dispositivo. Dalla versione 1.6.0 l'app salva sul dispositivo anche gli ultimi cinque calcoli (dati inseriti, risultati e data di salvataggio) per «Calcoli recenti», oltre agli ultimi prezzi e alla valuta usati nel calcolo dei costi. Dalla versione 1.7.0 vi annota anche se è stata usata l'esportazione PDF gratuita e salva l'intestazione PDF che puoi inserire facoltativamente. Compare sui PDF che crei; per eliminarla, svuota il campo. In modo permanente vengono salvati l'aspetto scelto, la riserva predefinita, l'ultimo stato Pro confermato e i progetti che crei (nome del progetto, dati inseriti, risultati e data di salvataggio). Dalla versione 1.10.0 puoi creare un preventivo per il cliente a partire da un progetto. A tale scopo l'app salva sul dispositivo ciò che inserisci: nome e indirizzo del cliente, numero del preventivo, data, voci, prezzi, ricarico, imposta, acconto e note, oltre ai tuoi dati, a un logo scelto da te (come copia ridotta) e, con Pro, al tuo listino prezzi. L'app non ottiene accesso alle altre tue foto. Noi non riceviamo questi dati; sei tu responsabile dei dati dei tuoi clienti. L'app salva inoltre il sistema di unità scelto, le ultime unità selezionate e un contatore per la richiesta di valutazione. Per scegliere automaticamente unità metriche o imperiali legge il Paese della scheda SIM o, in sua assenza, il Paese della rete mobile o la regione dalle impostazioni del dispositivo; questo dato non lascia il dispositivo. Non esistono account utente, server propri, pubblicità né SDK di analisi o di segnalazione degli arresti anomali. I backup di Android sono disattivati."
+      "body": "ConcreteCalc calcola volumi di calcestruzzo, sacchi, impasti, massetti, materiali sfusi, quantità di blocchi e costi dei materiali interamente sul dispositivo. Dalla versione 1.6.0 l'app salva sul dispositivo anche gli ultimi cinque calcoli (dati inseriti, risultati e data di salvataggio) per «Calcoli recenti», oltre agli ultimi prezzi e alla valuta usati nel calcolo dei costi. Dalla versione 1.7.0 vi annota anche se è stata usata l'esportazione PDF gratuita e salva l'intestazione PDF che puoi inserire facoltativamente. Compare sui PDF che crei; per eliminarla, svuota il campo. In modo permanente vengono salvati l'aspetto scelto, la riserva predefinita, l'ultimo stato Pro confermato e i progetti che crei (nome del progetto, dati inseriti, risultati e data di salvataggio). Dalla versione 1.10.0 puoi creare un preventivo per il cliente a partire da un progetto. A tale scopo l'app salva sul dispositivo ciò che inserisci: nome e indirizzo del cliente, numero del preventivo, data, voci, prezzi, ricarico, imposta, acconto e note, oltre ai tuoi dati, a un logo scelto da te (come copia ridotta) e, con Pro, al tuo listino prezzi. L'app non ottiene accesso alle altre tue foto. Noi non riceviamo questi dati; sei tu responsabile dei dati dei tuoi clienti. Dalla versione 1.12.0, con ConcreteCalc Business l'app salva inoltre sul dispositivo ciò che inserisci per un lavoro: stato, data di sollecito, costi effettivi e altri costi, i tuoi pacchetti di lavoro e i tuoi ultimi valori del calcolo della manodopera. Se il tuo cliente firma un preventivo sul tuo telefono, l'app salva il PDF finale con nome, firma e ora. Nome e ora vengono conservati anche con i dati del lavoro. La firma viene conservata in modo permanente solo come disegno nel PDF; pressione e velocità di scrittura non vengono analizzate. L'app ricorda anche il momento dell'ultimo backup. Neanche questi dati vengono ricevuti da noi. Sei tu responsabile dei dati dei tuoi clienti, compresa la loro informazione. L'app salva inoltre il sistema di unità scelto, le ultime unità selezionate e un contatore per la richiesta di valutazione. Per scegliere automaticamente unità metriche o imperiali legge il Paese della scheda SIM o, in sua assenza, il Paese della rete mobile o la regione dalle impostazioni del dispositivo; questo dato non lascia il dispositivo. Non esistono account utente, server propri, pubblicità né SDK di analisi o di segnalazione degli arresti anomali. I backup di Android sono disattivati."
     },
     {
       "number": 3,
       "heading": "Acquisti tramite Google Play",
-      "body": "ConcreteCalc Pro sblocca altri progetti, l'esportazione PDF, la condivisione dei preventivi e il listino prezzi ed è un acquisto in-app una tantum, senza abbonamento. Inoltre puoi lasciare volontariamente una mancia in tre livelli; non sblocca nulla e può essere acquistata più volte. Google gestisce pagamento e dati dell'account come titolare autonomo. L'app riceve solo l'ID prodotto, lo stato dell'acquisto, lo stato di conferma e un token di acquisto con cui conferma l'acquisto Pro o segna la mancia come consumata, mai dati di pagamento. Lo stato Pro sbloccato viene salvato in locale e interrogato regolarmente presso Google Play, così che anche i rimborsi abbiano effetto. L'app non salva le mance. La libreria Google Play Billing inclusa nell'app può trasmettere a Google dati operativi e diagnostici. Quando trattiamo dati di acquisto necessari per completare o ripristinare l’acquisto, la base giuridica è l’art. 6, par. 1, lett. b, del GDPR."
+      "body": "ConcreteCalc Pro sblocca altri progetti, l'esportazione PDF, la condivisione dei preventivi e il listino prezzi ed è un acquisto in-app una tantum, senza abbonamento. Inoltre puoi lasciare volontariamente una mancia in tre livelli; non sblocca nulla e può essere acquistata più volte. ConcreteCalc Business è un abbonamento annuale tramite Google Play e comprende tutte le funzioni Pro. Si rinnova automaticamente finché non lo annulli in Google Play. Anche in questo caso l'app riceve solo l'ID prodotto, lo stato dell'acquisto, lo stato di conferma e il token di acquisto. In locale vengono salvati lo stato dell'abbonamento e il momento dell'ultima verifica riuscita; senza connessione a Google Play, un abbonamento confermato resta valido fino a 30 giorni. Google gestisce pagamento e dati dell'account come titolare autonomo. L'app riceve solo l'ID prodotto, lo stato dell'acquisto, lo stato di conferma e un token di acquisto con cui conferma l'acquisto Pro o segna la mancia come consumata, mai dati di pagamento. Lo stato Pro sbloccato viene salvato in locale e interrogato regolarmente presso Google Play, così che anche i rimborsi abbiano effetto. L'app non salva le mance. La libreria Google Play Billing inclusa nell'app può trasmettere a Google dati operativi e diagnostici. Quando trattiamo dati di acquisto necessari per completare o ripristinare l’acquisto, la base giuridica è l’art. 6, par. 1, lett. b, del GDPR."
     },
     {
       "number": 4,
@@ -28,36 +28,41 @@
     },
     {
       "number": 5,
+      "heading": "File di backup e calendario",
+      "body": "Un file di backup viene creato solo quando lo richiedi. Contiene i tuoi progetti, i preventivi con i dati dei clienti, i dati dei lavori, i PDF firmati, il listino prezzi, i pacchetti di lavoro, l'intestazione, il logo, i tuoi ultimi valori del calcolo della manodopera e i valori predefiniti dei preventivi, e non è crittografato. L'app lo crea brevemente nella propria cache e poi lo salva nella posizione che scegli nella finestra dei file di Android. Se scegli un archivio cloud, il suo fornitore riceve il file e vale la sua informativa sulla privacy. Durante il ripristino l'app legge solo il file che selezioni. Se aggiungi una data di sollecito al calendario, l'app passa il nome del progetto e l'ora alla tua app calendario. La voce viene salvata solo quando la confermi lì; l'app non ottiene accesso al tuo calendario."
+    },
+    {
+      "number": 6,
       "heading": "Valutazione su Google Play",
       "body": "L'app può aprire la funzione di valutazione fornita da Google Play, al massimo una volta ogni 120 giorni: dopo la condivisione, il salvataggio o l'esportazione PDF di un risultato, oppure dopo diversi calcoli. È Google Play a decidere se la finestra compare. L'app non le trasmette dati inseriti né risultati. A tal fine vengono salvati localmente un contatore e il momento dell'ultima richiesta. «Valuta l'app» nelle impostazioni apre la pagina dell'app su Google Play."
     },
     {
-      "number": 6,
+      "number": 7,
       "heading": "Finalità della richiesta di valutazione",
       "body": "Quando trattiamo dati personali per chiedere una valutazione, ci basiamo sul nostro legittimo interesse a ricevere pareri volontari sull’app (art. 6, par. 1, lett. f, del GDPR)."
     },
     {
-      "number": 7,
+      "number": 8,
       "heading": "Contatto via e-mail",
       "body": "Se tocchi «Contatto privacy» nella schermata sulla privacy, l'app apre il tuo programma di posta. L'invio avviene solo se spedisci tu l'e-mail; in tal caso riceviamo il tuo indirizzo e il contenuto del messaggio per risponderti. La base giuridica è l’art. 6, par. 1, lett. b, del GDPR per le richieste contrattuali e le misure precontrattuali che richiedi. Per le altre richieste, è il nostro legittimo interesse a rispondere (art. 6, par. 1, lett. f, del GDPR)."
     },
     {
-      "number": 8,
+      "number": 9,
       "heading": "Cancellazione dei dati",
-      "body": "Cancelli la cronologia «Calcoli recenti» con «Cancella» nella schermata iniziale; calcoli e progetti salvati li elimini nell'app, in Progetti. Lì puoi eliminare anche un preventivo con i dati del cliente, il logo e le voci del listino prezzi; eliminando un progetto si elimina anche il suo preventivo. Rimuovi le impostazioni salvate, i prezzi, la cronologia, i progetti e lo stato Pro locale tramite Android → App → ConcreteCalc → Cancella archiviazione oppure disinstallando l'app. Il diritto Pro acquistato resta associato al tuo account Google Play e può essere ripristinato nell'app."
+      "body": "Cancelli la cronologia «Calcoli recenti» con «Cancella» nella schermata iniziale; calcoli e progetti salvati li elimini nell'app, in Progetti. Lì puoi eliminare anche un preventivo con i dati del cliente, il logo e le voci del listino prezzi; eliminando un progetto si elimina anche il suo preventivo. Con il preventivo vengono eliminati anche i dati del lavoro e il PDF firmato; «Rimuovi firma e modifica» elimina il PDF firmato con nome, firma e ora; il preventivo resta e il lavoro torna aperto. I pacchetti si eliminano in «Pacchetti di lavoro»; senza un abbonamento attivo o l'acquisto di Pro alcune di queste opzioni sono bloccate e in tal caso elimini tutti i dati dell'app con «Cancella archiviazione» nelle impostazioni di Android. I file di backup si trovano fuori dall'app; eliminali dove li hai salvati. La disinstallazione non termina un abbonamento; devi annullarlo in Google Play. Rimuovi le impostazioni salvate, i prezzi, la cronologia, i progetti e lo stato Pro locale tramite Android → App → ConcreteCalc → Cancella archiviazione oppure disinstallando l'app. Il diritto Pro acquistato resta associato al tuo account Google Play e può essere ripristinato nell'app."
     },
     {
-      "number": 9,
+      "number": 10,
       "heading": "Riferimenti ad altre app",
       "body": "Nelle impostazioni compare una sezione \"Altre app\" con altre app dello stesso fornitore. L'elenco è incluso nell'app e, all'apertura delle impostazioni, viene aggiornato da un repository pubblico di GitHub, di norma al massimo una volta ogni 24 ore (prima, dopo un tentativo non riuscito). Tecnicamente, ciò trasmette il tuo indirizzo IP a GitHub. Non vengono trasmessi dati inseriti, risultati o altre informazioni su di te e l'elenco non è personalizzato. Aprendo una voce si avvia il Google Play Store, di cui Google è titolare autonomo. La base giuridica è il nostro legittimo interesse a informare sulle nostre app (art. 6, par. 1, lett. f, GDPR)."
     },
     {
-      "number": 10,
+      "number": 11,
       "heading": "I tuoi diritti",
       "body": "Ai sensi del GDPR hai in particolare diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità e opposizione, nonché il diritto di proporre reclamo a un'autorità di controllo. I dati dell'app sono generalmente conservati localmente sotto il tuo controllo, quindi puoi consultarli, modificarli o eliminarli lì. Puoi revocare il consenso in qualsiasi momento con effetto per il futuro. La revoca non pregiudica la liceità del trattamento precedente. Puoi contattarci per i trattamenti di cui siamo responsabili. Quando un fornitore esterno agisce come titolare autonomo, si applica la sua informativa sulla privacy."
     },
     {
-      "number": 11,
+      "number": 12,
       "heading": "Modifiche alla presente informativa",
       "body": "La presente informativa viene aggiornata quando cambiano l'app, i servizi utilizzati o il trattamento dei dati. La versione attuale è disponibile all'indirizzo indicato."
     }
